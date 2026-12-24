@@ -10,7 +10,7 @@
   padding-bottom: clamp(20px, 4vw, 36px);
 }
 .fcm-page-head h1 {
-  font-size: clamp(1.9rem, 4vw, 2.6rem);
+  font-size: var(--text-display);
   margin: 0 0 10px;
 }
 .fcm-page-head .fcm-lede {
@@ -63,7 +63,7 @@
   border-top: none;
 }
 .fcm-prose-section h2 {
-  font-size: 1.5rem;
+  font-size: var(--text-title);
   margin: 0 0 12px;
 }
 .fcm-prose-body {
@@ -148,7 +148,7 @@
 .fcm-plans {
   display: grid;
   gap: 18px;
-  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  grid-template-columns: repeat(auto-fit, minmax(340px, 1fr));
   margin-top: 8px;
 }
 .fcm-plan {

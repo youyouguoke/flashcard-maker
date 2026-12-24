@@ -148,7 +148,7 @@
 .fcm-primary { cursor: pointer; }
 .fcm-primary-notready {
   background: var(--accent);
-  cursor: not-allowed;
+  cursor: pointer;
 }
 .fcm-primary-notready:hover { background: var(--accent); }
 .fcm-primary-notready:active { background: var(--accent); }
@@ -186,8 +186,9 @@
 .fcm-count { margin: 0; font-weight: 700; font-family: "Zilla Slab", Georgia, serif; font-size: 20px; }
 .fcm-deckname {
   min-height: 40px;
-  max-width: 220px;
-  flex: 1 1 160px;
+  flex: 1 1 220px;
+  min-width: 0;
+  max-width: 100%;
 }
 .fcm-result-actions { display: flex; gap: 10px; }
 
@@ -458,6 +459,7 @@ main { padding-bottom: 72px; }
 
 .fcmx-notes { display: grid; gap: 6px; }
 .fcmx-note-row { display: grid; grid-template-columns: 1fr 1fr; gap: 6px; }
+ @media (max-width: 640px) { .fcmx-note-row { grid-template-columns: 1fr; } }
 .fcmx-note-row input {
   width: 100%;
   box-sizing: border-box;

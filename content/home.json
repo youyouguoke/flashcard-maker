@@ -19,7 +19,7 @@
     {
       "id": "tool",
       "title": "Your flashcards, straight from your notes",
-      "body": "Paste your notes below and this flashcard creator turns them into an editable deck in seconds — one card per line, or split fronts and backs with a separator. Review by flipping, print a clean sheet, or export to Anki-compatible TSV or CSV. Everything runs on your own device: your notes are never uploaded."
+      "body": "Paste your notes into the tool above and it turns them into an editable deck in seconds. One line becomes one card, or split a card's front and back with a separator you choose (a blank line, a tab, `::` or `-`). Everything runs on your own device: your notes never leave your browser, and every line you pasted appears as its own card."
     },
     {
       "id": "how-it-works",
@@ -47,7 +47,7 @@
     {
       "id": "free-and-no-signup",
       "title": "Free, and no account needed",
-      "body": "Creating decks, reviewing, printing and exporting are free with no sign up — the whole free tool runs in your browser and nothing you paste leaves your device. There is no daily cap on the in-browser card drafting. Flashcard Maker also sells Plus, an ai flashcard generator that reads a whole set of notes on the server and drafts cleaner cards for you — see [what the plans cost](/pricing/).",
+      "body": "Creating decks, reviewing, printing and exporting are free with no sign up — the whole free tool runs in your browser and nothing you paste leaves your device. There is no daily cap on the in-browser card drafting. Flashcard Maker also sells Plus, an AI flashcard generator that reads a whole set of notes and drafts cards for you in the cloud.",
       "items": [
         {
           "title": "What stays free",

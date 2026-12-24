@@ -23,9 +23,15 @@ export function BrandMark({ size = 26 }: { size?: number }) {
   );
 }
 
-export function SiteHeader({ config }: { config: SiteConfig }) {
+export function SiteHeader({
+  config,
+  currentPath,
+}: {
+  config: SiteConfig;
+  currentPath?: string;
+}) {
   const t = uiStringsFor(config.language);
-  const pathname = usePathname();
+  const pathname = currentPath ?? usePathname();
   const [open, setOpen] = useState(false);
 
   const links =
@@ -46,7 +52,11 @@ export function SiteHeader({ config }: { config: SiteConfig }) {
       <SiteEvents />
       <div className="fcm-header-inner">
         <Link href="/" className="fcm-brand" aria-label={config.brandName}>
-          <BrandMark />
+          {config.brandLogo ? (
+            <img src={config.brandLogo} alt="" className="brand-logo" />
+          ) : (
+            <BrandMark />
+          )}
           <span className="fcm-brand-name">{config.brandName}</span>
         </Link>
         <nav className="fcm-nav" aria-label="Main">

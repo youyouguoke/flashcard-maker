@@ -1,24 +1,25 @@
 {
-  "title": "Cookie Notice – Flashcard Maker",
-  "description": "Flashcard Maker sets no advertising or tracking cookies and shows no consent banner, because there is nothing to consent to. What stays in your browser and why.",
-  "h1": "Cookie notice",
-  "heroText": "",
+  "title": "Cookie Policy — Flashcard Maker",
+  "description": "Cookie Policy for Flashcard Maker: data practices, commitments, and how to reach the operator.",
+  "h1": "Cookie Policy",
+  "heroText": "This page states the cookie policy for Flashcard Maker. Practices change only after this page is updated.",
   "ctas": [],
   "sections": [
     {
-      "id": "no-tracking",
-      "title": "No ad or tracking cookies",
-      "body": "This site sets no advertising cookies, no tracking cookies and no cross-site identifiers, so there is no consent banner: there is nothing to consent to. We do not run ad networks or third-party trackers."
+      "id": "cookies",
+      "title": "Cookies",
+      "body": "This site uses no non-essential cookies, so no consent banner is required. If analytics or advertising cookies are ever introduced, this policy will be updated first and consent collected as described. To learn which pages help visitors, the live site counts page views and clicks in aggregate. These counts use no cookies, no visitor or session identifier and no storage on your device; individual counts are not linked to each other or to you, and browsers that send Do Not Track or Global Privacy Control are not counted."
     },
     {
-      "id": "local-storage",
-      "title": "What stays in your browser",
-      "body": "The tool keeps your decks in your browser's local storage so they survive closing the tab; that storage is on your device and is cleared when you clear your browser data. If you buy Plus, the checkout is a Stripe page and Stripe sets its own cookies there under its own notice."
+      "id": "non-affiliation",
+      "title": "Non-Affiliation",
+      "body": "This site is an independent, unofficial reference and is not affiliated with, sponsored by, or endorsed by any product or trademark holder it describes. All trademarks belong to their respective owners."
     }
   ],
   "schema": {
     "@context": "https://schema.org",
     "@type": "WebPage",
-    "name": "Cookie Notice – Flashcard Maker"
+    "name": "Cookie Policy",
+    "dateModified": "2026-12-24"
   }
 }

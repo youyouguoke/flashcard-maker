@@ -1,0 +1,418 @@
+/* Flashcard Maker — the site's own look, written on the recipe's tokens
+   (--background #f3f2ee, --surface #fffefb, --accent #b3263a,
+   --secondary #2e5f8a, --line #d8d4ca, Zilla Slab headings / Public Sans body).
+   Chrome stays quiet; the index-card surface is the one signature. */
+
+.ss-container {
+  max-width: 960px;
+  margin: 0 auto;
+  padding: 0 20px;
+}
+
+/* ---------- header ---------- */
+.fcm-header {
+  background: var(--surface);
+}
+.fcm-header-inner {
+  max-width: 1060px;
+  margin: 0 auto;
+  padding: 12px 20px;
+  display: flex;
+  align-items: center;
+  gap: 28px;
+}
+.fcm-brand {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  color: var(--text);
+  text-decoration: none;
+  font-family: "Zilla Slab", Georgia, serif;
+  font-size: 20px;
+  font-weight: 600;
+}
+.fcm-nav-list {
+  display: flex;
+  gap: 4px;
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+.fcm-nav-link {
+  display: inline-block;
+  padding: 10px 12px;
+  color: var(--text);
+  text-decoration: none;
+  font-size: 16px;
+  border-radius: 8px;
+}
+.fcm-nav-link:hover {
+  background: var(--background);
+  color: var(--accent);
+}
+.fcm-nav-link[aria-current="page"] {
+  color: var(--accent);
+  font-weight: 600;
+}
+.fcm-menu-btn {
+  display: none;
+  margin-left: auto;
+  background: var(--background);
+  border: none;
+  border-radius: 8px;
+  min-height: 44px;
+  padding: 8px 14px;
+  font: inherit;
+  color: var(--text);
+  cursor: pointer;
+}
+.fcm-menu-btn:hover { background: #e6e2d8; }
+.fcm-mobile-menu {
+  background: var(--surface);
+  padding: 8px 20px 16px;
+}
+.fcm-mobile-menu ul { list-style: none; margin: 0; padding: 0; }
+.fcm-mobile-menu .fcm-nav-link {
+  display: block;
+  padding: 12px 4px;
+  border-radius: 0;
+}
+@media (max-width: 700px) {
+  .fcm-nav { display: none; }
+  .fcm-menu-btn { display: inline-block; }
+}
+
+/* ---------- home first screen ---------- */
+.home-h1 {
+  margin: 40px auto 20px;
+  text-align: center;
+  font-size: clamp(30px, 4.5vw, 42px);
+  text-wrap: balance;
+}
+
+/* ---------- the tool ---------- */
+.fcm-tool {
+  background: var(--surface);
+  border: none;
+  border-radius: var(--radius-card);
+  padding: 28px;
+}
+.fcm-tool-inputs { display: flex; flex-direction: column; gap: 16px; }
+.fcm-field { display: flex; flex-direction: column; gap: 6px; }
+.fcm-field label { font-weight: 600; font-size: 16px; }
+.fcm-field textarea { min-height: 170px; resize: vertical; width: 100%; }
+.fcm-field-sep { flex-direction: row; align-items: center; gap: 14px; flex-wrap: wrap; }
+.fcm-field-sep label { flex: none; }
+.fcm-field-sep select { min-width: 220px; min-height: 44px; }
+.fcm-hint { margin: 0; color: var(--text-muted, #5b6673); font-size: 14px; }
+.fcm-sample-link {
+  background: none;
+  border: none;
+  color: var(--secondary);
+  text-decoration: underline;
+  text-underline-offset: 3px;
+  font: inherit;
+  padding: 4px 2px;
+  min-height: 24px;
+  cursor: pointer;
+}
+.fcm-sample-link:hover { color: #1d4468; }
+
+.fcm-primary {
+  min-height: 54px;
+  border: none;
+  border-radius: var(--radius);
+  background: var(--accent);
+  color: var(--on-accent);
+  font: inherit;
+  font-size: 18px;
+  font-weight: 700;
+  cursor: pointer;
+  transition: background 0.15s ease;
+}
+.fcm-primary:hover { background: #9a1e30; }
+.fcm-primary:active { background: #7d1727; }
+.fcm-primary-notready {
+  background: #c98a92;
+  cursor: not-allowed;
+}
+.fcm-primary-notready:hover { background: #c98a92; }
+
+.fcm-error {
+  margin: 0;
+  color: var(--bad, #a02c2c);
+  font-weight: 600;
+}
+.fcm-ghost {
+  align-self: flex-start;
+  background: var(--background);
+  border: none;
+  border-radius: var(--radius);
+  min-height: 44px;
+  padding: 8px 16px;
+  font: inherit;
+  color: var(--text);
+  cursor: pointer;
+}
+.fcm-ghost:hover { background: #e6e2d8; color: var(--secondary); }
+
+/* ---------- result ---------- */
+.fcm-result {
+  margin-top: 28px;
+  padding-top: 24px;
+}
+.fcm-result-head {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  flex-wrap: wrap;
+  margin-bottom: 16px;
+}
+.fcm-count { margin: 0; font-weight: 700; font-family: "Zilla Slab", Georgia, serif; font-size: 20px; }
+.fcm-deckname {
+  min-height: 40px;
+  max-width: 220px;
+  flex: 1 1 160px;
+}
+.fcm-result-actions { display: flex; gap: 10px; }
+
+.fcm-secondary {
+  background: var(--background);
+  border: none;
+  border-radius: var(--radius);
+  min-height: 44px;
+  padding: 8px 16px;
+  font: inherit;
+  color: var(--text);
+  cursor: pointer;
+}
+.fcm-secondary:hover { color: var(--secondary); background: #e6e2d8; }
+.fcm-secondary:active { background: var(--background); }
+.fcm-secondary:disabled { color: var(--text-muted, #5b6673); cursor: not-allowed; }
+.fcm-secondary-sm { min-height: 36px; padding: 4px 12px; }
+
+.fcm-deck {
+  list-style: none;
+  margin: 0 0 16px;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+.fcm-card-row {
+  display: grid;
+  grid-template-columns: 28px 1fr 1fr 36px;
+  gap: 10px;
+  align-items: center;
+}
+.fcm-card-num {
+  color: var(--text-muted, #5b6673);
+  font-size: 14px;
+  text-align: right;
+}
+.fcm-card-input { min-height: 44px; width: 100%; }
+.fcm-icon-btn {
+  background: none;
+  border: 1px solid transparent;
+  border-radius: 8px;
+  width: 32px;
+  height: 32px;
+  color: var(--text-muted, #5b6673);
+  font-size: 15px;
+  cursor: pointer;
+}
+.fcm-icon-btn:hover { color: var(--accent); border-color: var(--line); }
+
+.fcm-export-row {
+  display: flex;
+  gap: 10px;
+  flex-wrap: wrap;
+  margin-top: 8px;
+}
+.fcm-note { margin: 8px 0 0; color: var(--text-muted, #5b6673); font-size: 14px; }
+
+/* review / flip */
+.fcm-review { display: flex; flex-direction: column; gap: 14px; margin-bottom: 16px; }
+.fcm-flashcard {
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  min-height: 200px;
+  padding: 28px;
+  background: var(--surface);
+  border: none;
+  border-top: 4px solid var(--accent);
+  border-radius: var(--radius-card);
+  font-family: "Zilla Slab", Georgia, serif;
+  font-size: 22px;
+  cursor: pointer;
+  transition: transform 0.15s ease;
+}
+.fcm-flashcard:hover { transform: translateY(-2px); }
+.fcm-flip-hint {
+  position: absolute;
+  bottom: 10px;
+  font-family: "Public Sans", sans-serif;
+  font-size: 13px;
+  color: var(--text-muted, #5b6673);
+}
+.fcm-review-nav {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+}
+.fcm-progress { margin: 0; color: var(--text-muted, #5b6673); font-size: 15px; }
+
+/* saved decks */
+.fcm-library { margin-top: 24px; padding-top: 6px; }
+.fcm-library-title { margin: 0 0 10px; font-weight: 700; }
+.fcm-library ul { list-style: none; margin: 0; padding: 0; display: flex; flex-direction: column; gap: 8px; }
+.fcm-library li { display: flex; align-items: center; gap: 12px; flex-wrap: wrap; }
+.fcm-library-name { font-weight: 600; }
+.fcm-library-count { color: var(--text-muted, #5b6673); font-size: 14px; }
+
+/* printable sheet: hidden on screen, shown by the print stylesheet */
+.fcm-print-sheet { display: none; }
+
+@media print {
+  .fcm-header, .fcm-footer, .fcm-tool-inputs, .fcm-result, .fcm-library,
+  .home-h1, .home-section, .fcm-note { display: none !important; }
+  body, .fcm-tool { background: #fff; border: none; box-shadow: none; padding: 0; }
+  .fcm-print-sheet {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 10mm;
+  }
+  .fcm-print-card {
+    break-inside: avoid;
+    border: 1px solid #999;
+    border-radius: 4mm;
+    padding: 8mm;
+    min-height: 44mm;
+  }
+  .fcm-print-front { font-weight: 700; margin: 0 0 4mm; font-size: 13pt; }
+  .fcm-print-back { margin: 0; font-size: 11pt; border-top: 1px dashed #999; padding-top: 3mm; }
+}
+
+/* ---------- sections below ---------- */
+.home-section {
+  margin: 56px 0 0;
+}
+.home-body {
+  max-width: 70ch;
+  margin: 12px 0 0;
+  line-height: 1.6;
+}
+.home-steps {
+  margin: 20px 0 0;
+  padding: 0;
+  list-style: none;
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+  gap: 20px;
+  counter-reset: step;
+}
+.home-steps li {
+  counter-increment: step;
+  background: var(--surface);
+  border: none;
+  border-radius: var(--radius-card);
+  padding: 20px;
+}
+.home-steps li::before {
+  content: counter(step);
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 28px;
+  height: 28px;
+  border-radius: 50%;
+  background: var(--accent);
+  color: var(--on-accent);
+  font-weight: 700;
+  margin-bottom: 10px;
+}
+.home-steps h3 { margin: 0 0 6px; font-size: 19px; }
+.home-steps p { margin: 0; line-height: 1.55; }
+.home-items {
+  margin: 20px 0 0;
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+  gap: 20px;
+}
+.home-item {
+  background: var(--background);
+  border-radius: var(--radius-card);
+  padding: 20px;
+}
+.home-item h3 { margin: 0 0 6px; font-size: 19px; }
+.home-item p { margin: 0; line-height: 1.55; }
+
+.home-faq { margin: 20px 0 0; max-width: 70ch; }
+.home-faq > div { margin-bottom: 18px; }
+.home-faq dt { font-weight: 700; font-size: 17px; margin-bottom: 4px; }
+.home-faq dd { margin: 0; line-height: 1.6; }
+
+.home-closing {
+  background: var(--surface);
+  border: none;
+  border-radius: var(--radius-card);
+  padding: 28px;
+}
+.home-closing h2 { margin: 0; }
+main p a, main dd a, .home-closing a {
+  color: var(--secondary);
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+.home-closing a:hover { color: var(--accent); }
+
+main { padding-bottom: 72px; }
+
+/* ---------- footer ---------- */
+.fcm-footer {
+  background: var(--surface);
+  padding: 40px 20px 28px;
+}
+.fcm-footer-inner {
+  max-width: 1060px;
+  margin: 0 auto;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 32px;
+}
+.fcm-footer-brand {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  font-family: "Zilla Slab", Georgia, serif;
+  font-size: 19px;
+  font-weight: 600;
+}
+.fcm-footer-groups {
+  display: flex;
+  gap: 48px;
+  flex-wrap: wrap;
+  flex: 1;
+}
+.fcm-footer-title { margin: 0 0 8px; font-weight: 700; font-size: 15px; }
+.fcm-footer-group ul { list-style: none; margin: 0; padding: 0; display: flex; flex-direction: column; gap: 6px; }
+.fcm-footer-link { color: var(--text); text-decoration: none; font-size: 15px; padding: 4px 0; }
+.fcm-footer-link:hover { color: var(--accent); text-decoration: underline; }
+.fcm-footer-note { margin: 16px 0 0; color: var(--text-muted, #5b6673); font-size: 14px; max-width: 70ch; }
+.fcm-smallprint { margin: 12px 0 0; color: var(--text-muted, #5b6673); font-size: 13px; width: 100%; }
+
+/* ---------- phone ---------- */
+@media (max-width: 640px) {
+  .home-h1 { margin-top: 28px; font-size: 28px; }
+  .fcm-tool { padding: 18px; }
+  .fcm-card-row { grid-template-columns: 22px 1fr; grid-auto-rows: auto; }
+  .fcm-card-row .fcm-card-input { grid-column: 2; }
+  .fcm-card-row .fcm-icon-btn { grid-column: 2; justify-self: end; }
+  .fcm-review-nav { flex-wrap: wrap; }
+  .fcm-result-head { align-items: flex-start; }
+  .fcm-footer-groups { gap: 28px; }
+}

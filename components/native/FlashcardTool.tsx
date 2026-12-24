@@ -90,6 +90,7 @@ export default function FlashcardTool({ t, language }: { t: UiStrings; language:
   const [index, setIndex] = useState(0);
   const [flipped, setFlipped] = useState(false);
   const [library, setLibrary] = useState<SavedDeck[]>([]);
+  const [moreOpen, setMoreOpen] = useState(false);
   const notesRef = useRef<HTMLTextAreaElement>(null);
   const sepRef = useRef<HTMLSelectElement>(null);
   const resultRef = useRef<HTMLDivElement>(null);
@@ -324,20 +325,38 @@ export default function FlashcardTool({ t, language }: { t: UiStrings; language:
           {trimmed ? <p className="fcm-note" role="status">{t.deckLimit}</p> : null}
           <div className="fcm-result-head">
             <p className="fcm-count">{formatMessage(t.cardCount, { n: count })}</p>
-            <input
-              className="fcm-deckname"
-              type="text"
-              value={deckName}
-              onChange={(e) => setDeckName(e.target.value)}
-              aria-label={t.deckNameLabel}
-              placeholder={t.defaultDeckName}
-            />
             <div className="fcm-result-actions">
               <button type="button" className="fcm-secondary" onClick={reviewing ? () => setReviewing(false) : startReview}>
                 {reviewing ? t.reviewStop : t.reviewStart}
               </button>
+              <button
+                type="button"
+                className="fcm-secondary"
+                onClick={() => download(`${name}.txt`, "text/tab-separated-values;charset=utf-8", toTsv(cards))}
+              >
+                {t.downloadTsv}
+              </button>
+              <button
+                type="button"
+                className="fcm-secondary"
+                onClick={() => download(`${name}.csv`, "text/csv;charset=utf-8", toCsv(cards))}
+              >
+                {t.downloadCsv}
+              </button>
             </div>
           </div>
+
+          {!reviewing ? (
+            <ul className="fcm-preview" data-tool-preview="">
+              {cards.slice(0, 4).map((card, i) => (
+                <li key={i} className="fcm-preview-row">
+                  <span className="fcm-preview-front">{card.front}</span>
+                  <span className="fcm-preview-back">{card.back || "—"}</span>
+                </li>
+              ))}
+              {count > 4 ? <li className="fcm-preview-more">…</li> : null}
+            </ul>
+          ) : null}
 
           {reviewing ? (
             <div className="fcm-review">
@@ -376,7 +395,29 @@ export default function FlashcardTool({ t, language }: { t: UiStrings; language:
               </div>
             </div>
           ) : (
-            <ol className="fcm-deck">
+            <div className="fcm-more">
+              <button
+                type="button"
+                className="fcm-more-toggle"
+                aria-expanded={moreOpen}
+                onClick={() => setMoreOpen((o) => !o)}
+              >
+                {t.moreOptions}
+              </button>
+              {moreOpen ? (
+              <div className="fcm-more-panel">
+              <div className="fcm-field fcm-more-name">
+                <label htmlFor="fcm-deckname">{t.deckNameLabel}</label>
+                <input
+                  id="fcm-deckname"
+                  className="fcm-input"
+                  type="text"
+                  value={deckName}
+                  onChange={(e) => setDeckName(e.target.value)}
+                  placeholder={t.defaultDeckName}
+                />
+              </div>
+              <ol className="fcm-deck">
               {cards.map((card, i) => (
                 <li key={i} className="fcm-card-row">
                   <span className="fcm-card-num" aria-hidden="true">{i + 1}</span>
@@ -406,34 +447,22 @@ export default function FlashcardTool({ t, language }: { t: UiStrings; language:
                   </button>
                 </li>
               ))}
-            </ol>
+              </ol>
+              <div className="fcm-export-row">
+                <button type="button" className="fcm-secondary" onClick={addCard}>
+                  + {t.addCard}
+                </button>
+                <button type="button" className="fcm-secondary" onClick={doPrint}>
+                  {t.printDeck}
+                </button>
+                <button type="button" className="fcm-secondary" onClick={saveDeck}>
+                  {t.saveDeck}
+                </button>
+              </div>
+              </div>
+              ) : null}
+            </div>
           )}
-
-          <div className="fcm-export-row">
-            <button type="button" className="fcm-secondary" onClick={addCard}>
-              + {t.addCard}
-            </button>
-            <button
-              type="button"
-              className="fcm-secondary"
-              onClick={() => download(`${name}.txt`, "text/tab-separated-values;charset=utf-8", toTsv(cards))}
-            >
-              {t.downloadTsv}
-            </button>
-            <button
-              type="button"
-              className="fcm-secondary"
-              onClick={() => download(`${name}.csv`, "text/csv;charset=utf-8", toCsv(cards))}
-            >
-              {t.downloadCsv}
-            </button>
-            <button type="button" className="fcm-secondary" onClick={doPrint}>
-              {t.printDeck}
-            </button>
-            <button type="button" className="fcm-secondary" onClick={saveDeck}>
-              {t.saveDeck}
-            </button>
-          </div>
           {status ? <p className="fcm-note" role="status" aria-live="polite">{status}</p> : null}
         </div>
       ) : null}

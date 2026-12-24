@@ -38,6 +38,7 @@ const primary = {
   addCard: "Add a card",
   // Review
   reviewStart: "Review these cards",
+  moreOptions: "More options",
   reviewStop: "Back to editing",
   flipCard: "Flip card",
   prevCard: "Previous card",

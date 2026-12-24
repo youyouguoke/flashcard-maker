@@ -6,417 +6,308 @@
   "language": "en",
   "locales": [],
   "routes": [
-  {
-    "path": "/",
-    "contentKey": "home",
-    "title": "Flashcard Maker – Free, No Sign-Up",
-    "description": "Turn your notes into study flashcards in your browser: one card per line, flip to review, print or export to Anki. No sign-up. AI drafting on Plus.",
-    "index": true,
-    "canonical": "/",
-    "navLabel": "Flashcard Maker",
-    "role": "home",
-    "routeArchetype": "home_tool",
-    "indexPolicy": "index",
-    "publicExposure": true,
-    "routeCompositionRequired": true,
-    "compositionIdOrTemplateFamily": null,
-    "coverageMode": "direct_screen",
-    "representativeScreenId": null,
-    "designIrHash": null,
-    "requiredStates": [
-      "empty",
-      "selected_or_uploaded",
-      "processing",
-      "success",
-      "validation_error",
-      "runtime_error",
-      "reset"
-    ],
-    "requiredActions": [
-      "select_or_upload",
-      "preview_source",
-      "start_or_confirm_processing",
-      "preview_result",
-      "download",
-      "replace_or_reset"
-    ],
-    "copyContractRef": "copy:13a8426767e976d1e78c5a88971acc0fde60d80c78fcf8612286d63e4334cfec",
-    "verdict": "not_applicable",
-    "lastModified": "2026-12-24"
-  },
-  {
-    "path": "/pricing/",
-    "contentKey": "pricing",
-    "title": "Flashcard Maker Pricing – Free Core, Plus for AI",
-    "description": "The flashcard maker's core is free with no sign-up. Plus adds cloud AI drafting: $4 a month or $40 a year, 150 generations monthly, cancel anytime.",
-    "index": true,
-    "canonical": "/pricing/",
-    "navLabel": "Pricing",
-    "role": "pricing",
-    "routeArchetype": "pricing",
-    "indexPolicy": "index",
-    "publicExposure": true,
-    "routeCompositionRequired": true,
-    "compositionIdOrTemplateFamily": "route:/pricing/",
-    "coverageMode": "direct_screen",
-    "representativeScreenId": null,
-    "designIrHash": "432cd2664cb5f2363ebb3ec981ffc431bbdbcadc426c6fa62d74c1515640d8b8",
-    "requiredStates": [
-      "plans_ready",
-      "checkout_unavailable_or_removed"
-    ],
-    "requiredActions": [
-      "inspect_plan_limits",
-      "select_plan_or_contact"
-    ],
-    "copyContractRef": "copy:75e059c5a8df44451c19afea48b4288b45ce64256d49a18af4ab94aecc5cbf8b",
-    "verdict": "not_applicable",
-    "lastModified": "2026-12-24"
-  },
-  {
-    "path": "/contact/",
-    "contentKey": "contact",
-    "title": "Contact Flashcard Maker",
-    "description": "Write to Flashcard Maker about a result that looks wrong, a missing feature, a billing question or a deletion request. Every message is read by the site's owner.",
-    "index": true,
-    "canonical": "/contact/",
-    "navLabel": "Contact Flashcard Maker",
-    "routeArchetype": "article_guide",
-    "indexPolicy": "index",
-    "publicExposure": true,
-    "routeCompositionRequired": true,
-    "compositionIdOrTemplateFamily": "route:/contact/",
-    "coverageMode": "inherited_template",
-    "representativeScreenId": null,
-    "designIrHash": "a743c09482b71bae479a13e9ac4b35ae34f1c2c62adad4b6cf423d60a7d113cd",
-    "requiredStates": [
-      "ready"
-    ],
-    "requiredActions": [
-      "navigate_context",
-      "follow_contextual_cta"
-    ],
-    "copyContractRef": "copy:fe75a1bd1e0b2ec797e1e9a7fb5ffe6598e9f0e33a218c791b8edfbc80e66601",
-    "verdict": "not_applicable",
-    "lastModified": "2026-12-24"
-  },
-  {
-    "path": "/privacy/",
-    "contentKey": "privacy",
-    "title": "Privacy Policy – Flashcard Maker",
-    "description": "How Flashcard Maker handles what you paste and what you pay: free tools run in your browser and upload nothing; paid AI generations send your input to the server for that one request.",
-    "index": false,
-    "canonical": "/privacy/",
-    "navLabel": "Privacy Policy – Flashcard Maker",
-    "routeArchetype": "legal",
-    "indexPolicy": "noindex",
-    "publicExposure": true,
-    "routeCompositionRequired": true,
-    "compositionIdOrTemplateFamily": "route:/privacy/",
-    "coverageMode": "inherited_template",
-    "representativeScreenId": null,
-    "designIrHash": "ba239cf9c314c4db2822558a425e1eebfe44aabd81bcae187439746ba4fdb98f",
-    "requiredStates": [
-      "ready"
-    ],
-    "requiredActions": [
-      "navigate_document",
-      "return_to_product"
-    ],
-    "copyContractRef": "copy:b53b889e05ae2b37faf82a2c35d6afb2005441262441f1a8342658ae681ca357",
-    "verdict": "not_applicable",
-    "lastModified": "2026-12-24"
-  },
-  {
-    "path": "/terms/",
-    "contentKey": "terms",
-    "title": "Terms of Use – Flashcard Maker",
-    "description": "The terms for using Flashcard Maker: your content stays yours, the tool is provided as is, Plus renews as priced and can be cancelled anytime, and the site is independent.",
-    "index": false,
-    "canonical": "/terms/",
-    "navLabel": "Terms of Use – Flashcard Maker",
-    "routeArchetype": "legal",
-    "indexPolicy": "noindex",
-    "publicExposure": true,
-    "routeCompositionRequired": true,
-    "compositionIdOrTemplateFamily": "route:/terms/",
-    "coverageMode": "inherited_template",
-    "representativeScreenId": null,
-    "designIrHash": "2ba97b0546630ecf5a3fea459d9a685532d9bd737accee694898422cc3c24d15",
-    "requiredStates": [
-      "ready"
-    ],
-    "requiredActions": [
-      "navigate_document",
-      "return_to_product"
-    ],
-    "copyContractRef": "copy:9d218e3df07a0369cca3830d635d4fa47943630baadb8c9ea918d1dc33131bbf",
-    "verdict": "not_applicable",
-    "lastModified": "2026-12-24"
-  },
-  {
-    "path": "/cookies/",
-    "contentKey": "cookies",
-    "title": "Cookie Notice – Flashcard Maker",
-    "description": "Flashcard Maker sets no advertising or tracking cookies and shows no consent banner, because there is nothing to consent to. What stays in your browser and why.",
-    "index": false,
-    "canonical": "/cookies/",
-    "navLabel": "Cookie Notice – Flashcard Maker",
-    "routeArchetype": "legal",
-    "indexPolicy": "noindex",
-    "publicExposure": true,
-    "routeCompositionRequired": true,
-    "compositionIdOrTemplateFamily": "route:/cookies/",
-    "coverageMode": "inherited_template",
-    "representativeScreenId": null,
-    "designIrHash": "0e08ef1fb2552897eac4460351646721b5c9bb078b895f22645a46c60485087d",
-    "requiredStates": [
-      "ready"
-    ],
-    "requiredActions": [
-      "navigate_document",
-      "return_to_product"
-    ],
-    "copyContractRef": "copy:7789b4c2d3ab21b9ce0db6990d55bdaffc820d9c18953c1c4be5d852786493c3",
-    "verdict": "not_applicable",
-    "lastModified": "2026-12-24"
-  },
-  {
-    "path": "/refund/",
-    "contentKey": "refund",
-    "title": "Flashcard Maker Refunds & Cancellation",
-    "description": "How to cancel the Flashcard Maker Plus plan, what happens after you cancel, and how to request a refund through the contact form.",
-    "index": true,
-    "canonical": "/refund/",
-    "navLabel": "Flashcard Maker Refunds & Cancellation",
-    "routeArchetype": "legal",
-    "indexPolicy": "index",
-    "publicExposure": true,
-    "routeCompositionRequired": true,
-    "compositionIdOrTemplateFamily": "route:/refund/",
-    "coverageMode": "inherited_template",
-    "representativeScreenId": null,
-    "designIrHash": "75f7feb2fc326772c5486ea2a0144602836ed3f8435debe0b576e135f4398c53",
-    "requiredStates": [
-      "ready"
-    ],
-    "requiredActions": [
-      "navigate_document",
-      "return_to_product"
-    ],
-    "copyContractRef": "copy:7eb9b58cadc0d481e7f8f4320189a676e5167f5f91e495b5469291496a126537",
-    "verdict": "not_applicable",
-    "lastModified": "2026-12-24"
-  }
-],
+    {
+      "path": "/",
+      "contentKey": "home",
+      "title": "Flashcard Maker – Free, No Sign-Up",
+      "description": "Turn your notes into study flashcards in your browser: one card per line, flip to review, print or export to Anki. No sign-up. AI drafting on Plus.",
+      "index": true,
+      "canonical": "/",
+      "navLabel": "Flashcard Maker",
+      "role": "home",
+      "routeArchetype": "home_tool",
+      "indexPolicy": "index",
+      "publicExposure": true,
+      "routeCompositionRequired": true,
+      "compositionIdOrTemplateFamily": null,
+      "coverageMode": "direct_screen",
+      "representativeScreenId": null,
+      "designIrHash": null,
+      "requiredStates": [
+        "empty",
+        "selected_or_uploaded",
+        "processing",
+        "success",
+        "validation_error",
+        "runtime_error",
+        "reset"
+      ],
+      "requiredActions": [
+        "select_or_upload",
+        "preview_source",
+        "start_or_confirm_processing",
+        "preview_result",
+        "download",
+        "replace_or_reset"
+      ],
+      "copyContractRef": "copy:13a8426767e976d1e78c5a88971acc0fde60d80c78fcf8612286d63e4334cfec",
+      "verdict": "not_applicable",
+      "lastModified": "2026-12-24"
+    },
+    {
+      "path": "/pricing/",
+      "contentKey": "pricing",
+      "title": "Flashcard Maker Pricing – Free Core, Plus for AI",
+      "description": "The flashcard maker's core is free with no sign-up. Plus adds cloud AI drafting: $4 a month or $40 a year, 150 generations monthly, cancel anytime.",
+      "index": true,
+      "canonical": "/pricing/",
+      "navLabel": "Pricing",
+      "role": "pricing",
+      "routeArchetype": "pricing",
+      "indexPolicy": "index",
+      "publicExposure": true,
+      "routeCompositionRequired": true,
+      "compositionIdOrTemplateFamily": "route:/pricing/",
+      "coverageMode": "direct_screen",
+      "representativeScreenId": null,
+      "designIrHash": "432cd2664cb5f2363ebb3ec981ffc431bbdbcadc426c6fa62d74c1515640d8b8",
+      "requiredStates": [
+        "plans_ready",
+        "checkout_unavailable_or_removed"
+      ],
+      "requiredActions": [
+        "inspect_plan_limits",
+        "select_plan_or_contact"
+      ],
+      "copyContractRef": "copy:75e059c5a8df44451c19afea48b4288b45ce64256d49a18af4ab94aecc5cbf8b",
+      "verdict": "not_applicable",
+      "lastModified": "2026-12-24"
+    },
+    {
+      "path": "/contact/",
+      "contentKey": "contact",
+      "title": "Contact Flashcard Maker",
+      "description": "Write to Flashcard Maker about a result that looks wrong, a missing feature, a billing question or a deletion request. Every message is read by the site's owner.",
+      "index": true,
+      "canonical": "/contact/",
+      "navLabel": "Contact Flashcard Maker",
+      "routeArchetype": "article_guide",
+      "indexPolicy": "index",
+      "publicExposure": true,
+      "routeCompositionRequired": true,
+      "compositionIdOrTemplateFamily": "route:/contact/",
+      "coverageMode": "inherited_template",
+      "representativeScreenId": null,
+      "designIrHash": "a743c09482b71bae479a13e9ac4b35ae34f1c2c62adad4b6cf423d60a7d113cd",
+      "requiredStates": [
+        "ready"
+      ],
+      "requiredActions": [
+        "navigate_context",
+        "follow_contextual_cta"
+      ],
+      "copyContractRef": "copy:fe75a1bd1e0b2ec797e1e9a7fb5ffe6598e9f0e33a218c791b8edfbc80e66601",
+      "verdict": "not_applicable",
+      "lastModified": "2026-12-24"
+    },
+    {
+      "path": "/privacy/",
+      "contentKey": "privacy",
+      "title": "Privacy Policy – Flashcard Maker",
+      "description": "How Flashcard Maker handles what you paste and what you pay: free tools run in your browser and upload nothing; paid AI generations send your input to the server for that one request.",
+      "index": false,
+      "canonical": "/privacy/",
+      "navLabel": "Privacy Policy – Flashcard Maker",
+      "routeArchetype": "legal",
+      "indexPolicy": "noindex",
+      "publicExposure": true,
+      "routeCompositionRequired": true,
+      "compositionIdOrTemplateFamily": "route:/privacy/",
+      "coverageMode": "inherited_template",
+      "representativeScreenId": null,
+      "designIrHash": "ba239cf9c314c4db2822558a425e1eebfe44aabd81bcae187439746ba4fdb98f",
+      "requiredStates": [
+        "ready"
+      ],
+      "requiredActions": [
+        "navigate_document",
+        "return_to_product"
+      ],
+      "copyContractRef": "copy:b53b889e05ae2b37faf82a2c35d6afb2005441262441f1a8342658ae681ca357",
+      "verdict": "not_applicable",
+      "lastModified": "2026-12-24"
+    },
+    {
+      "path": "/terms/",
+      "contentKey": "terms",
+      "title": "Terms of Use – Flashcard Maker",
+      "description": "The terms for using Flashcard Maker: your content stays yours, the tool is provided as is, Plus renews as priced and can be cancelled anytime, and the site is independent.",
+      "index": false,
+      "canonical": "/terms/",
+      "navLabel": "Terms of Use – Flashcard Maker",
+      "routeArchetype": "legal",
+      "indexPolicy": "noindex",
+      "publicExposure": true,
+      "routeCompositionRequired": true,
+      "compositionIdOrTemplateFamily": "route:/terms/",
+      "coverageMode": "inherited_template",
+      "representativeScreenId": null,
+      "designIrHash": "2ba97b0546630ecf5a3fea459d9a685532d9bd737accee694898422cc3c24d15",
+      "requiredStates": [
+        "ready"
+      ],
+      "requiredActions": [
+        "navigate_document",
+        "return_to_product"
+      ],
+      "copyContractRef": "copy:9d218e3df07a0369cca3830d635d4fa47943630baadb8c9ea918d1dc33131bbf",
+      "verdict": "not_applicable",
+      "lastModified": "2026-12-24"
+    },
+    {
+      "path": "/cookies/",
+      "contentKey": "cookies",
+      "title": "Cookie Notice – Flashcard Maker",
+      "description": "Flashcard Maker sets no advertising or tracking cookies and shows no consent banner, because there is nothing to consent to. What stays in your browser and why.",
+      "index": false,
+      "canonical": "/cookies/",
+      "navLabel": "Cookie Notice – Flashcard Maker",
+      "routeArchetype": "legal",
+      "indexPolicy": "noindex",
+      "publicExposure": true,
+      "routeCompositionRequired": true,
+      "compositionIdOrTemplateFamily": "route:/cookies/",
+      "coverageMode": "inherited_template",
+      "representativeScreenId": null,
+      "designIrHash": "0e08ef1fb2552897eac4460351646721b5c9bb078b895f22645a46c60485087d",
+      "requiredStates": [
+        "ready"
+      ],
+      "requiredActions": [
+        "navigate_document",
+        "return_to_product"
+      ],
+      "copyContractRef": "copy:7789b4c2d3ab21b9ce0db6990d55bdaffc820d9c18953c1c4be5d852786493c3",
+      "verdict": "not_applicable",
+      "lastModified": "2026-12-24"
+    },
+    {
+      "path": "/refund/",
+      "contentKey": "refund",
+      "title": "Flashcard Maker Refunds & Cancellation",
+      "description": "How to cancel the Flashcard Maker Plus plan, what happens after you cancel, and how to request a refund through the contact form.",
+      "index": true,
+      "canonical": "/refund/",
+      "navLabel": "Flashcard Maker Refunds & Cancellation",
+      "routeArchetype": "legal",
+      "indexPolicy": "index",
+      "publicExposure": true,
+      "routeCompositionRequired": true,
+      "compositionIdOrTemplateFamily": "route:/refund/",
+      "coverageMode": "inherited_template",
+      "representativeScreenId": null,
+      "designIrHash": "75f7feb2fc326772c5486ea2a0144602836ed3f8435debe0b576e135f4398c53",
+      "requiredStates": [
+        "ready"
+      ],
+      "requiredActions": [
+        "navigate_document",
+        "return_to_product"
+      ],
+      "copyContractRef": "copy:7eb9b58cadc0d481e7f8f4320189a676e5167f5f91e495b5469291496a126537",
+      "verdict": "not_applicable",
+      "lastModified": "2026-12-24"
+    }
+  ],
   "nav": [
-  {
-    "label": "Flashcard Maker",
-    "href": "/"
-  },
-  {
-    "label": "Pricing",
-    "href": "/pricing/"
-  }
-],
+    {
+      "label": "Flashcard Maker",
+      "href": "/"
+    },
+    {
+      "label": "Pricing",
+      "href": "/pricing/"
+    }
+  ],
   "navGroups": [],
   "navMore": [],
   "design": {
-  "background": "#f3f2ee",
-  "surface": "#fffefb",
-  "text": "#1d2733",
-  "accent": "#b3263a",
-  "font": "system-ui, sans-serif"
-},
-  "visual": {
-  "layoutArchetype": "every page is one centred column under the shell; the home's",
-  "navigationModel": "header: mark and wordmark left, Home / Pricing / Contact gro",
-  "heroComposition": "one compact line that reads as the tool's title, centred, th",
-  "radiusFamily": "14px on the card surfaces and plan cards, 10px on buttons, f",
-  "buttonGeometry": "flat solid fills, minimum height 48px, crimson primary with",
-  "surfaceTreatment": "panels are the paper card: one tone step above the ground, n",
-  "backgroundTexture": "none: the paper ground stays clean so the red rule is the on",
-  "dataDisplay": "the deck is the data: cards drawn as index cards with the re",
-  "iconLanguage": "no decorative icon set: the only marks are the red rule and",
-  "sectionSequence": [
-    "tool",
-    "short-answer",
-    "how-it-works",
-    "free-and-no-sign-up-with-the-desk-photograph",
-    "closing-action-back-to-the-tool"
-  ],
-  "density": "comfortable",
-  "motion": "subtle",
-  "motionMotifs": [
-    "the deck fans out from the card edge when made",
-    "a review card flips on its horizontal axis",
-    "the primary button's label changes with readiness"
-  ],
-  "typeScale": 1.4,
-  "headingWeight": 600,
-  "headingCase": "none",
-  "contentMeasure": 70,
-  "maxWidth": 1160,
-  "colors": {
     "background": "#f3f2ee",
     "surface": "#fffefb",
     "text": "#1d2733",
     "accent": "#b3263a",
-    "secondary": "#2e5f8a",
-    "gradient": {
-      "angle": 180,
-      "from": "#ebdad8",
-      "to": "#e0b5b8"
+    "font": "system-ui, sans-serif"
+  },
+  "visual": {
+    "layoutArchetype": "every page is one centred column under the shell; the home's",
+    "navigationModel": "header: mark and wordmark left, Home / Pricing / Contact gro",
+    "heroComposition": "one compact line that reads as the tool's title, centred, th",
+    "radiusFamily": "14px on the card surfaces and plan cards, 10px on buttons, f",
+    "buttonGeometry": "flat solid fills, minimum height 48px, crimson primary with",
+    "surfaceTreatment": "panels are the paper card: one tone step above the ground, n",
+    "backgroundTexture": "none: the paper ground stays clean so the red rule is the on",
+    "dataDisplay": "the deck is the data: cards drawn as index cards with the re",
+    "iconLanguage": "no decorative icon set: the only marks are the red rule and",
+    "sectionSequence": [
+      "tool",
+      "short-answer",
+      "how-it-works",
+      "free-and-no-sign-up-with-the-desk-photograph",
+      "closing-action-back-to-the-tool"
+    ],
+    "density": "comfortable",
+    "motion": "subtle",
+    "motionMotifs": [
+      "the deck fans out from the card edge when made",
+      "a review card flips on its horizontal axis",
+      "the primary button's label changes with readiness"
+    ],
+    "typeScale": 1.4,
+    "headingWeight": 600,
+    "headingCase": "none",
+    "contentMeasure": 70,
+    "maxWidth": 1160,
+    "colors": {
+      "background": "#f3f2ee",
+      "surface": "#fffefb",
+      "text": "#1d2733",
+      "accent": "#b3263a",
+      "secondary": "#2e5f8a",
+      "gradient": {
+        "angle": 180,
+        "from": "#ebdad8",
+        "to": "#e0b5b8"
+      },
+      "font": "'Public Sans', 'Segoe UI', system-ui, sans-serif",
+      "headingFont": "'Zilla Slab', Georgia, serif"
     },
-    "font": "'Public Sans', 'Segoe UI', system-ui, sans-serif",
-    "headingFont": "'Zilla Slab', Georgia, serif"
-  },
-  "variantDefaults": {
-    "hero": "one compact centred line that reads as the page's tool title",
-    "cards": "plan cards as paper cards; the Plus card carries the red rul",
-    "actions": "one quiet closing band whose single action returns to this p",
-    "table": "real tables with tabular figures and grouped rows; no divide",
-    "primaryButton": "solid crimson fill (#b3263a) with paper-white ink, 48px mini",
-    "notReadyButton": "the same crimson at lowered contrast (about 55% opacity of t",
-    "secondaryButton": "underlined quiet link in the secondary blue (#2e5f8a), 24px+",
-    "textInput": "textarea and inputs are paper-white fields (#fffefb) on the",
-    "select": "styled with appearance:none, the same paper fill and edge as",
-    "dropzone": "not used on this tool: the input is a paste textarea; the wh",
-    "slider": "no slider in this tool's flow; if a control ever needs one i"
-  },
-  "aestheticDirection": "",
-  "customDialect": {
-    "space": {
-      "related": 1,
-      "group": 1.2,
-      "section": 1.2
+    "variantDefaults": {
+      "hero": "one compact centred line that reads as the page's tool title",
+      "cards": "plan cards as paper cards; the Plus card carries the red rul",
+      "actions": "one quiet closing band whose single action returns to this p",
+      "table": "real tables with tabular figures and grouped rows; no divide",
+      "primaryButton": "solid crimson fill (#b3263a) with paper-white ink, 48px mini",
+      "notReadyButton": "the same crimson at lowered contrast (about 55% opacity of t",
+      "secondaryButton": "underlined quiet link in the secondary blue (#2e5f8a), 24px+",
+      "textInput": "textarea and inputs are paper-white fields (#fffefb) on the",
+      "select": "styled with appearance:none, the same paper fill and edge as",
+      "dropzone": "not used on this tool: the input is a paste textarea; the wh",
+      "slider": "no slider in this tool's flow; if a control ever needs one i"
     },
-    "displayFloorBoost": 1.1,
-    "textureOpacity": 0,
-    "motion": {
-      "duration": 0.8,
-      "distance": 1,
-      "ease": "cubic-bezier(0.3,0,0.2,1)"
-    }
-  },
-  "firstScreenBrief": "",
-  "brandVoice": {
-    "headline": "Your notes, dealt as cards.",
-    "lede": "Paste your notes, flip through the deck, then print or export it — free, no sign-up."
-  },
-  "signatureObject": "",
-  "subjectInventory": []
-},
-  "composition": {
-  "root": {
-    "type": "shell",
-    "children": [
-      {
-        "type": "nav"
+    "aestheticDirection": "",
+    "customDialect": {
+      "space": {
+        "related": 1,
+        "group": 1.2,
+        "section": 1.2
       },
-      {
-        "type": "hero",
-        "variant": "one compact line that reads as the tool's title, centred, no",
-        "source": "tool",
-        "emphasis": "lead"
-      },
-      {
-        "type": "tool",
-        "variant": "the index card: an oversized card surface whose top edge car",
-        "source": "tool",
-        "capability": "notes-to-deck",
-        "motion": "the deck fans out from the card edge when the deck is made;"
-      },
-      {
-        "type": "prose",
-        "variant": "the short answer under the tool: one lede paragraph",
-        "source": "tool",
-        "emphasis": "quiet"
-      },
-      {
-        "type": "row",
-        "children": [
-          {
-            "type": "group",
-            "span": 7,
-            "children": [
-              {
-                "type": "steps",
-                "variant": "numbered at text size, each step with its heading and one se",
-                "source": "how-it-works"
-              }
-            ]
-          },
-          {
-            "type": "group",
-            "span": 5,
-            "children": [
-              {
-                "type": "media",
-                "variant": "a desk-level photograph set to the column width with a thin",
-                "source": "free-and-no-signup"
-              },
-              {
-                "type": "prose",
-                "source": "free-and-no-signup"
-              }
-            ]
-          }
-        ]
-      },
-      {
-        "type": "actions",
-        "variant": "one quiet closing band whose single action, worded as the to",
-        "source": "free-and-no-signup"
-      },
-      {
-        "type": "footer"
+      "displayFloorBoost": 1.1,
+      "textureOpacity": 0,
+      "motion": {
+        "duration": 0.8,
+        "distance": 1,
+        "ease": "cubic-bezier(0.3,0,0.2,1)"
       }
-    ]
-  }
-},
-  "routeCompositions": {
-  "/pricing/": {
-    "root": {
-      "type": "shell",
-      "children": [
-        {
-          "type": "nav"
-        },
-        {
-          "type": "hero",
-          "variant": "one short headline over the billing toggle, no prose above t",
-          "source": "plans",
-          "emphasis": "lead"
-        },
-        {
-          "type": "row",
-          "children": [
-            {
-              "type": "cards",
-              "variant": "the free card: outline button, quieter than the paid column,",
-              "source": "plans",
-              "span": 4
-            }
-          ]
-        },
-        {
-          "type": "table",
-          "variant": "rows grouped under small headings, the Plus column tinted",
-          "source": "comparison"
-        },
-        {
-          "type": "faq",
-          "variant": "collapsed questions on billing, cancelling and refunds with",
-          "source": "faq"
-        },
-        {
-          "type": "footer"
-        }
-      ]
-    }
+    },
+    "firstScreenBrief": "",
+    "brandVoice": {
+      "headline": "Your notes, dealt as cards.",
+      "lede": "Paste your notes, flip through the deck, then print or export it — free, no sign-up."
+    },
+    "signatureObject": "",
+    "subjectInventory": []
   },
-  "/contact/": {
+  "composition": {
     "root": {
       "type": "shell",
       "children": [
@@ -425,37 +316,34 @@
         },
         {
           "type": "hero",
-          "variant": "one line naming the page, the form directly under it",
-          "source": "write-about",
+          "variant": "one compact line that reads as the tool's title, centred, no",
+          "source": "tool",
           "emphasis": "lead"
+        },
+        {
+          "type": "tool",
+          "variant": "the index card: an oversized card surface whose top edge car",
+          "source": "tool",
+          "capability": "notes-to-deck",
+          "motion": "the deck fans out from the card edge when the deck is made;"
+        },
+        {
+          "type": "prose",
+          "variant": "the short answer under the tool: one lede paragraph",
+          "source": "tool",
+          "emphasis": "quiet"
         },
         {
           "type": "row",
           "children": [
             {
-              "type": "form",
-              "source": "write-about",
+              "type": "group",
               "span": 7,
-              "capability": "send-contact-message",
               "children": [
                 {
-                  "type": "input",
-                  "label": "Your name",
-                  "name": "name",
-                  "required": true
-                },
-                {
-                  "type": "input",
-                  "label": "Your email",
-                  "name": "email",
-                  "required": true,
-                  "inputType": "email"
-                },
-                {
-                  "type": "textarea",
-                  "label": "Your message",
-                  "name": "message",
-                  "required": true
+                  "type": "steps",
+                  "variant": "numbered at text size, each step with its heading and one se",
+                  "source": "how-it-works"
                 }
               ]
             },
@@ -464,56 +352,22 @@
               "span": 5,
               "children": [
                 {
-                  "type": "prose",
-                  "source": "what-to-include"
+                  "type": "media",
+                  "variant": "a desk-level photograph set to the column width with a thin",
+                  "source": "free-and-no-signup"
                 },
                 {
                   "type": "prose",
-                  "source": "limits",
-                  "emphasis": "quiet"
+                  "source": "free-and-no-signup"
                 }
               ]
             }
           ]
         },
         {
-          "type": "footer"
-        }
-      ]
-    }
-  },
-  "/privacy/": {
-    "root": {
-      "type": "shell",
-      "children": [
-        {
-          "type": "nav"
-        },
-        {
-          "type": "hero",
-          "source": "free-lane",
-          "emphasis": "lead"
-        },
-        {
-          "type": "stack",
-          "children": [
-            {
-              "type": "prose",
-              "source": "free-lane"
-            },
-            {
-              "type": "prose",
-              "source": "paid-lane"
-            },
-            {
-              "type": "prose",
-              "source": "accounts-payments"
-            },
-            {
-              "type": "prose",
-              "source": "contact-deletion"
-            }
-          ]
+          "type": "actions",
+          "variant": "one quiet closing band whose single action, worded as the to",
+          "source": "free-and-no-signup"
         },
         {
           "type": "footer"
@@ -521,524 +375,693 @@
       ]
     }
   },
-  "/terms/": {
-    "root": {
-      "type": "shell",
-      "children": [
-        {
-          "type": "nav"
-        },
-        {
-          "type": "hero",
-          "source": "your-content",
-          "emphasis": "lead"
-        },
-        {
-          "type": "stack",
-          "children": [
-            {
-              "type": "prose",
-              "source": "your-content"
-            },
-            {
-              "type": "prose",
-              "source": "service"
-            },
-            {
-              "type": "prose",
-              "source": "subscriptions"
-            },
-            {
-              "type": "prose",
-              "source": "independence"
-            }
-          ]
-        },
-        {
-          "type": "footer"
-        }
-      ]
+  "routeCompositions": {
+    "/pricing/": {
+      "root": {
+        "type": "shell",
+        "children": [
+          {
+            "type": "nav"
+          },
+          {
+            "type": "hero",
+            "variant": "one short headline over the billing toggle, no prose above t",
+            "source": "plans",
+            "emphasis": "lead"
+          },
+          {
+            "type": "row",
+            "children": [
+              {
+                "type": "cards",
+                "variant": "the free card: outline button, quieter than the paid column,",
+                "source": "plans",
+                "span": 4
+              }
+            ]
+          },
+          {
+            "type": "table",
+            "variant": "rows grouped under small headings, the Plus column tinted",
+            "source": "comparison"
+          },
+          {
+            "type": "faq",
+            "variant": "collapsed questions on billing, cancelling and refunds with",
+            "source": "faq"
+          },
+          {
+            "type": "footer"
+          }
+        ]
+      }
+    },
+    "/contact/": {
+      "root": {
+        "type": "shell",
+        "children": [
+          {
+            "type": "nav"
+          },
+          {
+            "type": "hero",
+            "variant": "one line naming the page, the form directly under it",
+            "source": "write-about",
+            "emphasis": "lead"
+          },
+          {
+            "type": "row",
+            "children": [
+              {
+                "type": "form",
+                "source": "write-about",
+                "span": 7,
+                "capability": "send-contact-message",
+                "children": [
+                  {
+                    "type": "input",
+                    "label": "Your name",
+                    "name": "name",
+                    "required": true
+                  },
+                  {
+                    "type": "input",
+                    "label": "Your email",
+                    "name": "email",
+                    "required": true,
+                    "inputType": "email"
+                  },
+                  {
+                    "type": "textarea",
+                    "label": "Your message",
+                    "name": "message",
+                    "required": true
+                  }
+                ]
+              },
+              {
+                "type": "group",
+                "span": 5,
+                "children": [
+                  {
+                    "type": "prose",
+                    "source": "what-to-include"
+                  },
+                  {
+                    "type": "prose",
+                    "source": "limits",
+                    "emphasis": "quiet"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "type": "footer"
+          }
+        ]
+      }
+    },
+    "/privacy/": {
+      "root": {
+        "type": "shell",
+        "children": [
+          {
+            "type": "nav"
+          },
+          {
+            "type": "hero",
+            "source": "free-lane",
+            "emphasis": "lead"
+          },
+          {
+            "type": "stack",
+            "children": [
+              {
+                "type": "prose",
+                "source": "free-lane"
+              },
+              {
+                "type": "prose",
+                "source": "paid-lane"
+              },
+              {
+                "type": "prose",
+                "source": "accounts-payments"
+              },
+              {
+                "type": "prose",
+                "source": "contact-deletion"
+              }
+            ]
+          },
+          {
+            "type": "footer"
+          }
+        ]
+      }
+    },
+    "/terms/": {
+      "root": {
+        "type": "shell",
+        "children": [
+          {
+            "type": "nav"
+          },
+          {
+            "type": "hero",
+            "source": "your-content",
+            "emphasis": "lead"
+          },
+          {
+            "type": "stack",
+            "children": [
+              {
+                "type": "prose",
+                "source": "your-content"
+              },
+              {
+                "type": "prose",
+                "source": "service"
+              },
+              {
+                "type": "prose",
+                "source": "subscriptions"
+              },
+              {
+                "type": "prose",
+                "source": "independence"
+              }
+            ]
+          },
+          {
+            "type": "footer"
+          }
+        ]
+      }
+    },
+    "/cookies/": {
+      "root": {
+        "type": "shell",
+        "children": [
+          {
+            "type": "nav"
+          },
+          {
+            "type": "hero",
+            "source": "no-tracking",
+            "emphasis": "lead"
+          },
+          {
+            "type": "stack",
+            "children": [
+              {
+                "type": "prose",
+                "source": "no-tracking"
+              },
+              {
+                "type": "prose",
+                "source": "local-storage"
+              }
+            ]
+          },
+          {
+            "type": "footer"
+          }
+        ]
+      }
+    },
+    "/refund/": {
+      "root": {
+        "type": "shell",
+        "children": [
+          {
+            "type": "nav"
+          },
+          {
+            "type": "hero",
+            "source": "what-this-covers",
+            "emphasis": "lead"
+          },
+          {
+            "type": "stack",
+            "children": [
+              {
+                "type": "prose",
+                "source": "what-this-covers"
+              },
+              {
+                "type": "prose",
+                "source": "plan-prices"
+              },
+              {
+                "type": "prose",
+                "source": "cancel"
+              },
+              {
+                "type": "prose",
+                "source": "request-refund"
+              },
+              {
+                "type": "prose",
+                "source": "what-free-path-is"
+              }
+            ]
+          },
+          {
+            "type": "footer"
+          }
+        ]
+      }
     }
   },
-  "/cookies/": {
-    "root": {
-      "type": "shell",
-      "children": [
-        {
-          "type": "nav"
-        },
-        {
-          "type": "hero",
-          "source": "no-tracking",
-          "emphasis": "lead"
-        },
-        {
-          "type": "stack",
-          "children": [
-            {
-              "type": "prose",
-              "source": "no-tracking"
-            },
-            {
-              "type": "prose",
-              "source": "local-storage"
-            }
-          ]
-        },
-        {
-          "type": "footer"
-        }
-      ]
-    }
-  },
-  "/refund/": {
-    "root": {
-      "type": "shell",
-      "children": [
-        {
-          "type": "nav"
-        },
-        {
-          "type": "hero",
-          "source": "what-this-covers",
-          "emphasis": "lead"
-        },
-        {
-          "type": "stack",
-          "children": [
-            {
-              "type": "prose",
-              "source": "what-this-covers"
-            },
-            {
-              "type": "prose",
-              "source": "plan-prices"
-            },
-            {
-              "type": "prose",
-              "source": "cancel"
-            },
-            {
-              "type": "prose",
-              "source": "request-refund"
-            },
-            {
-              "type": "prose",
-              "source": "what-free-path-is"
-            }
-          ]
-        },
-        {
-          "type": "footer"
-        }
-      ]
-    }
-  }
-},
   "capabilities": [
-  {
-    "id": "send-contact-message",
-    "title": "Send a message",
-    "summary": "The contact page's message form: cleans the message text and posts it through the site's contact endpoint, replying with a sent confirmation on this page.",
-    "operation": "text-transform",
-    "params": {
-      "pipeline": [
-        "strip-html"
-      ],
-      "sourceInput": "message"
-    },
-    "execution": "client",
-    "privacy": "in-browser",
-    "privacyNote": "Sent only to the site owner to answer the message.",
-    "inputs": [
-      {
-        "id": "name",
-        "kind": "text",
-        "label": "Your name",
-        "required": true
-      },
-      {
-        "id": "email",
-        "kind": "text",
-        "label": "Your email",
-        "required": true
-      },
-      {
-        "id": "message",
-        "kind": "text",
-        "label": "Your message",
-        "required": true
-      }
-    ],
-    "outputs": [
-      {
-        "kind": "text",
-        "label": "Sent confirmation"
-      }
-    ],
-    "states": {
-      "idle": "the form waits, fields empty",
-      "working": "sending, the button shows it",
-      "success": "a sent confirmation under the form",
-      "error": "what was missing or went wrong, by the field",
-      "empty": "No result yet"
-    },
-    "validation": [
-      {
-        "id": "email-shape",
-        "rule": "email must contain @",
-        "message": "Enter a valid email address"
-      }
-    ],
-    "limits": {
-      "notes": "one message per submission"
-    },
-    "telemetry": [
-      "send-contact-message-run"
-    ]
-  }
-],
-  "toolSpecs": [
-  {
-    "id": "notes-to-deck",
-    "title": "Make flashcards",
-    "jtbd": "Turn pasted note text into an editable flashcard deck, one card per line or per front/back separator, preserving each input line as one card, reviewable by flipping and printable and exportable as Anki-compatible TSV or CSV.",
-    "inputs": [
-      {
-        "id": "notes",
-        "kind": "text",
-        "label": "Paste your notes",
-        "placeholder": "One card per line, or front::back on one line",
-        "required": true,
-        "multiline": true,
-        "typical": {
-          "kind": "text",
-          "profile": "a lecture's key facts or a vocabulary list, a few lines to a few hundred"
-        }
-      },
-      {
-        "id": "separator",
-        "kind": "select",
-        "label": "Front/back separator",
-        "options": [
-          {
-            "value": "blank",
-            "label": "None — one card per line"
-          },
-          {
-            "value": "tab",
-            "label": "Tab"
-          },
-          {
-            "value": "::",
-            "label": "::"
-          },
-          {
-            "value": "-",
-            "label": "-"
-          }
-        ]
-      }
-    ],
-    "output": {
-      "label": "Your flashcard deck",
-      "description": "The deck as a card list with a count, a flip-to-review view showing the front and its back together when flipped, and a printable sheet plus Anki-compatible TSV and CSV exports."
-    },
-    "acceptance": [
-      {
-        "id": "one-card-per-line",
-        "given": {
-          "notes": "Tokyo\ncapital of Japan\nKyoto",
-          "separator": "blank"
-        },
-        "expect": [
-          {
-            "kind": "contains",
-            "value": "3 cards"
-          },
-          {
-            "kind": "contains",
-            "value": "Tokyo"
-          },
-          {
-            "kind": "contains",
-            "value": "Kyoto"
-          }
-        ]
-      },
-      {
-        "id": "separator-split",
-        "given": {
-          "notes": "Mitochondria::the powerhouse of the cell\nDNA::carries genetic information",
-          "separator": "::"
-        },
-        "expect": [
-          {
-            "kind": "contains",
-            "value": "2 cards"
-          },
-          {
-            "kind": "contains",
-            "value": "Mitochondria"
-          },
-          {
-            "kind": "contains",
-            "value": "the powerhouse of the cell"
-          }
-        ]
-      },
-      {
-        "id": "export-tsv",
-        "given": {
-          "notes": "DNA::carries genetic information",
-          "separator": "::"
-        },
-        "expect": [
-          {
-            "kind": "contains",
-            "value": "DNA"
-          },
-          {
-            "kind": "contains",
-            "value": "carries genetic information"
-          },
-          {
-            "kind": "contains",
-            "value": "TSV"
-          }
-        ]
-      },
-      {
-        "id": "empty-notes",
-        "given": {
-          "notes": "",
-          "separator": "::"
-        },
-        "expect": [
-          {
-            "kind": "contains",
-            "value": "Paste your notes"
-          }
+    {
+      "id": "send-contact-message",
+      "title": "Send a message",
+      "summary": "The contact page's message form: cleans the message text and posts it through the site's contact endpoint, replying with a sent confirmation on this page.",
+      "operation": "text-transform",
+      "params": {
+        "pipeline": [
+          "strip-html"
         ],
-        "expectedState": "error"
-      }
+        "sourceInput": "message"
+      },
+      "execution": "client",
+      "privacy": "in-browser",
+      "privacyNote": "Sent only to the site owner to answer the message.",
+      "inputs": [
+        {
+          "id": "name",
+          "kind": "text",
+          "label": "Your name",
+          "required": true
+        },
+        {
+          "id": "email",
+          "kind": "text",
+          "label": "Your email",
+          "required": true
+        },
+        {
+          "id": "message",
+          "kind": "text",
+          "label": "Your message",
+          "required": true
+        }
+      ],
+      "outputs": [
+        {
+          "kind": "text",
+          "label": "Sent confirmation"
+        }
+      ],
+      "states": {
+        "idle": "the form waits, fields empty",
+        "working": "sending, the button shows it",
+        "success": "a sent confirmation under the form",
+        "error": "what was missing or went wrong, by the field",
+        "empty": "No result yet"
+      },
+      "validation": [
+        {
+          "id": "email-shape",
+          "rule": "email must contain @",
+          "message": "Enter a valid email address"
+        }
+      ],
+      "limits": {
+        "notes": "one message per submission"
+      },
+      "telemetry": [
+        "send-contact-message-run"
+      ]
+    }
+  ],
+  "toolSpecs": [
+    {
+      "id": "notes-to-deck",
+      "title": "Make flashcards",
+      "jtbd": "Turn pasted note text into an editable flashcard deck, one card per line or per front/back separator, preserving each input line as one card, reviewable by flipping and printable and exportable as Anki-compatible TSV or CSV.",
+      "inputs": [
+        {
+          "id": "notes",
+          "kind": "text",
+          "label": "Paste your notes",
+          "placeholder": "One card per line, or front::back on one line",
+          "required": true,
+          "multiline": true,
+          "typical": {
+            "kind": "text",
+            "profile": "a lecture's key facts or a vocabulary list, a few lines to a few hundred"
+          }
+        },
+        {
+          "id": "separator",
+          "kind": "select",
+          "label": "Front/back separator",
+          "options": [
+            {
+              "value": "blank",
+              "label": "None — one card per line"
+            },
+            {
+              "value": "tab",
+              "label": "Tab"
+            },
+            {
+              "value": "::",
+              "label": "::"
+            },
+            {
+              "value": "-",
+              "label": "-"
+            }
+          ]
+        }
+      ],
+      "output": {
+        "label": "Your flashcard deck",
+        "description": "The deck as a card list with a count, a flip-to-review view showing the front and its back together when flipped, and a printable sheet plus Anki-compatible TSV and CSV exports."
+      },
+      "acceptance": [
+        {
+          "id": "one-card-per-line",
+          "given": {
+            "notes": "Tokyo\ncapital of Japan\nKyoto",
+            "separator": "blank"
+          },
+          "expect": [
+            {
+              "kind": "contains",
+              "value": "3 cards"
+            },
+            {
+              "kind": "contains",
+              "value": "Tokyo"
+            },
+            {
+              "kind": "contains",
+              "value": "Kyoto"
+            }
+          ]
+        },
+        {
+          "id": "separator-split",
+          "given": {
+            "notes": "Mitochondria::the powerhouse of the cell\nDNA::carries genetic information",
+            "separator": "::"
+          },
+          "expect": [
+            {
+              "kind": "contains",
+              "value": "2 cards"
+            },
+            {
+              "kind": "contains",
+              "value": "Mitochondria"
+            },
+            {
+              "kind": "contains",
+              "value": "the powerhouse of the cell"
+            }
+          ]
+        },
+        {
+          "id": "export-tsv",
+          "given": {
+            "notes": "DNA::carries genetic information",
+            "separator": "::"
+          },
+          "expect": [
+            {
+              "kind": "contains",
+              "value": "DNA"
+            },
+            {
+              "kind": "contains",
+              "value": "carries genetic information"
+            },
+            {
+              "kind": "contains",
+              "value": "TSV"
+            }
+          ]
+        },
+        {
+          "id": "empty-notes",
+          "given": {
+            "notes": "",
+            "separator": "::"
+          },
+          "expect": [
+            {
+              "kind": "contains",
+              "value": "Paste your notes"
+            }
+          ],
+          "expectedState": "error"
+        }
+      ],
+      "execution": "client",
+      "privacy": "in-browser",
+      "privacyNote": "The deck is built, reviewed, printed and exported entirely on the visitor's device; nothing is uploaded. Each paid AI generation is a separate cloud lane and sends only the text of that one request."
+    }
+  ],
+  "runtimeRequirements": {
+    "requiresCapability": true,
+    "requiredCapabilityOperations": [
+      "text-transform"
     ],
-    "execution": "client",
-    "privacy": "in-browser",
-    "privacyNote": "The deck is built, reviewed, printed and exported entirely on the visitor's device; nothing is uploaded. Each paid AI generation is a separate cloud lane and sends only the text of that one request."
-  }
-],
-  "runtimeRequirements": {"requiresCapability":true,"requiredCapabilityOperations":["text-transform"],"toolPromises":["Turn pasted note text into an editable flashcard deck, one card per line or per front/back separator, preserving each input line as one card, reviewable by flipping and printable and exportable as Anki-compatible TSV or CSV."],"requiresAuth":true,"requiresBilling":false},
+    "toolPromises": [
+      "Turn pasted note text into an editable flashcard deck, one card per line or per front/back separator, preserving each input line as one card, reviewable by flipping and printable and exportable as Anki-compatible TSV or CSV."
+    ],
+    "requiresAuth": true,
+    "requiresBilling": false
+  },
   "publicSalesAllowed": false,
-  "freeFirstLaunch": {"reason":"no_domain","deferred":["own_domain","google_sign_in","payment_platform"]},
-  "runtimePrivacy": {"analytics":"aggregate","requiresConsent":false},
+  "runtimePrivacy": {
+    "analytics": "aggregate",
+    "requiresConsent": false
+  },
   "demandSelectionHash": "4d6e87c0d467af615bff9639331019ff2ea169f9d752a7be166a47245396e609",
   "assetPlan": [
-  {
-    "path": "/images/flashcards-desk.png",
-    "subject": "A student's hands writing on a stack of index cards at a wooden desk in daylight",
-    "purpose": "",
-    "alt": "Hands writing on index cards at a desk in daylight",
-    "source": "https://images.pexels.com/photos/7319198/pexels-photo-7319198.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
-    "sourcePage": "https://www.pexels.com/photo/empty-tags-placed-near-notebook-7319198/",
-    "license": "pexels-license",
-    "attribution": "Angela Roma via Pexels",
-    "kind": "decorative",
-    "role": "section-media",
-    "route": "/",
-    "sectionId": "free-and-no-signup",
-    "recordKey": null,
-    "generatedSvg": null,
-    "generationPrompt": null,
-    "fallbackQuery": null,
-    "treatment": "Set to the reading column's width in the free-and-no-signup section with a thin paper-white mat and no border; it sits beside the prose, never above the tool.",
-    "caption": "The same habit, on paper: notes in, cards out."
-  },
-  {
-    "path": "/images/entities/trust-payments.svg",
-    "subject": "Card, Apple Pay, Google Pay and Link, processed by Stripe",
-    "purpose": "",
-    "alt": "Card, Apple Pay, Google Pay and Link, processed by Stripe",
-    "source": "ai-generated-original",
-    "sourcePage": null,
-    "license": "ai-generated-original",
-    "attribution": "",
-    "kind": "decorative",
-    "role": "entity-icon",
-    "route": null,
-    "sectionId": null,
-    "recordKey": "trust-payments",
-    "generatedSvg": null,
-    "generationPrompt": null,
-    "fallbackQuery": null
-  },
-  {
-    "path": "/images/entities/cmp-ai.svg",
-    "subject": "Cloud AI generations a month",
-    "purpose": "",
-    "alt": "Cloud AI generations a month",
-    "source": "ai-generated-original",
-    "sourcePage": null,
-    "license": "ai-generated-original",
-    "attribution": "",
-    "kind": "decorative",
-    "role": "entity-icon",
-    "route": null,
-    "sectionId": null,
-    "recordKey": "cmp-ai",
-    "generatedSvg": null,
-    "generationPrompt": null,
-    "fallbackQuery": null
-  },
-  {
-    "path": "/images/entities/cmp-library.svg",
-    "subject": "Local deck library",
-    "purpose": "",
-    "alt": "Local deck library",
-    "source": "ai-generated-original",
-    "sourcePage": null,
-    "license": "ai-generated-original",
-    "attribution": "",
-    "kind": "decorative",
-    "role": "entity-icon",
-    "route": null,
-    "sectionId": null,
-    "recordKey": "cmp-library",
-    "generatedSvg": null,
-    "generationPrompt": null,
-    "fallbackQuery": null
-  },
-  {
-    "path": "/images/entities/cmp-core.svg",
-    "subject": "Draft cards, review, print, export TSV/CSV",
-    "purpose": "",
-    "alt": "Draft cards, review, print, export TSV/CSV",
-    "source": "ai-generated-original",
-    "sourcePage": null,
-    "license": "ai-generated-original",
-    "attribution": "",
-    "kind": "decorative",
-    "role": "entity-icon",
-    "route": null,
-    "sectionId": null,
-    "recordKey": "cmp-core",
-    "generatedSvg": null,
-    "generationPrompt": null,
-    "fallbackQuery": null
-  },
-  {
-    "path": "/images/entities/cmp-fair.svg",
-    "subject": "Watermarks or waiting on results",
-    "purpose": "",
-    "alt": "Watermarks or waiting on results",
-    "source": "ai-generated-original",
-    "sourcePage": null,
-    "license": "ai-generated-original",
-    "attribution": "",
-    "kind": "decorative",
-    "role": "entity-icon",
-    "route": null,
-    "sectionId": null,
-    "recordKey": "cmp-fair",
-    "generatedSvg": null,
-    "generationPrompt": null,
-    "fallbackQuery": null
-  },
-  {
-    "path": "/images/entities/plus-monthly.svg",
-    "subject": "Plus, monthly",
-    "purpose": "",
-    "alt": "Plus, monthly",
-    "source": "ai-generated-original",
-    "sourcePage": null,
-    "license": "ai-generated-original",
-    "attribution": "",
-    "kind": "decorative",
-    "role": "entity-icon",
-    "route": null,
-    "sectionId": null,
-    "recordKey": "plus-monthly",
-    "generatedSvg": null,
-    "generationPrompt": null,
-    "fallbackQuery": null
-  },
-  {
-    "path": "/images/entities/plus-yearly.svg",
-    "subject": "Plus, yearly",
-    "purpose": "",
-    "alt": "Plus, yearly",
-    "source": "ai-generated-original",
-    "sourcePage": null,
-    "license": "ai-generated-original",
-    "attribution": "",
-    "kind": "decorative",
-    "role": "entity-icon",
-    "route": null,
-    "sectionId": null,
-    "recordKey": "plus-yearly",
-    "generatedSvg": null,
-    "generationPrompt": null,
-    "fallbackQuery": null
-  }
-],
+    {
+      "path": "/images/flashcards-desk.png",
+      "subject": "A student's hands writing on a stack of index cards at a wooden desk in daylight",
+      "purpose": "",
+      "alt": "Hands writing on index cards at a desk in daylight",
+      "source": "https://images.pexels.com/photos/7319198/pexels-photo-7319198.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+      "sourcePage": "https://www.pexels.com/photo/empty-tags-placed-near-notebook-7319198/",
+      "license": "pexels-license",
+      "attribution": "Angela Roma via Pexels",
+      "kind": "decorative",
+      "role": "section-media",
+      "route": "/",
+      "sectionId": "free-and-no-signup",
+      "recordKey": null,
+      "generatedSvg": null,
+      "generationPrompt": null,
+      "fallbackQuery": null,
+      "treatment": "Set to the reading column's width in the free-and-no-signup section with a thin paper-white mat and no border; it sits beside the prose, never above the tool.",
+      "caption": "The same habit, on paper: notes in, cards out."
+    },
+    {
+      "path": "/images/entities/trust-payments.svg",
+      "subject": "Card, Apple Pay, Google Pay and Link, processed by Stripe",
+      "purpose": "",
+      "alt": "Card, Apple Pay, Google Pay and Link, processed by Stripe",
+      "source": "ai-generated-original",
+      "sourcePage": null,
+      "license": "ai-generated-original",
+      "attribution": "",
+      "kind": "decorative",
+      "role": "entity-icon",
+      "route": null,
+      "sectionId": null,
+      "recordKey": "trust-payments",
+      "generatedSvg": null,
+      "generationPrompt": null,
+      "fallbackQuery": null
+    },
+    {
+      "path": "/images/entities/cmp-ai.svg",
+      "subject": "Cloud AI generations a month",
+      "purpose": "",
+      "alt": "Cloud AI generations a month",
+      "source": "ai-generated-original",
+      "sourcePage": null,
+      "license": "ai-generated-original",
+      "attribution": "",
+      "kind": "decorative",
+      "role": "entity-icon",
+      "route": null,
+      "sectionId": null,
+      "recordKey": "cmp-ai",
+      "generatedSvg": null,
+      "generationPrompt": null,
+      "fallbackQuery": null
+    },
+    {
+      "path": "/images/entities/cmp-library.svg",
+      "subject": "Local deck library",
+      "purpose": "",
+      "alt": "Local deck library",
+      "source": "ai-generated-original",
+      "sourcePage": null,
+      "license": "ai-generated-original",
+      "attribution": "",
+      "kind": "decorative",
+      "role": "entity-icon",
+      "route": null,
+      "sectionId": null,
+      "recordKey": "cmp-library",
+      "generatedSvg": null,
+      "generationPrompt": null,
+      "fallbackQuery": null
+    },
+    {
+      "path": "/images/entities/cmp-core.svg",
+      "subject": "Draft cards, review, print, export TSV/CSV",
+      "purpose": "",
+      "alt": "Draft cards, review, print, export TSV/CSV",
+      "source": "ai-generated-original",
+      "sourcePage": null,
+      "license": "ai-generated-original",
+      "attribution": "",
+      "kind": "decorative",
+      "role": "entity-icon",
+      "route": null,
+      "sectionId": null,
+      "recordKey": "cmp-core",
+      "generatedSvg": null,
+      "generationPrompt": null,
+      "fallbackQuery": null
+    },
+    {
+      "path": "/images/entities/cmp-fair.svg",
+      "subject": "Watermarks or waiting on results",
+      "purpose": "",
+      "alt": "Watermarks or waiting on results",
+      "source": "ai-generated-original",
+      "sourcePage": null,
+      "license": "ai-generated-original",
+      "attribution": "",
+      "kind": "decorative",
+      "role": "entity-icon",
+      "route": null,
+      "sectionId": null,
+      "recordKey": "cmp-fair",
+      "generatedSvg": null,
+      "generationPrompt": null,
+      "fallbackQuery": null
+    },
+    {
+      "path": "/images/entities/plus-monthly.svg",
+      "subject": "Plus, monthly",
+      "purpose": "",
+      "alt": "Plus, monthly",
+      "source": "ai-generated-original",
+      "sourcePage": null,
+      "license": "ai-generated-original",
+      "attribution": "",
+      "kind": "decorative",
+      "role": "entity-icon",
+      "route": null,
+      "sectionId": null,
+      "recordKey": "plus-monthly",
+      "generatedSvg": null,
+      "generationPrompt": null,
+      "fallbackQuery": null
+    },
+    {
+      "path": "/images/entities/plus-yearly.svg",
+      "subject": "Plus, yearly",
+      "purpose": "",
+      "alt": "Plus, yearly",
+      "source": "ai-generated-original",
+      "sourcePage": null,
+      "license": "ai-generated-original",
+      "attribution": "",
+      "kind": "decorative",
+      "role": "entity-icon",
+      "route": null,
+      "sectionId": null,
+      "recordKey": "plus-yearly",
+      "generatedSvg": null,
+      "generationPrompt": null,
+      "fallbackQuery": null
+    }
+  ],
   "recipeCss": "{--accent:placeholder-replaced-below} :root{--background:#f3f2ee;--surface:#fffefb;--text:#1d2733;--accent:#b3263a;--on-accent:#fffefb;--secondary:#2e5f8a;--line:#d8d4ca;--radius:10px;--radius-card:14px}html{background:var(--background);color:var(--text);font-family:'Public Sans','Segoe UI',system-ui,sans-serif;font-size:17px;line-height:1.6}h1,h2,h3{font-family:'Zilla Slab',Georgia,serif;font-weight:600;line-height:1.15;letter-spacing:0}a{color:var(--secondary)}a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-visible{outline:2px solid var(--secondary);outline-offset:2px}button.ss-primary{background:var(--accent);color:var(--on-accent);border-radius:var(--radius);min-height:48px;padding:12px 24px;font-weight:600}button.ss-primary:hover{background:#9a1e30}button.ss-primary:active{background:#7d1727}button.ss-primary[aria-disabled=\"true\"],button.ss-primary:disabled{background:#c98a92;color:var(--on-accent);cursor:not-allowed}a.ss-secondary,button.ss-secondary{background:none;border:none;color:var(--secondary);text-decoration:underline;text-underline-offset:3px;min-height:24px;padding:4px 2px;font:inherit}a.ss-secondary:hover,button.ss-secondary:hover{color:#1d4468}.ss-drop{background:var(--surface);border:2px dashed var(--line);border-radius:var(--radius);padding:24px;min-height:120px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:12px;cursor:pointer}.ss-drop:hover,.ss-drop.is-over{border-color:var(--accent);background:var(--surface)}.ss-drop .choose{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);min-height:44px;padding:10px 18px;color:var(--text);font:inherit}textarea,input[type=text],input[type=email],input[type=search]{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);padding:12px 14px;font:inherit;color:var(--text)}select{appearance:none;background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);padding:12px 36px 12px 14px;font:inherit;color:var(--text)}input[type=range]{appearance:none;height:6px;border-radius:3px;background:var(--line)}input[type=range]::-webkit-slider-thumb{appearance:none;width:22px;height:22px;border-radius:50%;background:var(--accent)}.index-card{background:var(--surface);border-radius:var(--radius-card)}.index-card::before{content:'';display:block;height:4px;border-radius:var(--radius-card) var(--radius-card) 0 0;background:var(--accent)}",
   "qualityContractVersion": "site-factory-v2.1@2.1.0",
   "runtimeCapabilityTruth": {
-  "executableCapabilityIds": [
-    "send-contact-message",
-    "notes-to-deck"
+    "executableCapabilityIds": [
+      "send-contact-message",
+      "notes-to-deck"
+    ],
+    "authE2E": false,
+    "billingE2E": false,
+    "backendMode": "WORKER_REQUIRED"
+  },
+  "fontLinks": [
+    "https://fonts.googleapis.com/css2?family=Public+Sans:wght@400;700&display=swap",
+    "https://fonts.googleapis.com/css2?family=Zilla+Slab:wght@400;700&display=swap"
   ],
-  "authE2E": false,
-  "billingE2E": false,
-  "backendMode": "WORKER_REQUIRED"
-},
-  "fontLinks": ["https://fonts.googleapis.com/css2?family=Public+Sans:wght@400;700&display=swap","https://fonts.googleapis.com/css2?family=Zilla+Slab:wght@400;700&display=swap"],
   "ogImage": "/images/flashcards-desk.png",
   "brandLogo": "/brand/logo.svg",
   "footerGroups": [
-  {
-    "title": "Product",
-    "links": [
-      {
-        "label": "Flashcard Maker",
-        "href": "/"
-      },
-      {
-        "label": "Pricing",
-        "href": "/pricing/"
-      }
-    ]
-  },
-  {
-    "title": "Help",
-    "links": [
-      {
-        "label": "Contact",
-        "href": "/contact/"
-      },
-      {
-        "label": "Refunds & cancellation",
-        "href": "/refund/"
-      }
-    ]
-  },
-  {
-    "title": "Legal",
-    "links": [
-      {
-        "label": "Privacy policy",
-        "href": "/privacy/"
-      },
-      {
-        "label": "Terms of use",
-        "href": "/terms/"
-      },
-      {
-        "label": "Cookie notice",
-        "href": "/cookies/"
-      }
+    {
+      "title": "Product",
+      "links": [
+        {
+          "label": "Flashcard Maker",
+          "href": "/"
+        },
+        {
+          "label": "Pricing",
+          "href": "/pricing/"
+        }
+      ]
+    },
+    {
+      "title": "Help",
+      "links": [
+        {
+          "label": "Contact",
+          "href": "/contact/"
+        },
+        {
+          "label": "Refunds & cancellation",
+          "href": "/refund/"
+        }
+      ]
+    },
+    {
+      "title": "Legal",
+      "links": [
+        {
+          "label": "Privacy policy",
+          "href": "/privacy/"
+        },
+        {
+          "label": "Terms of use",
+          "href": "/terms/"
+        },
+        {
+          "label": "Cookie notice",
+          "href": "/cookies/"
+        }
+      ]
+    }
+  ],
+  "footerNote": "Flashcard Maker is an independent site run by its owner, not affiliated with Anki, Quizlet or any other study tool. The free tools run entirely in your browser and upload nothing; each paid AI generation sends only that request's text.",
+  "freeFirstLaunch": {
+    "reason": "no_domain",
+    "deferred": [
+      "own_domain",
+      "google_sign_in",
+      "payment_platform"
     ]
   }
-],
-  "footerNote": "Flashcard Maker is an independent site run by its owner, not affiliated with Anki, Quizlet or any other study tool. The free tools run entirely in your browser and upload nothing; each paid AI generation sends only that request's text."
 }

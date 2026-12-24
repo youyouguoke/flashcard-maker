@@ -25,11 +25,21 @@
   display: inline-flex;
   align-items: center;
   gap: 10px;
+  min-width: 0;
   color: var(--text);
   text-decoration: none;
   font-family: "Zilla Slab", Georgia, serif;
   font-size: 20px;
   font-weight: 600;
+}
+.fcm-brand-logo {
+  width: 28px;
+  height: 28px;
+  flex-shrink: 0;
+}
+.fcm-brand-name {
+  min-width: 0;
+  line-height: 1.2;
 }
 .fcm-nav-list {
   display: flex;
@@ -120,6 +130,8 @@
 .fcm-sample-credit { display: block; font-size: 13px; color: var(--text-muted, #5b6673); text-decoration: none; margin-top: 2px; }
 
 .fcm-primary {
+  align-self: flex-start;
+  padding-inline: 36px;
   min-height: 54px;
   border: none;
   border-radius: var(--radius);
@@ -134,10 +146,11 @@
 .fcm-primary:hover { background: #9a1e30; }
 .fcm-primary:active { background: #7d1727; }
 .fcm-primary-notready {
-  background: #c98a92;
+  background: var(--accent);
   cursor: not-allowed;
 }
-.fcm-primary-notready:hover { background: #c98a92; }
+.fcm-primary-notready:hover { background: var(--accent); }
+.fcm-primary-notready:active { background: var(--accent); }
 
 .fcm-error {
   margin: 0;

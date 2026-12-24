@@ -349,13 +349,16 @@ async function handleContact(request, env) {
   const email = typeof body.email === "string" ? body.email.trim() : "";
   const message = typeof body.message === "string" ? body.message.trim() : "";
   const page = typeof body.page === "string" ? body.page.slice(0, 200) : null;
+  const name = typeof body.name === "string" ? body.name.trim().slice(0, 200) : "";
   if (!email || !/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email) || email.length > 200) {
     return json({ ok: false, error: "invalid_email", message: "Please give an email address we can reply to." }, 400);
   }
   if (!message || message.length > 5000) {
     return json({ ok: false, error: "invalid_message", message: "Write your message (up to 5000 characters)." }, 400);
   }
-  await env.DB.prepare(`INSERT INTO shipsite_contact_messages (email, message, page) VALUES (?, ?, ?)`).bind(email, message, page).run();
+  const id = "msg_" + Array.from(crypto.getRandomValues(new Uint8Array(8)), (b) => b.toString(16).padStart(2, "0")).join("");
+  await env.DB.prepare(`INSERT INTO shipsite_contact_messages (id, path, payload, created_at) VALUES (?, ?, ?, ?)`)
+    .bind(id, page ?? "/contact/", JSON.stringify({ name, email, message }), new Date().toISOString()).run();
   return json({ ok: true, message: "Thanks — your message is stored and we will reply by email." });
 }
 

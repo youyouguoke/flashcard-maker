@@ -53,7 +53,7 @@ export function SiteHeader({
       <div className="fcm-header-inner">
         <Link href="/" className="fcm-brand" aria-label={config.brandName}>
           {config.brandLogo ? (
-            <img src={config.brandLogo} alt="" className="brand-logo" />
+            <img src={config.brandLogo} alt="" className="brand-logo fcm-brand-logo" />
           ) : (
             <BrandMark />
           )}

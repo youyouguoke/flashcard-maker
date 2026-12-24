@@ -3,6 +3,7 @@
   "description": "Turn your notes into study flashcards in your browser: one card per line, flip to review, print or export to Anki. No sign-up. AI drafting on Plus.",
   "h1": "Flashcard Maker – Free, No Sign-Up",
   "heroText": "",
+  "hint": "Paste one line of notes per card, split fronts and backs with a separator, then print a two-column sheet or export TSV — free, right in your browser.",
   "ctas": [
     {
       "label": "Make my flashcards",
@@ -20,6 +21,77 @@
       "id": "tool",
       "title": "Your flashcards, straight from your notes",
       "body": "Paste your notes into the tool above and it turns them into an editable deck in seconds. One line becomes one card, or split a card's front and back with a separator you choose (a blank line, a tab, `::` or `-`). Everything runs on your own device: your notes never leave your browser, and every line you pasted appears as its own card."
+    },
+    {
+      "id": "worked-example",
+      "title": "Worked example: eight capital lines to a printable sheet",
+      "body": "Eight pasted lines — one world capital per line — become eight editable cards. On the left is what you type, on the right the printable sheet the tool lays out for you: two columns with dashed cut lines, ready to fold and snip. Edit any line below and the sheet updates as you go, then [open the tool](#tool) with your own notes."
+    },
+    {
+      "id": "how-to-print",
+      "title": "How to print: paper size, two columns, cut lines",
+      "body": "The print sheet is built for a home printer and a pair of scissors. A few settings before you press Print keep it clean.",
+      "steps": [
+        {
+          "title": "Pick A4 or Letter",
+          "body": "The sheet fits both. In the print dialog choose your printer's paper size; margins stay inside the printable area either way."
+        },
+        {
+          "title": "Turn backgrounds on",
+          "body": "The two-column grid and cut lines are drawn in the page, so tick \"Background graphics\" in the print dialog and they print instead of disappearing."
+        },
+        {
+          "title": "Cut along the dashed lines",
+          "body": "Each column is a stack of cards separated by dashed cut lines. Cut down the middle once, then snip each half into cards — eight cards per side, sixteen per sheet when printing double-sided."
+        },
+        {
+          "title": "Keep the deck name",
+          "body": "The sheet carries the deck name you set in the tool, so a pile of cut cards always says which deck it belongs to."
+        }
+      ]
+    },
+    {
+      "id": "double-sided",
+      "title": "Double-sided and fold-pair printing tips",
+      "body": "Printing both sides of a sheet turns 16 cards into a self-checking pile: front on one side, back on the other.",
+      "items": [
+        {
+          "title": "Flip on the long edge",
+          "body": "Choose \"Print on both sides — flip on the long edge\" so the backs land behind their fronts, not upside down."
+        },
+        {
+          "title": "Print a test page first",
+          "body": "Every printer feeds differently. Run one sheet, hold it to the light, and check that each back sits behind its front before printing the whole deck."
+        },
+        {
+          "title": "Fold pairs for mini cards",
+          "body": "Leave a wider gap between a front and its back and cut them as connected pairs: fold once and you have a card that hides its own answer."
+        }
+      ]
+    },
+    {
+      "id": "paper-vs-app",
+      "title": "Paper cards vs app cards: when to print, when to export",
+      "body": "The same deck serves both study modes. Which one to reach for depends on the session, not the tool — print for one, export for the other.",
+      "items": [
+        {
+          "title": "Print when",
+          "body": "You want a screen-free session, a cram pile for the bus, cards you can shuffle by hand, or a cheat sheet you annotate with a pen."
+        },
+        {
+          "title": "Export when",
+          "body": "You study in [Anki](https://apps.ankiweb.net/) or another spaced-repetition app: the TSV/CSV download drops straight into your deck, no retyping needed."
+        },
+        {
+          "title": "Do both",
+          "body": "Many students print the tricky half of a deck for the commute and export the whole deck for evening review. The deck stays editable either way."
+        }
+      ]
+    },
+    {
+      "id": "print-faq",
+      "title": "FAQ: does printing need an account or payment?",
+      "body": "No. You paste your notes, press Make my flashcards, and the deck is yours: [print a two-column review sheet](#tool) straight from your browser's print dialog, or export the deck as TSV or CSV. Nothing here asks for a sign-up or a payment — the whole free tool runs on your own device, and your notes never leave the browser. [Plus](/pricing/), the paid AI drafting plan, stays optional and is never needed to generate, print or export."
     },
     {
       "id": "how-it-works",
@@ -61,6 +133,10 @@
     }
   ],
   "faq": [
+    {
+      "question": "Does printing need an account or payment?",
+      "answer": "No. Paste your notes, generate the cards, and print the two-column review sheet directly in the browser or export TSV/CSV — no sign-up or payment anywhere. The free tool runs entirely on your device; [Plus](/pricing/) AI drafting is optional."
+    },
     {
       "question": "Where are my decks stored?",
       "answer": "In your browser, on your own device. The free tool sends nothing to a server, so your notes and decks stay with you — see the [privacy policy](/privacy/) for exactly what is processed. Keep a copy by exporting the deck as TSV or CSV before you close the tab."

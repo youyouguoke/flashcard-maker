@@ -145,6 +145,7 @@
 }
 .fcm-primary:hover { background: #9a1e30; }
 .fcm-primary:active { background: #7d1727; }
+.fcm-primary { cursor: pointer; }
 .fcm-primary-notready {
   background: var(--accent);
   cursor: not-allowed;
@@ -431,3 +432,77 @@ main { padding-bottom: 72px; }
   .fcm-result-head { align-items: flex-start; }
   .fcm-footer-groups { gap: 28px; }
 }
+
+/* Growth expansion: hint after H1 and the worked example */
+.home-hint {
+  max-width: 68ch;
+  margin: var(--space-2, 12px) 0 0;
+  color: var(--muted, #5b5851);
+  font-size: 0.95rem;
+}
+
+.fcmx-example {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: var(--space-4, 24px);
+  margin-top: var(--space-4, 24px);
+}
+@media (max-width: 760px) {
+  .fcmx-example { grid-template-columns: 1fr; }
+}
+
+.fcmx-pane-label {
+  font-weight: 600;
+  margin: 0 0 var(--space-2, 12px);
+}
+
+.fcmx-notes { display: grid; gap: 6px; }
+.fcmx-note-row { display: grid; grid-template-columns: 1fr 1fr; gap: 6px; }
+.fcmx-note-row input {
+  width: 100%;
+  box-sizing: border-box;
+  border: 1px solid var(--border, #c9c4b8);
+  border-radius: 6px;
+  padding: 6px 8px;
+  font: inherit;
+  font-size: 0.9rem;
+  background: #fffefb;
+}
+.fcmx-small { font-size: 0.85rem; margin: var(--space-2, 12px) 0 0; }
+
+.fcmx-sheet {
+  background: #fffefb;
+  border: 1px solid var(--border, #c9c4b8);
+  border-radius: 8px;
+  padding: 14px;
+  box-shadow: 0 1px 3px rgba(40, 35, 20, 0.08);
+}
+.fcmx-sheet-head {
+  display: flex;
+  justify-content: space-between;
+  font-weight: 600;
+  font-size: 0.85rem;
+  border-bottom: 2px solid var(--border, #c9c4b8);
+  padding-bottom: 6px;
+  margin-bottom: 10px;
+}
+.fcmx-sheet-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 0;
+}
+.fcmx-cell {
+  border: 1px dashed var(--border, #b7b1a3);
+  padding: 8px 10px;
+  min-height: 52px;
+  display: grid;
+  align-content: center;
+  gap: 2px;
+  font-size: 0.85rem;
+  break-inside: avoid;
+}
+.fcmx-cell:nth-child(odd) { border-right-style: dashed; }
+.fcmx-cell-front { font-weight: 600; }
+.fcmx-cell-back { color: var(--muted, #5b5851); }
+.fcmx-cell-empty { grid-column: 1 / -1; color: var(--muted, #5b5851); font-style: italic; }
+.fcmx-cut-note { font-size: 0.75rem; color: var(--muted, #5b5851); margin: 10px 0 0; }

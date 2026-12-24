@@ -2,6 +2,7 @@ import { SiteHeader, SiteFooter } from "@/components/site/SiteChrome";
 import { uiStringsFor, type UiStrings } from "@/lib/ui-strings";
 import type { PageContent, SiteConfig } from "@/lib/content";
 import FlashcardTool from "./FlashcardTool";
+import WorkedExample from "./WorkedExample";
 import "./home-styles.css";
 
 /** Inline copy carries [label](href) links; render them as real anchors. */
@@ -39,6 +40,7 @@ export default function HomePage({
       <main id="main">
         <div className="ss-container">
           <h1 className="home-h1">{content.h1}</h1>
+          {content.hint ? <p className="home-hint">{content.hint}</p> : null}
           <section id="tool" aria-label={toolSection?.title}>
             <FlashcardTool t={t} language={config.language} />
           </section>
@@ -46,7 +48,14 @@ export default function HomePage({
           {after.map((s) => (
             <section key={s.id} id={s.id} className="home-section">
               <h2>{s.title}</h2>
-              {"steps" in s && s.steps ? (
+              {s.id === "worked-example" ? (
+                <>
+                  <p className="home-body">
+                    <LinkedText text={s.body} />
+                  </p>
+                  <WorkedExample />
+                </>
+              ) : "steps" in s && s.steps ? (
                 <>
                   <p className="home-body">
                     <LinkedText text={s.body} />

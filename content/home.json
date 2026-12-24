@@ -1,0 +1,115 @@
+{
+  "title": "Flashcard Maker – Free, No Sign-Up",
+  "description": "Turn your notes into study flashcards in your browser: one card per line, flip to review, print or export to Anki. No sign-up. AI drafting on Plus.",
+  "h1": "Flashcard Maker – Free, No Sign-Up",
+  "heroText": "",
+  "ctas": [
+    {
+      "label": "Make my flashcards",
+      "href": "/",
+      "primary": true
+    },
+    {
+      "label": "See what Plus adds",
+      "href": "/pricing/",
+      "primary": false
+    }
+  ],
+  "sections": [
+    {
+      "id": "tool",
+      "title": "Your flashcards, straight from your notes",
+      "body": "Paste your notes below and this flashcard creator turns them into an editable deck in seconds — one card per line, or split fronts and backs with a separator. Review by flipping, print a clean sheet, or export to Anki-compatible TSV or CSV. Everything runs on your own device: your notes are never uploaded."
+    },
+    {
+      "id": "how-it-works",
+      "title": "How it works",
+      "body": "Three steps, no setup. Each line you paste stays its own card, so your deck keeps the structure you already wrote.",
+      "steps": [
+        {
+          "title": "Paste your notes",
+          "body": "Drop in definitions, vocabulary, formulas or lecture lines. One line becomes one card. Use a separator like a dash or tab to write the front and back of a card on the same line."
+        },
+        {
+          "title": "Edit the deck",
+          "body": "Every card is editable before you study it. Fix a wording, merge two lines, delete what you don't need — the deck you see is the deck you get."
+        },
+        {
+          "title": "Review by flipping",
+          "body": "Study your deck with flip cards, the simplest form of active recall: read the front, say the answer out loud, flip to check. Cards you keep getting wrong stay in the loop."
+        },
+        {
+          "title": "Print or export",
+          "body": "Print a clean two-column sheet for paper review, or download the deck as Anki-compatible TSV or CSV to keep studying in the app you already use."
+        }
+      ]
+    },
+    {
+      "id": "free-and-no-signup",
+      "title": "Free, and no account needed",
+      "body": "Creating decks, reviewing, printing and exporting are free with no sign up — the whole free tool runs in your browser and nothing you paste leaves your device. There is no daily cap on the in-browser card drafting. Flashcard Maker also sells Plus, an ai flashcard generator that reads a whole set of notes on the server and drafts cleaner cards for you — see [what the plans cost](/pricing/).",
+      "items": [
+        {
+          "title": "What stays free",
+          "body": "In-browser drafting with no cap, flip review, printing and Anki-compatible export, no watermark and no account."
+        },
+        {
+          "title": "What Plus adds",
+          "body": "Cloud AI that reads your full notes and drafts better-structured cards, plus a larger local deck library."
+        }
+      ]
+    }
+  ],
+  "faq": [
+    {
+      "question": "Where are my decks stored?",
+      "answer": "In your browser, on your own device. The free tool sends nothing to a server, so your notes and decks stay with you — see the [privacy policy](/privacy/) for exactly what is processed. Keep a copy by exporting the deck as TSV or CSV before you close the tab."
+    },
+    {
+      "question": "Can I make flashcards with images?",
+      "answer": "Not in this version. The tool works with text you paste or type. If your notes contain a diagram, describe it in words on the card's back, or export the deck and add images in Anki."
+    },
+    {
+      "question": "How many cards can I make?",
+      "answer": "The free in-browser drafting has no cap. The deck library on your device holds up to 20 decks of 200 cards on the free plan; Plus raises that to 100 decks of 1,000 cards."
+    },
+    {
+      "question": "Is Flashcard Maker affiliated with Anki or Quizlet?",
+      "answer": "No. Flashcard Maker is an independent site run by its owner, not affiliated with Anki, Quizlet or any other study tool — the [terms of use](/terms/) say this in full. TSV export follows Anki's import format so your deck works there, and that is the whole connection. Questions about it go through [the contact page](/contact/)."
+    }
+  ],
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "SoftwareApplication",
+        "name": "Flashcard Maker",
+        "applicationCategory": "EducationalApplication",
+        "operatingSystem": "Any (runs in the browser)",
+        "description": "Turn pasted notes into an editable flashcard deck in your browser. Flip-card review, printing and Anki-compatible TSV/CSV export, no sign-up.",
+        "offers": [
+          {
+            "@type": "Offer",
+            "name": "Free",
+            "price": "0",
+            "priceCurrency": "USD"
+          },
+          {
+            "@type": "Offer",
+            "name": "Plus",
+            "price": "4",
+            "priceCurrency": "USD",
+            "description": "150 cloud AI generations a month, billed monthly"
+          },
+          {
+            "@type": "Offer",
+            "name": "Plus (yearly)",
+            "price": "40",
+            "priceCurrency": "USD",
+            "description": "150 cloud AI generations a month, billed yearly"
+          }
+        ]
+      }
+    ]
+  }
+}

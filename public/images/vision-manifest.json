@@ -1,0 +1,38 @@
+{
+  "version": 1,
+  "updatedAt": "2026-12-24T09:28:48.284Z",
+  "assets": {
+    "/images/flashcards-desk.png": {
+      "path": "/images/flashcards-desk.png",
+      "width": 1880,
+      "height": 1253,
+      "orientation": "landscape",
+      "dominantColors": [],
+      "contentDescription": "Top-down view of a wooden desk with blank index cards fanned on a metal ring, a kraft cover card, an open spiral notebook held by a binder clip, and blurred plant leaves at the edge.",
+      "subjectTags": [
+        "index-cards",
+        "desk",
+        "notebook",
+        "study",
+        "stationery",
+        "wood"
+      ],
+      "composition": "full-scene",
+      "textDensity": "none",
+      "qualityScore": 85,
+      "suitableRoles": [
+        "hero-subject",
+        "section-media",
+        "gallery-media",
+        "atmospheric-background"
+      ],
+      "usage": "page",
+      "annotator": "vlm",
+      "annotatedAt": "2026-12-24T09:28:48.284Z",
+      "sourceEtag": "a099126e9d6538f1dd262e683df2e22d"
+    }
+  },
+  "vision": {
+    "lastVlmSuccessAt": "2026-12-24T09:28:48.284Z"
+  }
+}

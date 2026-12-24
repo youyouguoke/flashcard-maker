@@ -1,0 +1,24 @@
+{
+  "title": "Cookie Notice – Flashcard Maker",
+  "description": "Flashcard Maker sets no advertising or tracking cookies and shows no consent banner, because there is nothing to consent to. What stays in your browser and why.",
+  "h1": "Cookie notice",
+  "heroText": "",
+  "ctas": [],
+  "sections": [
+    {
+      "id": "no-tracking",
+      "title": "No ad or tracking cookies",
+      "body": "This site sets no advertising cookies, no tracking cookies and no cross-site identifiers, so there is no consent banner: there is nothing to consent to. We do not run ad networks or third-party trackers."
+    },
+    {
+      "id": "local-storage",
+      "title": "What stays in your browser",
+      "body": "The tool keeps your decks in your browser's local storage so they survive closing the tab; that storage is on your device and is cleared when you clear your browser data. If you buy Plus, the checkout is a Stripe page and Stripe sets its own cookies there under its own notice."
+    }
+  ],
+  "schema": {
+    "@context": "https://schema.org",
+    "@type": "WebPage",
+    "name": "Cookie Notice – Flashcard Maker"
+  }
+}

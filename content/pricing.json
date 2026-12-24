@@ -1,0 +1,205 @@
+{
+  "title": "Flashcard Maker Pricing – Free Core, Plus for AI",
+  "description": "The flashcard maker's core is free with no sign-up. Plus adds cloud AI drafting: $4 a month or $40 a year, 150 generations monthly, cancel anytime.",
+  "h1": "Flashcard Maker pricing",
+  "heroText": "",
+  "ctas": [
+    {
+      "label": "Start free in the browser",
+      "href": "/",
+      "primary": false
+    },
+    {
+      "label": "Get Plus monthly",
+      "href": "/pricing/",
+      "primary": true,
+      "action": "checkout",
+      "product": "plus",
+      "provider": "stripe"
+    },
+    {
+      "label": "Get Plus yearly",
+      "href": "/pricing/",
+      "primary": false,
+      "action": "checkout",
+      "product": "plus-annual",
+      "provider": "stripe"
+    }
+  ],
+  "sections": [
+    {
+      "id": "plans",
+      "title": "Plans",
+      "body": "For students who want cards from their notes in minutes. The free plan does the whole core job in your browser; Plus is for exam season, when you'd rather hand the drafting to AI. Billing defaults to monthly; yearly saves 17%.",
+      "items": [
+        {
+          "title": "Free — $0",
+          "body": "For anyone with notes to turn into cards. Paste-to-deck, flip review, printing and Anki-compatible TSV/CSV export, no sign-up, in-browser drafting with no cap. Local library of 20 decks, 200 cards each. No cloud AI."
+        },
+        {
+          "title": "Plus — $4 a month",
+          "body": "Best for exam season. AI reads your whole notes and drafts cleaner, better-structured cards: 150 generations a month, up to 1,000 cards per generation. Library grows to 100 decks, 1,000 cards per deck. Everything in Free, cancel anytime."
+        },
+        {
+          "title": "Plus yearly — $3.33 a month",
+          "body": "Same AI lane for a full school year. Billed $40 yearly — save 17% against monthly. Same 150 generations a month and the same library limits as monthly Plus. Cancel anytime."
+        }
+      ],
+      "table": {
+        "caption": "Verified payment methods",
+        "columns": [
+          "Payments"
+        ],
+        "rows": [
+          {
+            "cells": [
+              "Card, Apple Pay, Google Pay and Link, processed by Stripe"
+            ],
+            "status": "working",
+            "recordKey": "trust-payments",
+            "observedAt": "2026-12-24",
+            "sourceUrl": "https://stripe.com/"
+          }
+        ],
+        "lastCheckedAt": "2026-12-24"
+      }
+    },
+    {
+      "id": "comparison",
+      "title": "What separates the plans",
+      "body": "One row per difference, nothing else.",
+      "table": {
+        "caption": "Free vs Plus",
+        "columns": [
+          "Free",
+          "Plus (both billing periods)"
+        ],
+        "rows": [
+          {
+            "cells": [
+              "Cloud AI generations a month",
+              "0"
+            ],
+            "status": "working",
+            "recordKey": "cmp-ai",
+            "observedAt": "2026-12-24",
+            "sourceUrl": "https://site.example/pricing/"
+          },
+          {
+            "cells": [
+              "Local deck library",
+              "20 decks, 200 cards each"
+            ],
+            "status": "working",
+            "recordKey": "cmp-library",
+            "observedAt": "2026-12-24",
+            "sourceUrl": "https://site.example/pricing/"
+          },
+          {
+            "cells": [
+              "Draft cards, review, print, export TSV/CSV",
+              "Yes, no sign-up"
+            ],
+            "status": "working",
+            "recordKey": "cmp-core",
+            "observedAt": "2026-12-24",
+            "sourceUrl": "https://site.example/pricing/"
+          },
+          {
+            "cells": [
+              "Watermarks or waiting on results",
+              "None"
+            ],
+            "status": "working",
+            "recordKey": "cmp-fair",
+            "observedAt": "2026-12-24",
+            "sourceUrl": "https://site.example/pricing/"
+          }
+        ],
+        "lastCheckedAt": "2026-12-24"
+      }
+    },
+    {
+      "id": "faq",
+      "title": "Billing questions",
+      "body": "Answers to the billing questions buyers ask before and after checkout."
+    }
+  ],
+  "faq": [
+    {
+      "question": "When am I charged, and how often?",
+      "answer": "Monthly Plus charges $4 today and renews at $4 on the same date each month. Yearly Plus charges $40 today and renews at $40 once a year. The checkout page shows these terms before you pay."
+    },
+    {
+      "question": "How do I cancel Plus?",
+      "answer": "Anytime, no reason needed. Cancelling stops the next renewal; you keep Plus until the end of the period you already paid for, then the account returns to Free. Your locally stored decks and export keep working on Free."
+    },
+    {
+      "question": "Can I get a refund?",
+      "answer": "Refunds follow the refund policy: if a billing mistake or a technical fault on our side left you without the paid feature you bought, write to us and we make it right. The details are on the [refund policy](/refund/) page."
+    },
+    {
+      "question": "What happens to my free decks if I never pay?",
+      "answer": "Nothing changes. The free plan keeps full creating, reviewing, printing and export with no sign-up, and paying is only ever required for the cloud AI drafting itself."
+    }
+  ],
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Flashcard Maker",
+            "item": "https://site.example/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Pricing",
+            "item": "https://site.example/pricing/"
+          }
+        ]
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "When am I charged, and how often?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Monthly Plus charges $4 today and renews at $4 on the same date each month. Yearly Plus charges $40 today and renews at $40 once a year. The checkout page shows these terms before you pay."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How do I cancel Plus?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Anytime, no reason needed. Cancelling stops the next renewal; you keep Plus until the end of the period you already paid for, then the account returns to Free. Your locally stored decks and export keep working on Free."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Can I get a refund?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Refunds follow the refund policy: if a billing mistake or a technical fault on our side left you without the paid feature you bought, write to us and we make it right."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "What happens to my free decks if I never pay?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Nothing changes. The free plan keeps full creating, reviewing, printing and export with no sign-up, and paying is only ever required for the cloud AI drafting itself."
+            }
+          }
+        ]
+      }
+    ]
+  }
+}

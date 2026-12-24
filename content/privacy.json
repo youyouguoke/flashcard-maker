@@ -1,0 +1,34 @@
+{
+  "title": "Privacy Policy – Flashcard Maker",
+  "description": "How Flashcard Maker handles what you paste and what you pay: free tools run in your browser and upload nothing; paid AI generations send your input to the server for that one request.",
+  "h1": "Privacy policy",
+  "heroText": "",
+  "ctas": [],
+  "sections": [
+    {
+      "id": "free-lane",
+      "title": "What the free tool processes",
+      "body": "The free flashcard maker runs entirely in your browser. The text you paste never leaves your device: no upload, no server copy, no analytics on your notes. Decks you keep are stored in your own browser and stay there until you export or delete them."
+    },
+    {
+      "id": "paid-lane",
+      "title": "What Plus processes",
+      "body": "A Plus AI generation sends the notes for that one request to this site's server, which forwards them to a cloud AI model to draft cards, then returns the result. The request is processed only for that generation."
+    },
+    {
+      "id": "accounts-payments",
+      "title": "Accounts and payments",
+      "body": "Sign-in exists only through a purchase, and the account holds your email address and your billing state with the remaining generation count. Payments are handled by Stripe; we see the payment record, never your card details."
+    },
+    {
+      "id": "contact-deletion",
+      "title": "Questions and deletion",
+      "body": "Write through [the contact page](/contact/) to ask what is stored under your email or to have it deleted; we act on deletion requests within a reasonable time and confirm once done."
+    }
+  ],
+  "schema": {
+    "@context": "https://schema.org",
+    "@type": "WebPage",
+    "name": "Privacy Policy – Flashcard Maker"
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "name": "Flashcard Maker",
+  "short_name": "Flashcard Maker",
+  "description": "Make flashcards online for free. Paste your notes, flip to review, then print or export your deck to Anki. No sign-up, no limits.",
+  "start_url": "/",
+  "display": "browser",
+  "background_color": "#f3f2ee",
+  "theme_color": "#f3f2ee",
+  "icons": [
+    {
+      "src": "/favicon.svg",
+      "type": "image/svg+xml",
+      "sizes": "any"
+    }
+  ]
+}

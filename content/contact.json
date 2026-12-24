@@ -1,0 +1,35 @@
+{
+  "title": "Contact Flashcard Maker",
+  "description": "Write to Flashcard Maker about a result that looks wrong, a missing feature, a billing question or a deletion request. Every message is read by the site's owner.",
+  "h1": "Contact Flashcard Maker",
+  "heroText": "",
+  "ctas": [
+    {
+      "label": "Back to making flashcards",
+      "href": "/",
+      "primary": false
+    }
+  ],
+  "sections": [
+    {
+      "id": "write-about",
+      "title": "What to write about",
+      "body": "The message form below goes straight to the site's owner. Use it for a deck or export that looks wrong, a card format the tool is missing, a Plus billing question, or a request to delete data connected to a payment."
+    },
+    {
+      "id": "what-to-include",
+      "title": "What to include",
+      "body": "For a wrong result: the exact text you pasted and the result you expected, so it can be reproduced. For a billing question: the date and amount of the charge. For a deletion request: the email address the payment was made with. You will usually get a reply within a few days."
+    },
+    {
+      "id": "limits",
+      "title": "What we cannot help with",
+      "body": "We cannot recover a deck you did not export before clearing your browser, and we cannot tutor your course material or write your cards for you outside the tool. Support for Anki itself belongs with Anki's own documentation and community."
+    }
+  ],
+  "schema": {
+    "@context": "https://schema.org",
+    "@type": "ContactPage",
+    "name": "Contact Flashcard Maker"
+  }
+}

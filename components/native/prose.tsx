@@ -86,10 +86,23 @@ export function ProseSection({ s }: { s: PageSection }) {
   );
 }
 
-export function ProseFaq({ faq, title }: { faq: { question: string; answer: string }[]; title: string }) {
+export function ProseFaq({
+  faq,
+  title,
+  intro,
+}: {
+  faq: { question: string; answer: string }[];
+  title: string;
+  intro?: string;
+}) {
   return (
     <section id="faq" className="fcm-prose-section">
       <h2>{title}</h2>
+      {intro ? (
+        <p className="fcm-prose-body">
+          <LinkedText text={intro} />
+        </p>
+      ) : null}
       <dl className="fcm-faq">
         {faq.map((f) => (
           <div key={f.question}>

@@ -36,7 +36,7 @@
         },
         {
           "title": "Plus yearly — $3.33 a month",
-          "body": "Same AI lane for a full school year. Billed $40 yearly — save 17% against monthly. Same 150 generations a month and the same library limits as monthly Plus. Cancel anytime."
+          "body": "Same AI lane for a full school year. Billed $40 yearly — save 17% against monthly. The same monthly generation allowance and library limits as monthly Plus. Cancel anytime."
         }
       ],
       "table": {
@@ -121,7 +121,7 @@
   "faq": [
     {
       "question": "When am I charged, and how often?",
-      "answer": "Monthly Plus charges $4 today and renews at $4 on the same date each month. Yearly Plus charges $40 today and renews at $40 once a year. The checkout page shows these terms before you pay."
+      "answer": "Monthly Plus charges $4 today and renews at $4 on the same date each month. Yearly Plus is billed once, for the year you chose on the plan above, and renews at that same amount once a year. The checkout page shows these terms before you pay."
     },
     {
       "question": "How do I cancel Plus?",
@@ -164,7 +164,7 @@
             "name": "When am I charged, and how often?",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "Monthly Plus charges $4 today and renews at $4 on the same date each month. Yearly Plus charges $40 today and renews at $40 once a year. The checkout page shows these terms before you pay."
+              "text": "Monthly Plus charges $4 today and renews at $4 on the same date each month. Yearly Plus is billed once, for the year you chose on the plan above, and renews at that same amount once a year. The checkout page shows these terms before you pay."
             }
           },
           {

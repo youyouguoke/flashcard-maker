@@ -62,7 +62,10 @@ export default function PricingPage({
 }) {
   const plans = content.sections.find((s) => s.id === "plans");
   const comparison = content.sections.find((s) => s.id === "comparison");
-  const other = content.sections.filter((s) => s.id !== "plans" && s.id !== "comparison");
+  const other = content.sections.filter(
+    (s) => s.id !== "plans" && s.id !== "comparison" && s.id !== "faq"
+  );
+  const faqIntro = content.sections.find((s) => s.id === "faq")?.body;
   const startCta = content.ctas.find((c) => !("action" in c && c.action === "checkout"));
 
   return (
@@ -112,7 +115,7 @@ export default function PricingPage({
           ))}
 
           {content.faq && content.faq.length > 0 ? (
-            <ProseFaq faq={content.faq} title="Billing questions" />
+            <ProseFaq faq={content.faq} title="Billing questions" intro={faqIntro} />
           ) : null}
         </div>
       </main>

@@ -108,8 +108,9 @@ export default function HomePage({
           <section className="home-section home-closing">
             <h2>Ready to turn notes into cards?</h2>
             <p className="home-body">
-              Paste them into the maker's <strong>Your notes</strong> box above
-              and press <a href="#tool">Make my flashcards</a>.
+              Paste them into the maker's <strong>Your notes</strong> box above —{" "}
+              <a href="#tool">Paste your notes first</a>, then{" "}
+              <strong>Make my flashcards</strong> turns them into the deck.
             </p>
           </section>
         </div>

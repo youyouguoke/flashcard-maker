@@ -1056,6 +1056,7 @@
     }
   ],
   "footerNote": "Flashcard Maker is an independent site run by its owner, not affiliated with Anki, Quizlet or any other study tool. The free tools run entirely in your browser and upload nothing; each paid AI generation sends only that request's text.",
+  "attribution": false,
   "freeFirstLaunch": {
     "reason": "no_domain",
     "deferred": [
@@ -1064,6 +1065,5 @@
       "payment_platform"
     ]
   },
-  "attribution": false,
   "googleSiteVerification": "dsvNRy-q5z4BSSHNVsjI4G8WHzU6HXlNrN_i_VO1qOw"
 }

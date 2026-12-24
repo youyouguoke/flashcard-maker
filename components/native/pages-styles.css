@@ -148,7 +148,7 @@
 .fcm-plans {
   display: grid;
   gap: 18px;
-  grid-template-columns: repeat(auto-fit, minmax(340px, 1fr));
+  grid-template-columns: repeat(auto-fit, minmax(min(340px, 100%), 1fr));
   margin-top: 8px;
 }
 .fcm-plan {

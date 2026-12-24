@@ -60,6 +60,7 @@ const primary = {
   // Errors and states
   emptyError: "Paste your notes first — one card per line, or front::back on one line.",
   sampleButton: "Try a sample deck",
+  sampleCredit: "Sample notes: world capitals, split on ::",
   startOver: "Start over",
 } satisfies Record<string, string>;
 

@@ -293,8 +293,9 @@ export default function FlashcardTool({ t, language }: { t: UiStrings; language:
             <option value="::">{t.sepColon}</option>
             <option value="-">{t.sepDash}</option>
           </select>
-          <button type="button" className="fcm-sample-link" data-shipsite-sample="" onClick={loadSample}>
+          <button type="button" className="fcm-sample-link" data-shipsite-sample="" data-shipsite-example="" onClick={loadSample}>
             {t.sampleButton}
+            <span className="fcm-sample-credit" data-shipsite-example-credit="">{t.sampleCredit}</span>
           </button>
         </div>
         <button
@@ -302,7 +303,6 @@ export default function FlashcardTool({ t, language }: { t: UiStrings; language:
           className={`fcm-primary primary ${ready ? "fcm-primary-ready" : "fcm-primary-notready"}`}
           data-tool-primary=""
           data-jtbd-action={ready ? undefined : "notes-empty"}
-          aria-pressed="false"
           onClick={makeDeck}
         >
           {ready ? t.makeDeck : t.pasteFirst}

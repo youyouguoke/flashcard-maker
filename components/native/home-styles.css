@@ -117,6 +117,7 @@
   cursor: pointer;
 }
 .fcm-sample-link:hover { color: #1d4468; }
+.fcm-sample-credit { display: block; font-size: 13px; color: var(--text-muted, #5b6673); text-decoration: none; margin-top: 2px; }
 
 .fcm-primary {
   min-height: 54px;

@@ -1,6 +1,6 @@
 {
   "title": "Pricing – Flashcard Maker",
-  "description": "Flashcard Maker pricing: the browser tool is free. Pro is $3 a month for 100 cloud generations, Pro yearly is $30 a year, and the Cram Pass is $2 for 7 days.",
+  "description": "Flashcard Maker pricing: the browser tool is free. Pro is $3 a month, Pro yearly is $30 a year, and the Cram Pass is $2 for 7 days.",
   "h1": "Flashcard Maker pricing",
   "heroText": "These plans are for students who want more than hand-written cards: pay only if you want whole decks drafted for you from your notes. Making, flipping, printing and exporting cards stays free for everyone, with no account. Refunds and cancellation are on the [refund page](/refund/).",
   "ctas": [
@@ -22,11 +22,11 @@
         },
         {
           "title": "Pro — $3 a month",
-          "body": "Skip the typing: 100 cloud generations a month, each drafting a deck from the notes you paste. Renews monthly, cancel anytime."
+          "body": "Skip the typing: cloud generations draft a deck from the notes you paste. Renews monthly, cancel anytime."
         },
         {
           "title": "Pro yearly — $30 a year",
-          "body": "The same 100 cloud generations a month, at $2.50 a month. Save 17% against monthly; billed $30 once a year."
+          "body": "The same monthly cloud generation allowance, at $2.50 a month. Save 17% against monthly; billed $30 once a year."
         },
         {
           "title": "Cram Pass — $2 once",
@@ -107,7 +107,7 @@
     },
     {
       "question": "Do unused generations roll over?",
-      "answer": "No. Pro's 100 generations per month and the Cram Pass's 30 generations over its 7 days do not roll over. The free maker has no allowance at all, so it is always available either way."
+      "answer": "No. Unused Pro and Cram Pass generations do not roll over. The free maker has no allowance at all, so it is always available either way."
     },
     {
       "question": "Can I cancel Pro?",
@@ -143,14 +143,14 @@
             "name": "Pro",
             "price": "3",
             "priceCurrency": "USD",
-            "description": "100 cloud flashcard generations a month"
+            "description": "Cloud flashcard drafts from pasted notes, billed monthly"
           },
           {
             "@type": "Offer",
             "name": "Pro yearly",
             "price": "30",
             "priceCurrency": "USD",
-            "description": "100 cloud flashcard generations a month, billed yearly"
+            "description": "Cloud flashcard drafts from pasted notes, billed yearly"
           },
           {
             "@type": "Offer",

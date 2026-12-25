@@ -17,15 +17,24 @@
 :root {
   --text-muted: #9fb0aa;
   --secondary: #a9c7d4;
-  --secondary-ink: #101a16;
+  --secondary-ink: #8a9a92;
+  --secondary-soft: #c3d8e2;
+  --secondary-line: #8fb3c2;
   --on-accent: #22302a;
   --accent-soft: #3a321a;
   --accent-line: #f2b705;
   --ok: #8fd6a8;
   --ok-ink: #0e2417;
+  --ok-soft: #16301f;
+  --ok-line: #2f5a40;
   --warn: #f2b705;
+  --warn-ink: #2a230a;
+  --warn-soft: #3a321a;
+  --warn-line: #6b5a1c;
   --bad: #ffb4a2;
   --bad-ink: #2a0d08;
+  --bad-soft: #3a1f18;
+  --bad-line: #6b3a30;
   --radius-card: 14px;
 }
 

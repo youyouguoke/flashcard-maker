@@ -53,7 +53,7 @@
 /* Prose pages */
 .fcm-prose {
   max-width: 780px;
-  margin: 0 auto;
+  margin: 0;
   padding-bottom: clamp(40px, 6vw, 72px);
 }
 .fcm-prose-section {

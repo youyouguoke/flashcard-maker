@@ -273,8 +273,6 @@ export default function FlashcardTool({ t, language }: { t: UiStrings; language:
               if (error) setError(null);
             }}
             rows={6}
-            placeholder={t.notesHint}
-            spellCheck={false}
             aria-describedby="fcm-notes-hint"
             data-tool-input="notes"
           />

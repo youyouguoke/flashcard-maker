@@ -4,6 +4,7 @@
    Chrome stays quiet; the index-card surface is the one signature. */
 
 .ss-container {
+  inline-size: min(960px, 100% - 40px);
   max-width: 960px;
   margin: 0 auto;
   padding: 0 20px;
@@ -14,8 +15,8 @@
   background: var(--surface);
 }
 .fcm-header-inner {
-  max-width: 960px;
-  margin: 0 auto;
+  inline-size: min(960px, 100% - 72px);
+  margin-inline: auto;
   padding: 12px 20px;
   display: flex;
   align-items: center;
@@ -414,8 +415,8 @@ main { padding-bottom: 72px; }
   padding: 40px 0 28px;
 }
 .fcm-footer-inner {
-  max-width: 960px;
-  margin: 0 auto;
+  inline-size: min(960px, 100% - 72px);
+  margin-inline: auto;
   padding: 0 20px;
   display: flex;
   flex-wrap: wrap;

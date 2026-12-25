@@ -245,8 +245,8 @@
       "path": "/how-to-make-flashcards/",
       "contentKey": "how-to-make-flashcards",
       "role": "guide",
-      "title": "How to Make Flashcards: A Step-by-Step Guide",
-      "description": "How to make flashcards that work: split notes into questions, one fact per card, and review actively. A step-by-step guide with the free Flashcard Maker.",
+      "title": "How to Make Flashcards (Write Cards That Stick) – Flashcard",
+      "description": "How to make flashcards that stick: one fact per card, a question on the front, your own words, and a personal hook. See weak cards rewritten, then make the deck free.",
       "index": true,
       "canonical": "/how-to-make-flashcards/",
       "navLabel": "How to Make Flashcards"
@@ -881,6 +881,9 @@
     ]
   },
   "analyticsTags": {
+    "ga4": "G-2L1H37Q3QR",
+    "clarity": "zyfk3j1np8",
+    "gtm": "GTM-5QVZ26DM",
     "plausible": {
       "src": "https://plausible.shipsolo.io/js/script.js",
       "domain": "flashcardsmaker.app"

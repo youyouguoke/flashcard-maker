@@ -1,8 +1,8 @@
 {
-  "title": "Active Recall: The Study Method Behind Flashcards | Flashcard Maker",
-  "description": "Active recall is the study method that makes flashcards work: pull the answer out, then check. Learn the research behind it and build cards that use it, free.",
-  "h1": "Active recall: the study method behind flashcards",
-  "heroText": "Re-reading notes feels productive and forgets fast. Active recall does the opposite: you try to answer before you look. This page explains why that works, and how to write cards that use it with the free Flashcard Maker tool.",
+  "title": "Active Recall Study Method: How to Use Flashcards | Flashcard Maker",
+  "description": "The active recall study method: retrieval practice — pulling the answer out before you look. See what the research shows, follow three review rules, and turn your notes into cards free.",
+  "h1": "Active Recall Study Method: How to Use Flashcards to Study Actively",
+  "heroText": "Re-reading notes feels productive and forgets fast. The active recall study method does the opposite: you try to answer before you look. This page explains why retrieval practice works, and how to write cards that use it with the free Flashcard Maker tool.",
   "ctas": [
     {
       "label": "Make flashcards online, free",
@@ -74,10 +74,29 @@
         {
           "title": "Review with the three rules",
           "body": "Retrieve out loud or on paper before flipping. Shuffle the deck every pass instead of repeating the same order. Retire a card only after three correct retrievals, and let the gaps between passes grow — that spacing is what researchers call spaced repetition."
+        }
+      ]
+    },
+    {
+      "id": "worked-example",
+      "title": "One note through the method",
+      "body": "Here is a single note run through the whole sequence, so you can watch the retrieval happen before any deck exists. When your own notes are ready for the same treatment, the [maker on the homepage](/#tool) turns each line you paste into a card you can flip — answer first, check second.",
+      "items": [
+        {
+          "title": "The note you start from",
+          "body": "\"Hippocampus — consolidates short-term memories into long-term storage; damage to it stops new memories forming.\""
         },
         {
-          "title": "Print or export when you're done",
-          "body": "Printable flashcards work the same rules on paper, and the Anki-compatible export carries your deck into spaced-repetition software that schedules reviews for you."
+          "title": "The card front (the retrieval prompt)",
+          "body": "\"What does the hippocampus do for memory?\" The note has become a question: writing the prompt, not the note, is what turns it into a card."
+        },
+        {
+          "title": "Your answer, before you flip",
+          "body": "Say it out loud: \"It files short-term memories into long-term storage.\" Even this partial answer strengthens the memory more than re-reading the note ever would — this is the retrieval the research measures."
+        },
+        {
+          "title": "Flip and check",
+          "body": "The back reads: consolidates short-term memories into long-term storage; damage stops new memories forming. You missed the damage clause, so the card stays in the deck — two more correct retrievals before it retires."
         }
       ]
     },
@@ -102,10 +121,6 @@
       "answer": "Short and regular beats long and rare. Twenty minutes of genuine retrieval a day, with the deck shuffled each pass, outperforms a two-hour cram, because the benefit comes from repeated retrieval with time between passes, not from total time spent."
     },
     {
-      "question": "Do I need an account to make the deck?",
-      "answer": "No. The Flashcard Maker tool runs free on your device with no sign-up: paste notes, get a deck, flip through it, print it or export it. Only optional cloud drafting of a deck from your notes is part of the paid plan."
-    },
-    {
       "question": "Is flipping a card over and over active recall?",
       "answer": "Only if you answer first. If your eyes jump to the back, or you drop a card after one correct answer, you're re-reading in card form. Answer out loud or on paper, then check, and keep the card until you've answered it correctly three times."
     }
@@ -115,7 +130,7 @@
     "@graph": [
       {
         "@type": "Article",
-        "headline": "Active recall: the study method behind flashcards",
+        "headline": "Active Recall Study Method: How to Use Flashcards to Study Actively",
         "author": {
           "@type": "Organization",
           "name": "Flashcard Maker",
@@ -145,14 +160,6 @@
             "acceptedAnswer": {
               "@type": "Answer",
               "text": "Short and regular beats long and rare. Twenty minutes of genuine retrieval a day, with the deck shuffled each pass, outperforms a two-hour cram, because the benefit comes from repeated retrieval with time between passes, not from total time spent."
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "Do I need an account to make the deck?",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "No. The Flashcard Maker tool runs free on your device with no sign-up: paste notes, get a deck, flip through it, print it or export it. Only optional cloud drafting of a deck from your notes is part of the paid plan."
             }
           },
           {

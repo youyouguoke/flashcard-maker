@@ -1,3 +1,4 @@
+import { Fragment } from "react";
 import { SiteHeader, SiteFooter } from "@/components/site/SiteChrome";
 import type { PageContent, SiteConfig } from "@/lib/content";
 import { ProseSection, ProseFaq, LinkedText } from "./prose";
@@ -11,11 +12,15 @@ export default function GuidePage({
   config,
   closingTitle,
   closingBody,
+  workedExample,
 }: {
   content: PageContent;
   config: SiteConfig;
   closingTitle: string;
   closingBody: string;
+  /** An interactive worked example rendered straight under the guide's
+   *  worked-example section, if the content declares one. */
+  workedExample?: React.ReactNode;
 }) {
   const guideSections = content.sections.filter(
     (s) => s.id !== "closing" && s.id !== "faq",
@@ -47,7 +52,10 @@ export default function GuidePage({
             </header>
             <div className="fcm-prose">
               {guideSections.map((s) => (
-                <ProseSection key={s.id} s={s} />
+                <Fragment key={s.id}>
+                  <ProseSection s={s} />
+                  {s.id === "worked-example" && workedExample ? workedExample : null}
+                </Fragment>
               ))}
               {content.faq && content.faq.length > 0 ? (
                 <ProseFaq faq={content.faq} title="Questions readers ask" />

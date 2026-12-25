@@ -1,6 +1,8 @@
 import GuidePage from "./GuidePage";
+import RecallExample from "./RecallExample";
+import "./home-styles.css";
 
-/** /active-recall/ — the active recall guide, ending on the tool's verb. */
+/** /active-recall/ — the active recall study method guide, ending on the tool's verb. */
 export default function ActiveRecallPage({
   content,
   config,
@@ -14,6 +16,7 @@ export default function ActiveRecallPage({
       config={config}
       closingTitle="Try it on your own notes"
       closingBody="The research only pays off when it runs on your own material. Open the tool, paste a page of notes, and flip through the deck it makes."
+      workedExample={<RecallExample toolHref="/#tool" />}
     />
   );
 }

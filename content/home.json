@@ -2,6 +2,7 @@
   "title": "Flashcard Maker – Free Online Flashcards, No Sign-Up",
   "description": "Turn pasted notes into study flashcards in your browser. Flip, print and export decks ready for Anki — free, no sign-up. AI drafting on Pro from $3 a month.",
   "h1": "Flashcard Maker",
+  "hint": "Paste your notes into the box below — each line becomes a card you answer first, then flip.",
   "heroText": "Paste your notes and this flashcard maker turns them into a deck of study flashcards you can flip through, print, or export to Anki in seconds. Everything runs in your browser on your own device: no sign-up, no install, and your notes never leave it. Flipping a card is active recall — the [guide to the method](/active-recall/) explains why it beats re-reading.",
   "ctas": [
     {

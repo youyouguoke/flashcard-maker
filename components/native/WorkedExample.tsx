@@ -19,7 +19,12 @@ const INITIAL: Row[] = [
  * Worked example: eight editable note lines ("before") rendered live as a
  * two-column printable sheet ("after") — the same output the maker prints.
  */
-export default function WorkedExample() {
+export default function WorkedExample({
+  toolHref = "#tool",
+}: {
+  /** Where "open the maker" points: the homepage tool on guide pages. */
+  toolHref?: string;
+}) {
   const [rows, setRows] = useState<Row[]>(INITIAL);
 
   const update = (i: number, key: keyof Row, value: string) => {
@@ -49,7 +54,7 @@ export default function WorkedExample() {
           ))}
         </div>
         <p className="fcmx-small">
-          <a href="#tool">Open the flashcard maker to make your own deck</a>
+          <a href={toolHref}>Open the flashcard maker to make your own deck</a>
         </p>
       </div>
 

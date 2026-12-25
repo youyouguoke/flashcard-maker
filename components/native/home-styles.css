@@ -466,7 +466,7 @@ main { padding-bottom: 72px; }
 .home-hint {
   max-width: 68ch;
   margin: var(--space-2, 12px) 0 0;
-  color: var(--muted, #5b5851);
+  color: #c9cec9;
   font-size: 0.95rem;
 }
 
@@ -536,3 +536,47 @@ main { padding-bottom: 72px; }
 .fcmx-cell-back { color: var(--muted, #5b5851); }
 .fcmx-cell-empty { grid-column: 1 / -1; color: var(--muted, #5b5851); font-style: italic; }
 .fcmx-cut-note { font-size: 0.75rem; color: var(--muted, #5b5851); margin: 10px 0 0; }
+
+/* Recall-then-flip worked example (guide pages) */
+.rcx-example {
+  background: #fffefb;
+  color: var(--ink, #26231e);
+  border: 1px solid var(--border, #c9c4b8);
+  border-radius: 8px;
+  padding: var(--space-4, 24px);
+  margin-top: var(--space-4, 24px);
+  display: grid;
+  gap: var(--space-3, 16px);
+  max-width: 720px;
+}
+.rcx-pane { display: grid; gap: 10px; }
+.rcx-note,
+.rcx-front,
+.rcx-answer {
+  width: 100%;
+  box-sizing: border-box;
+  border: 1px solid var(--border, #c9c4b8);
+  border-radius: 6px;
+  padding: 8px 10px;
+  font: inherit;
+  font-size: 0.9rem;
+  background: #fff;
+  color: var(--ink, #26231e);
+  resize: vertical;
+}
+.rcx-note,
+.rcx-answer { min-height: 64px; }
+.rcx-card {
+  border: 1px dashed var(--border, #b7b1a3);
+  border-radius: 8px;
+  padding: 14px;
+  background: #fff;
+  color: var(--ink, #26231e);
+}
+.rcx-card-front,
+.rcx-card-back { margin: 0; font-size: 0.9rem; }
+.rcx-compare {
+  margin: 0;
+  font-size: 0.9rem;
+  color: var(--ink, #26231e);
+}

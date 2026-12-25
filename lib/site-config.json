@@ -1,883 +1,890 @@
 {
- "title": "Flashcard Maker – Free Online Flashcards, No Sign-Up",
- "description": "Make flashcards online free with no sign-up. Paste notes to create a deck, review with flip cards, and print or export to Anki. Works in your browser.",
- "brandName": "Flashcard Maker",
- "domain": "flashcardsmaker.app",
- "language": "en",
- "locales": [],
- "routes": [
-  {
-   "path": "/",
-   "contentKey": "home",
-   "title": "Flashcard Maker – Free Online Flashcards, No Sign-Up",
-   "description": "Turn pasted notes into study flashcards in your browser. Flip, print and export decks ready for Anki — free, no sign-up. AI drafting on Pro from $3 a month.",
-   "index": true,
-   "canonical": "/",
-   "navLabel": "Flashcard Maker",
-   "role": "home",
-   "routeArchetype": "home_tool",
-   "indexPolicy": "index",
-   "publicExposure": true,
-   "routeCompositionRequired": true,
-   "compositionIdOrTemplateFamily": null,
-   "coverageMode": "direct_screen",
-   "representativeScreenId": null,
-   "designIrHash": null,
-   "requiredStates": [
-    "empty",
-    "selected_or_uploaded",
-    "processing",
-    "success",
-    "validation_error",
-    "runtime_error",
-    "reset"
-   ],
-   "requiredActions": [
-    "select_or_upload",
-    "preview_source",
-    "start_or_confirm_processing",
-    "preview_result",
-    "download",
-    "replace_or_reset"
-   ],
-   "copyContractRef": "copy:b083ef6767e99ecbcaa1a989d2e33da05820a8299e1043940c5553974a51814c",
-   "verdict": "not_applicable",
-   "lastModified": "2026-12-25"
-  },
-  {
-   "path": "/pricing/",
-   "contentKey": "pricing",
-   "title": "Pricing – Flashcard Maker",
-   "description": "Flashcard Maker pricing: the browser tool is free. Pro is $3 a month for 100 cloud generations, Pro yearly is $30 a year, and the Cram Pass is $2 for 7 days.",
-   "index": true,
-   "canonical": "/pricing/",
-   "navLabel": "Pricing",
-   "role": "pricing",
-   "routeArchetype": "pricing",
-   "indexPolicy": "index",
-   "publicExposure": true,
-   "routeCompositionRequired": true,
-   "compositionIdOrTemplateFamily": "route:/pricing/",
-   "coverageMode": "direct_screen",
-   "representativeScreenId": null,
-   "designIrHash": "2b38a35ffa2dfd1a41d5412de0eb3bdb11582321b604c2bb5f0a0efbe83b3ec5",
-   "requiredStates": [
-    "plans_ready",
-    "checkout_unavailable_or_removed"
-   ],
-   "requiredActions": [
-    "inspect_plan_limits",
-    "select_plan_or_contact"
-   ],
-   "copyContractRef": "copy:ab8770e27ba19bb75228a064033a727d9457d80a2872d824510ecc3c93b9c995",
-   "verdict": "not_applicable",
-   "lastModified": "2026-12-25"
-  },
-  {
-   "path": "/active-recall/",
-   "contentKey": "active-recall",
-   "title": "Active Recall: The Study Method Behind Flashcards | Flashcard Maker",
-   "description": "Active recall is the study method that makes flashcards work: pull the answer out, then check. Learn the research behind it and build cards that use it, free.",
-   "index": true,
-   "canonical": "/active-recall/",
-   "navLabel": "Active Recall",
-   "role": "article",
-   "routeArchetype": "article_guide",
-   "indexPolicy": "index",
-   "publicExposure": true,
-   "routeCompositionRequired": true,
-   "compositionIdOrTemplateFamily": "route:/active-recall/",
-   "coverageMode": "inherited_template",
-   "representativeScreenId": null,
-   "designIrHash": "58bb1f9b91fa697abf7f8fa9d28e89dd18c59092485dd4dcf7f64f99547f6477",
-   "requiredStates": [
-    "ready"
-   ],
-   "requiredActions": [
-    "navigate_context",
-    "follow_contextual_cta"
-   ],
-   "copyContractRef": "copy:4001c5d4f36dce2c7735e8e7e1fa5dc87e314209d126bc79b0c2524554ff7bd8",
-   "verdict": "not_applicable",
-   "lastModified": "2026-12-25"
-  },
-  {
-   "path": "/privacy/",
-   "contentKey": "privacy",
-   "title": "Privacy Policy – Flashcard Maker",
-   "description": "What Flashcard Maker handles: tool input processed on your device or sent to our server only for a paid generation, and the email you use at checkout.",
-   "index": false,
-   "canonical": "/privacy/",
-   "navLabel": "Privacy",
-   "role": "legal",
-   "routeArchetype": "legal",
-   "indexPolicy": "noindex",
-   "publicExposure": true,
-   "routeCompositionRequired": true,
-   "compositionIdOrTemplateFamily": null,
-   "coverageMode": "inherited_template",
-   "representativeScreenId": null,
-   "designIrHash": null,
-   "requiredStates": [
-    "ready"
-   ],
-   "requiredActions": [
-    "navigate_document",
-    "return_to_product"
-   ],
-   "copyContractRef": "copy:20303bb3b4549304d7ffb923f4fb7d7509222ec9de23ecece729e2559f6732b8",
-   "verdict": "not_applicable",
-   "lastModified": "2026-12-25"
-  },
-  {
-   "path": "/terms/",
-   "contentKey": "terms",
-   "title": "Terms of Service – Flashcard Maker",
-   "description": "The terms for using Flashcard Maker: fair use of the free tool, paid plans billed through our payment provider, and no guarantee of study results.",
-   "index": false,
-   "canonical": "/terms/",
-   "navLabel": "Terms",
-   "role": "legal",
-   "routeArchetype": "legal",
-   "indexPolicy": "noindex",
-   "publicExposure": true,
-   "routeCompositionRequired": true,
-   "compositionIdOrTemplateFamily": null,
-   "coverageMode": "inherited_template",
-   "representativeScreenId": null,
-   "designIrHash": null,
-   "requiredStates": [
-    "ready"
-   ],
-   "requiredActions": [
-    "navigate_document",
-    "return_to_product"
-   ],
-   "copyContractRef": "copy:47135c27f0b45f9ea80ab5e0dbe95b93dfec23d029adca10d5e79e2e16b2d173",
-   "verdict": "not_applicable",
-   "lastModified": "2026-12-25"
-  },
-  {
-   "path": "/contact/",
-   "contentKey": "contact",
-   "title": "Contact – Flashcard Maker",
-   "description": "Write to Flashcard Maker about a result that looks wrong, a missing feature, a billing question or a privacy request, through the message form on this page.",
-   "index": false,
-   "canonical": "/contact/",
-   "navLabel": "Contact",
-   "role": "contact",
-   "routeArchetype": "article_guide",
-   "indexPolicy": "noindex",
-   "publicExposure": true,
-   "routeCompositionRequired": true,
-   "compositionIdOrTemplateFamily": "route:/contact/",
-   "coverageMode": "inherited_template",
-   "representativeScreenId": null,
-   "designIrHash": "7b959d08e96eb3bebde81582cfd0f86891667b0eb5370372d8dd4434adb24646",
-   "requiredStates": [
-    "ready"
-   ],
-   "requiredActions": [
-    "navigate_context",
-    "follow_contextual_cta"
-   ],
-   "copyContractRef": "copy:01a077de516d8904861dc4e00e7f5f107ca79fa4bb55861952ce9fe571f0277b",
-   "verdict": "not_applicable",
-   "lastModified": "2026-12-25"
-  },
-  {
-   "path": "/cookies/",
-   "contentKey": "cookies",
-   "title": "Cookies – Flashcard Maker",
-   "description": "Flashcard Maker uses no advertising or tracking cookies; only what keeps the site working.",
-   "index": false,
-   "canonical": "/cookies/",
-   "navLabel": "Cookies",
-   "role": "legal",
-   "routeArchetype": "legal",
-   "indexPolicy": "noindex",
-   "publicExposure": true,
-   "routeCompositionRequired": true,
-   "compositionIdOrTemplateFamily": null,
-   "coverageMode": "inherited_template",
-   "representativeScreenId": null,
-   "designIrHash": null,
-   "requiredStates": [
-    "ready"
-   ],
-   "requiredActions": [
-    "navigate_document",
-    "return_to_product"
-   ],
-   "copyContractRef": "copy:4014bb2b40673282e2247df3e6a41ab4bb18deb14feec8b4ff8ec0e93c7b2607",
-   "verdict": "not_applicable",
-   "lastModified": "2026-12-25"
-  },
-  {
-   "path": "/refund/",
-   "contentKey": "refund",
-   "title": "Refunds & Cancellation – Flashcard Maker",
-   "description": "How to cancel a Flashcard Maker plan and when a refund applies: cancellations take effect at the end of the paid period, and refund requests go through the contact form.",
-   "index": false,
-   "canonical": "/refund/",
-   "navLabel": "Refunds",
-   "role": "legal",
-   "routeArchetype": "legal",
-   "indexPolicy": "noindex",
-   "publicExposure": true,
-   "routeCompositionRequired": true,
-   "compositionIdOrTemplateFamily": null,
-   "coverageMode": "inherited_template",
-   "representativeScreenId": null,
-   "designIrHash": null,
-   "requiredStates": [
-    "ready"
-   ],
-   "requiredActions": [
-    "navigate_document",
-    "return_to_product"
-   ],
-   "copyContractRef": "copy:8b38412922be29f1a5e9a1efbbf3ed1d6fe39f8600d03dfb83b26c8709cff827",
-   "verdict": "not_applicable",
-   "lastModified": "2026-12-25"
-  },
-  {
-   "path": "/how-to-make-flashcards/",
-   "contentKey": "how-to-make-flashcards",
-   "role": "guide",
-   "title": "How to Make Flashcards: A Step-by-Step Guide",
-   "description": "How to make flashcards that work: split notes into questions, one fact per card, and review actively. A step-by-step guide with the free Flashcard Maker.",
-   "index": true,
-   "canonical": "/how-to-make-flashcards/",
-   "navLabel": "How to Make Flashcards"
-  }
- ],
- "nav": [
-  {
-   "label": "Flashcard Maker",
-   "href": "/"
-  },
-  {
-   "label": "Pricing",
-   "href": "/pricing/"
-  },
-  {
-   "label": "Active Recall",
-   "href": "/active-recall/"
-  }
- ],
- "navGroups": [],
- "navMore": [],
- "design": {
-  "background": "#101a16",
-  "surface": "#1b2421",
-  "text": "#e9efe9",
-  "accent": "#f2b705",
-  "font": "system-ui, sans-serif"
- },
- "visual": {
-  "layoutArchetype": "",
-  "navigationModel": "",
-  "heroComposition": "",
-  "radiusFamily": "",
-  "buttonGeometry": "",
-  "surfaceTreatment": "",
-  "backgroundTexture": "",
-  "dataDisplay": "",
-  "iconLanguage": "",
-  "sectionSequence": [
-   "tool",
-   "how-it-works",
-   "free-and-no-signup",
-   "start",
-   "faq"
-  ],
-  "density": "comfortable",
-  "motion": "subtle",
-  "motionMotifs": [
-   "",
-   "",
-   ""
-  ],
-  "typeScale": 1.6,
-  "headingWeight": 600,
-  "headingCase": "none",
-  "contentMeasure": 68,
-  "maxWidth": 1160,
-  "colors": {
-   "background": "#101a16",
-   "surface": "#1b2421",
-   "text": "#e9efe9",
-   "accent": "#f2b705",
-   "secondary": "#a9c7d4",
-   "gradient": {
-    "angle": 180,
-    "from": "#2b2d14",
-    "to": "#544911"
-   },
-   "font": "'Hanken Grotesk', system-ui, sans-serif",
-   "headingFont": "'Sen', 'Hanken Grotesk', system-ui, sans-serif"
-  },
-  "variantDefaults": {
-   "hero": "",
-   "tool": "",
-   "actions": "",
-   "cards": ""
-  },
-  "aestheticDirection": "",
-  "customDialect": {
-   "space": {
-    "related": 1,
-    "group": 1.15,
-    "section": 1.3
-   },
-   "headingTracking": "-0.01em",
-   "displayFloorBoost": 1.1,
-   "textureOpacity": 0,
-   "motion": {
-    "duration": 0.8,
-    "distance": 1,
-    "ease": "cubic-bezier(0.3,0,0.2,1)"
-   }
-  },
-  "firstScreenBrief": "",
-  "brandVoice": {
-   "headline": "One line of notes becomes one card.",
-   "lede": "Paste your notes and get a flip-ready deck you can print or send to Anki — free, no sign-up."
-  },
-  "signatureObject": "",
-  "subjectInventory": []
- },
- "composition": {
-  "root": {
-   "type": "shell",
-   "children": [
+  "title": "Flashcard Maker – Free Online Flashcards, No Sign-Up",
+  "description": "Make flashcards online free with no sign-up. Paste notes to create a deck, review with flip cards, and print or export to Anki. Works in your browser.",
+  "brandName": "Flashcard Maker",
+  "domain": "flashcardsmaker.app",
+  "language": "en",
+  "locales": [],
+  "routes": [
     {
-     "type": "nav"
+      "path": "/",
+      "contentKey": "home",
+      "title": "Flashcard Maker – Free Online Flashcards, No Sign-Up",
+      "description": "Turn pasted notes into study flashcards in your browser. Flip, print and export decks ready for Anki — free, no sign-up. AI drafting on Pro from $3 a month.",
+      "index": true,
+      "canonical": "/",
+      "navLabel": "Flashcard Maker",
+      "role": "home",
+      "routeArchetype": "home_tool",
+      "indexPolicy": "index",
+      "publicExposure": true,
+      "routeCompositionRequired": true,
+      "compositionIdOrTemplateFamily": null,
+      "coverageMode": "direct_screen",
+      "representativeScreenId": null,
+      "designIrHash": null,
+      "requiredStates": [
+        "empty",
+        "selected_or_uploaded",
+        "processing",
+        "success",
+        "validation_error",
+        "runtime_error",
+        "reset"
+      ],
+      "requiredActions": [
+        "select_or_upload",
+        "preview_source",
+        "start_or_confirm_processing",
+        "preview_result",
+        "download",
+        "replace_or_reset"
+      ],
+      "copyContractRef": "copy:b083ef6767e99ecbcaa1a989d2e33da05820a8299e1043940c5553974a51814c",
+      "verdict": "not_applicable",
+      "lastModified": "2026-12-25"
     },
     {
-     "type": "hero",
-     "variant": "一行紧凑标题，读作工具名 Flashcard Maker，居中，无徽章无导语",
-     "emphasis": "lead"
+      "path": "/pricing/",
+      "contentKey": "pricing",
+      "title": "Pricing – Flashcard Maker",
+      "description": "Flashcard Maker pricing: the browser tool is free. Pro is $3 a month for 100 cloud generations, Pro yearly is $30 a year, and the Cram Pass is $2 for 7 days.",
+      "index": true,
+      "canonical": "/pricing/",
+      "navLabel": "Pricing",
+      "role": "pricing",
+      "routeArchetype": "pricing",
+      "indexPolicy": "index",
+      "publicExposure": true,
+      "routeCompositionRequired": true,
+      "compositionIdOrTemplateFamily": "route:/pricing/",
+      "coverageMode": "direct_screen",
+      "representativeScreenId": null,
+      "designIrHash": "2b38a35ffa2dfd1a41d5412de0eb3bdb11582321b604c2bb5f0a0efbe83b3ec5",
+      "requiredStates": [
+        "plans_ready",
+        "checkout_unavailable_or_removed"
+      ],
+      "requiredActions": [
+        "inspect_plan_limits",
+        "select_plan_or_contact"
+      ],
+      "copyContractRef": "copy:ab8770e27ba19bb75228a064033a727d9457d80a2872d824510ecc3c93b9c995",
+      "verdict": "not_applicable",
+      "lastModified": "2026-12-25"
     },
     {
-     "type": "tool",
-     "variant": "灯下索引卡工具台：一整张亮奶油索引卡大卡居中，顶边荧光黄帽线，卡内自上而下是粘贴大文本框、分隔模式下拉与唯一实心黄主按钮",
-     "source": "tool",
-     "capability": "deck-maker"
+      "path": "/active-recall/",
+      "contentKey": "active-recall",
+      "title": "Active Recall: The Study Method Behind Flashcards | Flashcard Maker",
+      "description": "Active recall is the study method that makes flashcards work: pull the answer out, then check. Learn the research behind it and build cards that use it, free.",
+      "index": true,
+      "canonical": "/active-recall/",
+      "navLabel": "Active Recall",
+      "role": "article",
+      "routeArchetype": "article_guide",
+      "indexPolicy": "index",
+      "publicExposure": true,
+      "routeCompositionRequired": true,
+      "compositionIdOrTemplateFamily": "route:/active-recall/",
+      "coverageMode": "inherited_template",
+      "representativeScreenId": null,
+      "designIrHash": "58bb1f9b91fa697abf7f8fa9d28e89dd18c59092485dd4dcf7f64f99547f6477",
+      "requiredStates": [
+        "ready"
+      ],
+      "requiredActions": [
+        "navigate_context",
+        "follow_contextual_cta"
+      ],
+      "copyContractRef": "copy:4001c5d4f36dce2c7735e8e7e1fa5dc87e314209d126bc79b0c2524554ff7bd8",
+      "verdict": "not_applicable",
+      "lastModified": "2026-12-25"
     },
     {
-     "type": "prose",
-     "variant": "四步编号步骤，编号与正文同字号，无卡片包裹",
-     "source": "how-it-works",
-     "motion": "无"
+      "path": "/privacy/",
+      "contentKey": "privacy",
+      "title": "Privacy Policy – Flashcard Maker",
+      "description": "What Flashcard Maker handles: tool input processed on your device or sent to our server only for a paid generation, and the email you use at checkout.",
+      "index": false,
+      "canonical": "/privacy/",
+      "navLabel": "Privacy",
+      "role": "legal",
+      "routeArchetype": "legal",
+      "indexPolicy": "noindex",
+      "publicExposure": true,
+      "routeCompositionRequired": true,
+      "compositionIdOrTemplateFamily": null,
+      "coverageMode": "inherited_template",
+      "representativeScreenId": null,
+      "designIrHash": null,
+      "requiredStates": [
+        "ready"
+      ],
+      "requiredActions": [
+        "navigate_document",
+        "return_to_product"
+      ],
+      "copyContractRef": "copy:20303bb3b4549304d7ffb923f4fb7d7509222ec9de23ecece729e2559f6732b8",
+      "verdict": "not_applicable",
+      "lastModified": "2026-12-25"
     },
     {
-     "type": "prose",
-     "variant": "短说明段落，免费与付费边界一次说清",
-     "source": "free-and-no-signup"
+      "path": "/terms/",
+      "contentKey": "terms",
+      "title": "Terms of Service – Flashcard Maker",
+      "description": "The terms for using Flashcard Maker: fair use of the free tool, paid plans billed through our payment provider, and no guarantee of study results.",
+      "index": false,
+      "canonical": "/terms/",
+      "navLabel": "Terms",
+      "role": "legal",
+      "routeArchetype": "legal",
+      "indexPolicy": "noindex",
+      "publicExposure": true,
+      "routeCompositionRequired": true,
+      "compositionIdOrTemplateFamily": null,
+      "coverageMode": "inherited_template",
+      "representativeScreenId": null,
+      "designIrHash": null,
+      "requiredStates": [
+        "ready"
+      ],
+      "requiredActions": [
+        "navigate_document",
+        "return_to_product"
+      ],
+      "copyContractRef": "copy:47135c27f0b45f9ea80ab5e0dbe95b93dfec23d029adca10d5e79e2e16b2d173",
+      "verdict": "not_applicable",
+      "lastModified": "2026-12-25"
     },
     {
-     "type": "actions",
-     "variant": "安静收尾条：唯一动作 Make a deck now，链接回本页 #tool",
-     "source": "start"
+      "path": "/contact/",
+      "contentKey": "contact",
+      "title": "Contact – Flashcard Maker",
+      "description": "Write to Flashcard Maker about a result that looks wrong, a missing feature, a billing question or a privacy request, through the message form on this page.",
+      "index": false,
+      "canonical": "/contact/",
+      "navLabel": "Contact",
+      "role": "contact",
+      "routeArchetype": "article_guide",
+      "indexPolicy": "noindex",
+      "publicExposure": true,
+      "routeCompositionRequired": true,
+      "compositionIdOrTemplateFamily": "route:/contact/",
+      "coverageMode": "inherited_template",
+      "representativeScreenId": null,
+      "designIrHash": "7b959d08e96eb3bebde81582cfd0f86891667b0eb5370372d8dd4434adb24646",
+      "requiredStates": [
+        "ready"
+      ],
+      "requiredActions": [
+        "navigate_context",
+        "follow_contextual_cta"
+      ],
+      "copyContractRef": "copy:01a077de516d8904861dc4e00e7f5f107ca79fa4bb55861952ce9fe571f0277b",
+      "verdict": "not_applicable",
+      "lastModified": "2026-12-25"
     },
     {
-     "type": "faq",
-     "variant": "问题行展开式问答，一问一行，展开显示答案"
+      "path": "/cookies/",
+      "contentKey": "cookies",
+      "title": "Cookies – Flashcard Maker",
+      "description": "Flashcard Maker uses no advertising or tracking cookies; only what keeps the site working.",
+      "index": false,
+      "canonical": "/cookies/",
+      "navLabel": "Cookies",
+      "role": "legal",
+      "routeArchetype": "legal",
+      "indexPolicy": "noindex",
+      "publicExposure": true,
+      "routeCompositionRequired": true,
+      "compositionIdOrTemplateFamily": null,
+      "coverageMode": "inherited_template",
+      "representativeScreenId": null,
+      "designIrHash": null,
+      "requiredStates": [
+        "ready"
+      ],
+      "requiredActions": [
+        "navigate_document",
+        "return_to_product"
+      ],
+      "copyContractRef": "copy:4014bb2b40673282e2247df3e6a41ab4bb18deb14feec8b4ff8ec0e93c7b2607",
+      "verdict": "not_applicable",
+      "lastModified": "2026-12-25"
     },
     {
-     "type": "footer"
+      "path": "/refund/",
+      "contentKey": "refund",
+      "title": "Refunds & Cancellation – Flashcard Maker",
+      "description": "How to cancel a Flashcard Maker plan and when a refund applies: cancellations take effect at the end of the paid period, and refund requests go through the contact form.",
+      "index": false,
+      "canonical": "/refund/",
+      "navLabel": "Refunds",
+      "role": "legal",
+      "routeArchetype": "legal",
+      "indexPolicy": "noindex",
+      "publicExposure": true,
+      "routeCompositionRequired": true,
+      "compositionIdOrTemplateFamily": null,
+      "coverageMode": "inherited_template",
+      "representativeScreenId": null,
+      "designIrHash": null,
+      "requiredStates": [
+        "ready"
+      ],
+      "requiredActions": [
+        "navigate_document",
+        "return_to_product"
+      ],
+      "copyContractRef": "copy:8b38412922be29f1a5e9a1efbbf3ed1d6fe39f8600d03dfb83b26c8709cff827",
+      "verdict": "not_applicable",
+      "lastModified": "2026-12-25"
+    },
+    {
+      "path": "/how-to-make-flashcards/",
+      "contentKey": "how-to-make-flashcards",
+      "role": "guide",
+      "title": "How to Make Flashcards: A Step-by-Step Guide",
+      "description": "How to make flashcards that work: split notes into questions, one fact per card, and review actively. A step-by-step guide with the free Flashcard Maker.",
+      "index": true,
+      "canonical": "/how-to-make-flashcards/",
+      "navLabel": "How to Make Flashcards"
     }
-   ]
-  }
- },
- "routeCompositions": {
-  "/pricing/": {
-   "root": {
-    "type": "shell",
-    "children": [
-     {
-      "type": "nav"
-     },
-     {
-      "type": "hero",
-      "variant": "一行标题读作 Flashcard Maker pricing，左对齐，下方一句导语",
-      "emphasis": "lead"
-     },
-     {
-      "type": "cards",
-      "variant": "三张套餐卡并排：Free 安静、Pro 月付为推荐档（黄帽线与实心按钮）、Cram Pass 锚点档；每卡大字价格、额度",
-      "source": "plans",
-      "span": 12
-     },
-     {
-      "type": "table",
-      "variant": "真实对比表，推荐档列着色，手机转为带标签的行卡",
-      "source": "comparison",
-      "mobilePresentation": "cards"
-     },
-     {
-      "type": "faq",
-      "variant": "同首页问答样式"
-     },
-     {
-      "type": "footer"
-     }
-    ]
-   }
+  ],
+  "nav": [
+    {
+      "label": "Flashcard Maker",
+      "href": "/"
+    },
+    {
+      "label": "Pricing",
+      "href": "/pricing/"
+    },
+    {
+      "label": "Active Recall",
+      "href": "/active-recall/"
+    }
+  ],
+  "navGroups": [],
+  "navMore": [],
+  "design": {
+    "background": "#101a16",
+    "surface": "#1b2421",
+    "text": "#e9efe9",
+    "accent": "#f2b705",
+    "font": "system-ui, sans-serif"
   },
-  "/active-recall/": {
-   "root": {
-    "type": "shell",
-    "children": [
-     {
-      "type": "nav"
-     },
-     {
-      "type": "hero",
-      "variant": "文章题行，大号衬线感标题左对齐",
-      "emphasis": "lead"
-     },
-     {
-      "type": "prose",
-      "variant": "首屏阅读栏，68 字符行宽，关键句荧光黄高亮条",
-      "source": "definition"
-     },
-     {
-      "type": "prose",
-      "variant": "阅读栏，研究证据分段",
-      "source": "evidence"
-     },
-     {
-      "type": "group",
-      "variant": "how-to-use 阅读栏与书桌照片并排",
+  "visual": {
+    "layoutArchetype": "",
+    "navigationModel": "",
+    "heroComposition": "",
+    "radiusFamily": "",
+    "buttonGeometry": "",
+    "surfaceTreatment": "",
+    "backgroundTexture": "",
+    "dataDisplay": "",
+    "iconLanguage": "",
+    "sectionSequence": [
+      "tool",
+      "how-it-works",
+      "free-and-no-signup",
+      "start",
+      "faq"
+    ],
+    "density": "comfortable",
+    "motion": "subtle",
+    "motionMotifs": [
+      "",
+      "",
+      ""
+    ],
+    "typeScale": 1.6,
+    "headingWeight": 600,
+    "headingCase": "none",
+    "contentMeasure": 68,
+    "maxWidth": 1160,
+    "colors": {
+      "background": "#101a16",
+      "surface": "#1b2421",
+      "text": "#e9efe9",
+      "accent": "#f2b705",
+      "secondary": "#a9c7d4",
+      "gradient": {
+        "angle": 180,
+        "from": "#2b2d14",
+        "to": "#544911"
+      },
+      "font": "'Hanken Grotesk', system-ui, sans-serif",
+      "headingFont": "'Sen', 'Hanken Grotesk', system-ui, sans-serif"
+    },
+    "variantDefaults": {
+      "hero": "",
+      "tool": "",
+      "actions": "",
+      "cards": ""
+    },
+    "aestheticDirection": "",
+    "customDialect": {
+      "space": {
+        "related": 1,
+        "group": 1.15,
+        "section": 1.3
+      },
+      "headingTracking": "-0.01em",
+      "displayFloorBoost": 1.1,
+      "textureOpacity": 0,
+      "motion": {
+        "duration": 0.8,
+        "distance": 1,
+        "ease": "cubic-bezier(0.3,0,0.2,1)"
+      }
+    },
+    "firstScreenBrief": "",
+    "brandVoice": {
+      "headline": "One line of notes becomes one card.",
+      "lede": "Paste your notes and get a flip-ready deck you can print or send to Anki — free, no sign-up."
+    },
+    "signatureObject": "",
+    "subjectInventory": []
+  },
+  "composition": {
+    "root": {
+      "type": "shell",
       "children": [
-       {
-        "type": "prose",
-        "source": "how-to-use",
-        "span": 8
-       },
-       {
-        "type": "media",
-        "variant": "照片收进一张索引卡式框，宽度即栏宽",
-        "source": "how-to-use",
-        "span": 4
-       }
+        {
+          "type": "nav"
+        },
+        {
+          "type": "hero",
+          "variant": "一行紧凑标题，读作工具名 Flashcard Maker，居中，无徽章无导语",
+          "emphasis": "lead"
+        },
+        {
+          "type": "tool",
+          "variant": "灯下索引卡工具台：一整张亮奶油索引卡大卡居中，顶边荧光黄帽线，卡内自上而下是粘贴大文本框、分隔模式下拉与唯一实心黄主按钮",
+          "source": "tool",
+          "capability": "deck-maker"
+        },
+        {
+          "type": "prose",
+          "variant": "四步编号步骤，编号与正文同字号，无卡片包裹",
+          "source": "how-it-works",
+          "motion": "无"
+        },
+        {
+          "type": "prose",
+          "variant": "短说明段落，免费与付费边界一次说清",
+          "source": "free-and-no-signup"
+        },
+        {
+          "type": "actions",
+          "variant": "安静收尾条：唯一动作 Make a deck now，链接回本页 #tool",
+          "source": "start"
+        },
+        {
+          "type": "faq",
+          "variant": "问题行展开式问答，一问一行，展开显示答案"
+        },
+        {
+          "type": "footer"
+        }
       ]
-     },
-     {
-      "type": "faq",
-      "variant": "同首页问答样式",
-      "source": "faq"
-     },
-     {
-      "type": "actions",
-      "variant": "安静收尾条：Make your deck，链接到首页 #tool",
-      "source": "closing"
-     },
-     {
-      "type": "footer"
-     }
-    ]
-   }
+    }
   },
-  "/contact/": {
-   "root": {
-    "type": "shell",
-    "children": [
-     {
-      "type": "nav"
-     },
-     {
-      "type": "hero",
-      "variant": "一行标题 Contact",
-      "emphasis": "lead"
-     },
-     {
-      "type": "row",
-      "children": [
-       {
-        "type": "group",
-        "variant": "说明栏",
-        "span": 5,
+  "routeCompositions": {
+    "/pricing/": {
+      "root": {
+        "type": "shell",
         "children": [
-         {
-          "type": "prose",
-          "source": "what-to-write"
-         },
-         {
-          "type": "prose",
-          "source": "what-to-include"
-         },
-         {
-          "type": "prose",
-          "source": "what-we-cannot-help"
-         }
+          {
+            "type": "nav"
+          },
+          {
+            "type": "hero",
+            "variant": "一行标题读作 Flashcard Maker pricing，左对齐，下方一句导语",
+            "emphasis": "lead"
+          },
+          {
+            "type": "cards",
+            "variant": "三张套餐卡并排：Free 安静、Pro 月付为推荐档（黄帽线与实心按钮）、Cram Pass 锚点档；每卡大字价格、额度",
+            "source": "plans",
+            "span": 12
+          },
+          {
+            "type": "table",
+            "variant": "真实对比表，推荐档列着色，手机转为带标签的行卡",
+            "source": "comparison",
+            "mobilePresentation": "cards"
+          },
+          {
+            "type": "faq",
+            "variant": "同首页问答样式"
+          },
+          {
+            "type": "footer"
+          }
         ]
-       }
+      }
+    },
+    "/active-recall/": {
+      "root": {
+        "type": "shell",
+        "children": [
+          {
+            "type": "nav"
+          },
+          {
+            "type": "hero",
+            "variant": "文章题行，大号衬线感标题左对齐",
+            "emphasis": "lead"
+          },
+          {
+            "type": "prose",
+            "variant": "首屏阅读栏，68 字符行宽，关键句荧光黄高亮条",
+            "source": "definition"
+          },
+          {
+            "type": "prose",
+            "variant": "阅读栏，研究证据分段",
+            "source": "evidence"
+          },
+          {
+            "type": "group",
+            "variant": "how-to-use 阅读栏与书桌照片并排",
+            "children": [
+              {
+                "type": "prose",
+                "source": "how-to-use",
+                "span": 8
+              },
+              {
+                "type": "media",
+                "variant": "照片收进一张索引卡式框，宽度即栏宽",
+                "source": "how-to-use",
+                "span": 4
+              }
+            ]
+          },
+          {
+            "type": "faq",
+            "variant": "同首页问答样式",
+            "source": "faq"
+          },
+          {
+            "type": "actions",
+            "variant": "安静收尾条：Make your deck，链接到首页 #tool",
+            "source": "closing"
+          },
+          {
+            "type": "footer"
+          }
+        ]
+      }
+    },
+    "/contact/": {
+      "root": {
+        "type": "shell",
+        "children": [
+          {
+            "type": "nav"
+          },
+          {
+            "type": "hero",
+            "variant": "一行标题 Contact",
+            "emphasis": "lead"
+          },
+          {
+            "type": "row",
+            "children": [
+              {
+                "type": "group",
+                "variant": "说明栏",
+                "span": 5,
+                "children": [
+                  {
+                    "type": "prose",
+                    "source": "what-to-write"
+                  },
+                  {
+                    "type": "prose",
+                    "source": "what-to-include"
+                  },
+                  {
+                    "type": "prose",
+                    "source": "what-we-cannot-help"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "type": "footer"
+          }
+        ]
+      }
+    }
+  },
+  "capabilities": [],
+  "toolSpecs": [
+    {
+      "id": "deck-maker",
+      "title": "Flashcard deck maker",
+      "jtbd": "Turn pasted note text into an editable flashcard deck, one card per line or per front/back separator, preserving each input line as one card, reviewable by flipping and printable and exportable as Anki-compatible TSV or CSV.",
+      "inputs": [
+        {
+          "id": "notes",
+          "kind": "text",
+          "label": "Your notes",
+          "help": "One card per line. Use front | back (or a tab, or front::back) to split two sides. Each rendered card is a button [data-card]; clicking it flips front and back (aria-pressed true shows the back).",
+          "required": true,
+          "typical": {
+            "kind": "text",
+            "profile": "a lecture or chapter pasted as plain text, 200-2000 characters, one fact per line"
+          }
+        },
+        {
+          "id": "mode",
+          "kind": "select",
+          "label": "Split mode",
+          "options": [
+            {
+              "value": "auto",
+              "label": "Auto split ( | , tab, :: )"
+            },
+            {
+              "value": "whole",
+              "label": "One line = whole card"
+            }
+          ]
+        }
+      ],
+      "output": {
+        "label": "Deck",
+        "description": "The deck as flippable cards under the input, with Print, Download TSV and Download CSV actions beside it."
+      },
+      "acceptance": [
+        {
+          "id": "front-back-split",
+          "given": {
+            "mode": "auto",
+            "notes": "Mitochondria::Powerhouse of the cell\n1945::End of World War II"
+          },
+          "expect": [
+            {
+              "kind": "contains",
+              "value": "Mitochondria"
+            },
+            {
+              "kind": "contains",
+              "value": "Powerhouse of the cell"
+            }
+          ]
+        },
+        {
+          "id": "one-line-whole-card",
+          "given": {
+            "mode": "whole",
+            "notes": "Aristotle\nPhilosophy"
+          },
+          "expect": [
+            {
+              "kind": "contains",
+              "value": "Aristotle"
+            },
+            {
+              "kind": "contains",
+              "value": "Philosophy"
+            }
+          ]
+        },
+        {
+          "id": "flip-review",
+          "given": {
+            "mode": "auto",
+            "notes": "Mitochondria::Powerhouse of the cell"
+          },
+          "expect": [],
+          "actions": [
+            {
+              "do": "click",
+              "target": "@primary"
+            },
+            {
+              "do": "assert-count",
+              "target": "[data-card]",
+              "min": 1,
+              "max": 1
+            },
+            {
+              "do": "click",
+              "target": "[data-card]",
+              "nth": [
+                0
+              ]
+            },
+            {
+              "do": "assert-attr",
+              "target": "[data-card]",
+              "attr": "aria-pressed",
+              "equals": "true",
+              "nth": 0
+            },
+            {
+              "do": "assert-text",
+              "target": "[data-card]",
+              "contains": "Powerhouse of the cell",
+              "nth": 0
+            }
+          ]
+        },
+        {
+          "id": "download-tsv",
+          "given": {
+            "mode": "auto",
+            "notes": "Mitochondria::Powerhouse of the cell"
+          },
+          "expect": [],
+          "actions": [
+            {
+              "do": "click",
+              "target": "@primary"
+            },
+            {
+              "do": "download",
+              "target": "Download TSV",
+              "type": "tsv"
+            }
+          ]
+        },
+        {
+          "id": "empty-input-error",
+          "given": {
+            "mode": "auto",
+            "notes": "   "
+          },
+          "expect": [],
+          "actions": [
+            {
+              "do": "click",
+              "target": "@primary"
+            },
+            {
+              "do": "assert-count",
+              "target": "[data-card]",
+              "min": 0,
+              "max": 0
+            },
+            {
+              "do": "assert-text",
+              "target": "[data-tool-output]",
+              "contains": "Add your notes"
+            }
+          ]
+        }
+      ],
+      "execution": "client",
+      "privacy": "in-browser",
+      "privacyNote": "The deck is built, reviewed and printed entirely in the visitor's browser; nothing is uploaded."
+    }
+  ],
+  "runtimeRequirements": {
+    "requiresCapability": true,
+    "requiredCapabilityOperations": [],
+    "toolPromises": [
+      "Turn pasted note text into an editable flashcard deck, one card per line or per front/back separator, preserving each input line as one card, reviewable by flipping and printable and exportable as Anki-compatible TSV or CSV."
+    ],
+    "requiresAuth": true,
+    "requiresBilling": false
+  },
+  "publicSalesAllowed": false,
+  "runtimePrivacy": {
+    "analytics": "aggregate",
+    "requiresConsent": false
+  },
+  "demandSelectionHash": "4d6e87c0d467af615bff9639331019ff2ea169f9d752a7be166a47245396e609",
+  "assetPlan": [
+    {
+      "path": "/images/flashcards-desk.png",
+      "subject": "",
+      "purpose": "",
+      "alt": "Blank index cards fanned on a metal ring on a wooden desk",
+      "source": "https://images.pexels.com/photos/7319198/pexels-photo-7319198.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+      "sourcePage": "https://www.pexels.com/photo/empty-tags-placed-near-notebook-7319198/",
+      "license": "pexels-license",
+      "attribution": "Angela Roma via Pexels",
+      "kind": "decorative",
+      "role": "section-media",
+      "route": "/active-recall/",
+      "sectionId": "how-to-use",
+      "recordKey": null,
+      "generatedSvg": null,
+      "generationPrompt": null,
+      "fallbackQuery": null,
+      "treatment": "",
+      "caption": "The paper deck this maker replaces: blank cards on a ring, ready for the front of a question."
+    },
+    {
+      "path": "/images/entities/plan-price.svg",
+      "subject": "Price",
+      "purpose": "",
+      "alt": "Price",
+      "source": "ai-generated-original",
+      "sourcePage": null,
+      "license": "ai-generated-original",
+      "attribution": "",
+      "kind": "decorative",
+      "role": "entity-icon",
+      "route": null,
+      "sectionId": null,
+      "recordKey": "plan-price",
+      "generatedSvg": null,
+      "generationPrompt": null,
+      "fallbackQuery": null
+    },
+    {
+      "path": "/images/entities/plan-generations.svg",
+      "subject": "Cloud AI generations",
+      "purpose": "",
+      "alt": "Cloud AI generations",
+      "source": "ai-generated-original",
+      "sourcePage": null,
+      "license": "ai-generated-original",
+      "attribution": "",
+      "kind": "decorative",
+      "role": "entity-icon",
+      "route": null,
+      "sectionId": null,
+      "recordKey": "plan-generations",
+      "generatedSvg": null,
+      "generationPrompt": null,
+      "fallbackQuery": null
+    },
+    {
+      "path": "/images/entities/plan-tool.svg",
+      "subject": "Browser maker, print, export",
+      "purpose": "",
+      "alt": "Browser maker, print, export",
+      "source": "ai-generated-original",
+      "sourcePage": null,
+      "license": "ai-generated-original",
+      "attribution": "",
+      "kind": "decorative",
+      "role": "entity-icon",
+      "route": null,
+      "sectionId": null,
+      "recordKey": "plan-tool",
+      "generatedSvg": null,
+      "generationPrompt": null,
+      "fallbackQuery": null
+    },
+    {
+      "path": "/images/entities/plan-account.svg",
+      "subject": "Account needed",
+      "purpose": "",
+      "alt": "Account needed",
+      "source": "ai-generated-original",
+      "sourcePage": null,
+      "license": "ai-generated-original",
+      "attribution": "",
+      "kind": "decorative",
+      "role": "entity-icon",
+      "route": null,
+      "sectionId": null,
+      "recordKey": "plan-account",
+      "generatedSvg": null,
+      "generationPrompt": null,
+      "fallbackQuery": null
+    }
+  ],
+  "recipeCss": ":root{--background:#101a16;--surface:#1b2421;--surface-alt:#223430;--text:#e9efe9;--text-quiet:#9fb0aa;--card:#f7f1e3;--ink:#22302a;--accent:#f2b705;--accent-deep:#e0a704;--rule:#a9c7d4;--line:#2a3530;--radius:14px;--radius-control:10px}body{background:var(--background);color:var(--text);font-family:'Hanken Grotesk',system-ui,sans-serif;font-size:17px;line-height:1.6}h1,h2,h3{font-family:'Sen','Hanken Grotesk',sans-serif;font-weight:700;line-height:1.15}a{color:var(--text)}::selection{background:var(--accent);color:var(--ink)}@media (prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important}}",
+  "qualityContractVersion": "site-factory-v2.1@2.1.0",
+  "runtimeCapabilityTruth": {
+    "executableCapabilityIds": [
+      "deck-maker"
+    ],
+    "authE2E": false,
+    "billingE2E": false,
+    "backendMode": "WORKER_REQUIRED"
+  },
+  "fontLinks": [
+    "https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@400;700&display=swap",
+    "https://fonts.googleapis.com/css2?family=Sen:wght@400;700&display=swap"
+  ],
+  "ogImage": "/images/flashcards-desk.png",
+  "brandLogo": "/brand/logo.svg",
+  "footerGroups": [
+    {
+      "title": "Product",
+      "links": [
+        {
+          "label": "Flashcard Maker",
+          "href": "/"
+        },
+        {
+          "label": "Pricing",
+          "href": "/pricing/"
+        }
       ]
-     },
-     {
-      "type": "footer"
-     }
+    },
+    {
+      "title": "Guides",
+      "links": [
+        {
+          "label": "Active Recall",
+          "href": "/active-recall/"
+        },
+        {
+          "label": "How to Make Flashcards",
+          "href": "/how-to-make-flashcards/"
+        }
+      ]
+    },
+    {
+      "title": "Help",
+      "links": [
+        {
+          "label": "Contact",
+          "href": "/contact/"
+        },
+        {
+          "label": "Refunds & Cancellation",
+          "href": "/refund/"
+        }
+      ]
+    },
+    {
+      "title": "Legal",
+      "links": [
+        {
+          "label": "Privacy",
+          "href": "/privacy/"
+        },
+        {
+          "label": "Terms",
+          "href": "/terms/"
+        },
+        {
+          "label": "Cookies",
+          "href": "/cookies/"
+        }
+      ]
+    }
+  ],
+  "footerNote": "Flashcard Maker is an independent study tool run by its owner, not affiliated with Anki or AnkiMobile — \"Anki-compatible\" means file-format compatibility only. Paid plans are optional; the browser maker stays free and no study result is guaranteed.",
+  "postLaunchRoutes": [],
+  "freeFirstLaunch": {
+    "reason": "accounts_missing",
+    "deferred": [
+      "google_sign_in",
+      "payment_platform"
     ]
-   }
-  }
- },
- "capabilities": [],
- "toolSpecs": [
-  {
-   "id": "deck-maker",
-   "title": "Flashcard deck maker",
-   "jtbd": "Turn pasted note text into an editable flashcard deck, one card per line or per front/back separator, preserving each input line as one card, reviewable by flipping and printable and exportable as Anki-compatible TSV or CSV.",
-   "inputs": [
-    {
-     "id": "notes",
-     "kind": "text",
-     "label": "Your notes",
-     "help": "One card per line. Use front | back (or a tab, or front::back) to split two sides. Each rendered card is a button [data-card]; clicking it flips front and back (aria-pressed true shows the back).",
-     "required": true,
-     "typical": {
-      "kind": "text",
-      "profile": "a lecture or chapter pasted as plain text, 200-2000 characters, one fact per line"
-     }
-    },
-    {
-     "id": "mode",
-     "kind": "select",
-     "label": "Split mode",
-     "options": [
-      {
-       "value": "auto",
-       "label": "Auto split ( | , tab, :: )"
-      },
-      {
-       "value": "whole",
-       "label": "One line = whole card"
-      }
-     ]
+  },
+  "analyticsTags": {
+    "plausible": {
+      "src": "https://plausible.shipsolo.io/js/script.js",
+      "domain": "flashcardsmaker.app"
     }
-   ],
-   "output": {
-    "label": "Deck",
-    "description": "The deck as flippable cards under the input, with Print, Download TSV and Download CSV actions beside it."
-   },
-   "acceptance": [
-    {
-     "id": "front-back-split",
-     "given": {
-      "mode": "auto",
-      "notes": "Mitochondria::Powerhouse of the cell\n1945::End of World War II"
-     },
-     "expect": [
-      {
-       "kind": "contains",
-       "value": "Mitochondria"
-      },
-      {
-       "kind": "contains",
-       "value": "Powerhouse of the cell"
-      }
-     ]
-    },
-    {
-     "id": "one-line-whole-card",
-     "given": {
-      "mode": "whole",
-      "notes": "Aristotle\nPhilosophy"
-     },
-     "expect": [
-      {
-       "kind": "contains",
-       "value": "Aristotle"
-      },
-      {
-       "kind": "contains",
-       "value": "Philosophy"
-      }
-     ]
-    },
-    {
-     "id": "flip-review",
-     "given": {
-      "mode": "auto",
-      "notes": "Mitochondria::Powerhouse of the cell"
-     },
-     "expect": [],
-     "actions": [
-      {
-       "do": "click",
-       "target": "@primary"
-      },
-      {
-       "do": "assert-count",
-       "target": "[data-card]",
-       "min": 1,
-       "max": 1
-      },
-      {
-       "do": "click",
-       "target": "[data-card]",
-       "nth": [
-        0
-       ]
-      },
-      {
-       "do": "assert-attr",
-       "target": "[data-card]",
-       "attr": "aria-pressed",
-       "equals": "true",
-       "nth": 0
-      },
-      {
-       "do": "assert-text",
-       "target": "[data-card]",
-       "contains": "Powerhouse of the cell",
-       "nth": 0
-      }
-     ]
-    },
-    {
-     "id": "download-tsv",
-     "given": {
-      "mode": "auto",
-      "notes": "Mitochondria::Powerhouse of the cell"
-     },
-     "expect": [],
-     "actions": [
-      {
-       "do": "click",
-       "target": "@primary"
-      },
-      {
-       "do": "download",
-       "target": "Download TSV",
-       "type": "tsv"
-      }
-     ]
-    },
-    {
-     "id": "empty-input-error",
-     "given": {
-      "mode": "auto",
-      "notes": "   "
-     },
-     "expect": [],
-     "actions": [
-      {
-       "do": "click",
-       "target": "@primary"
-      },
-      {
-       "do": "assert-count",
-       "target": "[data-card]",
-       "min": 0,
-       "max": 0
-      },
-      {
-       "do": "assert-text",
-       "target": "[data-tool-output]",
-       "contains": "Add your notes"
-      }
-     ]
-    }
-   ],
-   "execution": "client",
-   "privacy": "in-browser",
-   "privacyNote": "The deck is built, reviewed and printed entirely in the visitor's browser; nothing is uploaded."
-  }
- ],
- "runtimeRequirements": {
-  "requiresCapability": true,
-  "requiredCapabilityOperations": [],
-  "toolPromises": [
-   "Turn pasted note text into an editable flashcard deck, one card per line or per front/back separator, preserving each input line as one card, reviewable by flipping and printable and exportable as Anki-compatible TSV or CSV."
-  ],
-  "requiresAuth": true,
-  "requiresBilling": false
- },
- "publicSalesAllowed": false,
- "freeFirstLaunch": {
-  "reason": "accounts_missing",
-  "deferred": [
-   "google_sign_in",
-   "payment_platform"
-  ]
- },
- "runtimePrivacy": {
-  "analytics": "aggregate",
-  "requiresConsent": false
- },
- "demandSelectionHash": "4d6e87c0d467af615bff9639331019ff2ea169f9d752a7be166a47245396e609",
- "assetPlan": [
-  {
-   "path": "/images/flashcards-desk.png",
-   "subject": "",
-   "purpose": "",
-   "alt": "Blank index cards fanned on a metal ring on a wooden desk",
-   "source": "https://images.pexels.com/photos/7319198/pexels-photo-7319198.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
-   "sourcePage": "https://www.pexels.com/photo/empty-tags-placed-near-notebook-7319198/",
-   "license": "pexels-license",
-   "attribution": "Angela Roma via Pexels",
-   "kind": "decorative",
-   "role": "section-media",
-   "route": "/active-recall/",
-   "sectionId": "how-to-use",
-   "recordKey": null,
-   "generatedSvg": null,
-   "generationPrompt": null,
-   "fallbackQuery": null,
-   "treatment": "",
-   "caption": "The paper deck this maker replaces: blank cards on a ring, ready for the front of a question."
   },
-  {
-   "path": "/images/entities/plan-price.svg",
-   "subject": "Price",
-   "purpose": "",
-   "alt": "Price",
-   "source": "ai-generated-original",
-   "sourcePage": null,
-   "license": "ai-generated-original",
-   "attribution": "",
-   "kind": "decorative",
-   "role": "entity-icon",
-   "route": null,
-   "sectionId": null,
-   "recordKey": "plan-price",
-   "generatedSvg": null,
-   "generationPrompt": null,
-   "fallbackQuery": null
-  },
-  {
-   "path": "/images/entities/plan-generations.svg",
-   "subject": "Cloud AI generations",
-   "purpose": "",
-   "alt": "Cloud AI generations",
-   "source": "ai-generated-original",
-   "sourcePage": null,
-   "license": "ai-generated-original",
-   "attribution": "",
-   "kind": "decorative",
-   "role": "entity-icon",
-   "route": null,
-   "sectionId": null,
-   "recordKey": "plan-generations",
-   "generatedSvg": null,
-   "generationPrompt": null,
-   "fallbackQuery": null
-  },
-  {
-   "path": "/images/entities/plan-tool.svg",
-   "subject": "Browser maker, print, export",
-   "purpose": "",
-   "alt": "Browser maker, print, export",
-   "source": "ai-generated-original",
-   "sourcePage": null,
-   "license": "ai-generated-original",
-   "attribution": "",
-   "kind": "decorative",
-   "role": "entity-icon",
-   "route": null,
-   "sectionId": null,
-   "recordKey": "plan-tool",
-   "generatedSvg": null,
-   "generationPrompt": null,
-   "fallbackQuery": null
-  },
-  {
-   "path": "/images/entities/plan-account.svg",
-   "subject": "Account needed",
-   "purpose": "",
-   "alt": "Account needed",
-   "source": "ai-generated-original",
-   "sourcePage": null,
-   "license": "ai-generated-original",
-   "attribution": "",
-   "kind": "decorative",
-   "role": "entity-icon",
-   "route": null,
-   "sectionId": null,
-   "recordKey": "plan-account",
-   "generatedSvg": null,
-   "generationPrompt": null,
-   "fallbackQuery": null
-  }
- ],
- "recipeCss": ":root{--background:#101a16;--surface:#1b2421;--surface-alt:#223430;--text:#e9efe9;--text-quiet:#9fb0aa;--card:#f7f1e3;--ink:#22302a;--accent:#f2b705;--accent-deep:#e0a704;--rule:#a9c7d4;--line:#2a3530;--radius:14px;--radius-control:10px}body{background:var(--background);color:var(--text);font-family:'Hanken Grotesk',system-ui,sans-serif;font-size:17px;line-height:1.6}h1,h2,h3{font-family:'Sen','Hanken Grotesk',sans-serif;font-weight:700;line-height:1.15}a{color:var(--text)}::selection{background:var(--accent);color:var(--ink)}@media (prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important}}",
- "qualityContractVersion": "site-factory-v2.1@2.1.0",
- "runtimeCapabilityTruth": {
-  "executableCapabilityIds": [
-   "deck-maker"
-  ],
-  "authE2E": false,
-  "billingE2E": false,
-  "backendMode": "WORKER_REQUIRED"
- },
- "fontLinks": [
-  "https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@400;700&display=swap",
-  "https://fonts.googleapis.com/css2?family=Sen:wght@400;700&display=swap"
- ],
- "ogImage": "/images/flashcards-desk.png",
- "brandLogo": "/brand/logo.svg",
- "footerGroups": [
-  {
-   "title": "Product",
-   "links": [
-    {
-     "label": "Flashcard Maker",
-     "href": "/"
-    },
-    {
-     "label": "Pricing",
-     "href": "/pricing/"
-    }
-   ]
-  },
-  {
-   "title": "Guides",
-   "links": [
-    {
-     "label": "Active Recall",
-     "href": "/active-recall/"
-    },
-    {
-     "label": "How to Make Flashcards",
-     "href": "/how-to-make-flashcards/"
-    }
-   ]
-  },
-  {
-   "title": "Help",
-   "links": [
-    {
-     "label": "Contact",
-     "href": "/contact/"
-    },
-    {
-     "label": "Refunds & Cancellation",
-     "href": "/refund/"
-    }
-   ]
-  },
-  {
-   "title": "Legal",
-   "links": [
-    {
-     "label": "Privacy",
-     "href": "/privacy/"
-    },
-    {
-     "label": "Terms",
-     "href": "/terms/"
-    },
-    {
-     "label": "Cookies",
-     "href": "/cookies/"
-    }
-   ]
-  }
- ],
- "footerNote": "Flashcard Maker is an independent study tool run by its owner, not affiliated with Anki or AnkiMobile — \"Anki-compatible\" means file-format compatibility only. Paid plans are optional; the browser maker stays free and no study result is guaranteed.",
- "postLaunchRoutes": []
+  "googleSiteVerification": "dsvNRy-q5z4BSSHNVsjI4G8WHzU6HXlNrN_i_VO1qOw"
 }

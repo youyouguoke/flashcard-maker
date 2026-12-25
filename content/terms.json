@@ -1,34 +1,30 @@
 {
-  "title": "Terms of Use – Flashcard Maker",
-  "description": "The terms for using Flashcard Maker: your content stays yours, the tool is provided as is, Plus renews as priced and can be cancelled anytime, and the site is independent.",
-  "h1": "Terms of use",
+  "title": "Terms of Service – Flashcard Maker",
+  "description": "The terms for using Flashcard Maker: fair use of the free tool, paid plans billed through our payment provider, and no guarantee of study results.",
+  "h1": "Terms of service",
   "heroText": "",
   "ctas": [],
   "sections": [
     {
-      "id": "your-content",
-      "title": "Your content",
-      "body": "The notes you paste and the decks you build remain yours. We claim no license over them, publish nothing you make, and read server-side inputs only to run a Plus generation you asked for."
+      "id": "using-the-site",
+      "title": "Using the site",
+      "body": "The free tool is provided as it is, for making and studying your own flashcards. Do not use it to break the law or others' rights, and keep your notes to material you are allowed to study from. We are an independent site, not affiliated with Anki, Knowt, Memozora, Quizlet or any other product named on these pages."
     },
     {
-      "id": "service",
-      "title": "The service, as is",
-      "body": "Flashcard Maker is provided as is. It makes no promise about your exam results or how well cards made with it help you study — that depends on how you use them. Do not paste content you have no right to use."
+      "id": "paid-plans",
+      "title": "Paid plans",
+      "body": "Paid plans are billed through our payment provider at the prices shown on the pricing page. Subscriptions renew until cancelled; the Cram Pass is a one-time purchase that ends after 7 days. Study results are not guaranteed: the tool helps you practise, and outcomes depend on the studying."
     },
     {
-      "id": "subscriptions",
-      "title": "Plus subscriptions",
-      "body": "Plus costs $4 a month or $40 a year and renews automatically at the same price until cancelled. You can cancel anytime and keep Plus to the end of the paid period. Refunds follow the [refund policy](/refund/)."
-    },
-    {
-      "id": "independence",
-      "title": "Independence",
-      "body": "Flashcard Maker is an independent site run by its owner. It is not affiliated with, endorsed by or connected to Anki, Quizlet, Knowt, Memozora, Brainscape or any other study tool named on this site; their names are used only to describe file formats and compatibility."
+      "id": "liability",
+      "title": "Liability",
+      "body": "To the extent the law allows, we are not liable for losses that come from using the site or from study outcomes. Nothing here limits rights you have under the law where you live."
     }
   ],
   "schema": {
     "@context": "https://schema.org",
     "@type": "WebPage",
-    "name": "Terms of Use – Flashcard Maker"
+    "name": "Terms of Service",
+    "url": "https://flashcardsmaker.app/terms/"
   }
 }

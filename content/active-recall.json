@@ -1,0 +1,170 @@
+{
+  "title": "Active Recall: The Study Method Behind Flashcards | Flashcard Maker",
+  "description": "Active recall is the study method that makes flashcards work: pull the answer out, then check. Learn the research behind it and build cards that use it, free.",
+  "h1": "Active recall: the study method behind flashcards",
+  "heroText": "Re-reading notes feels productive and forgets fast. Active recall does the opposite: you try to answer before you look. This page explains why that works, and how to write cards that use it with the free Flashcard Maker tool.",
+  "ctas": [
+    {
+      "label": "Make flashcards online, free",
+      "href": "/",
+      "primary": true
+    },
+    {
+      "label": "See what the paid plan adds",
+      "href": "/pricing/",
+      "primary": false
+    }
+  ],
+  "sections": [
+    {
+      "id": "definition",
+      "title": "What active recall is",
+      "body": "Active recall (researchers call it retrieval practice) means bringing an answer to mind before you check it. The retrieval attempt itself, not the re-reading, is what strengthens the memory. [Pooja Agarwal's retrieval practice resource](https://www.retrievalpractice.org/why-it-works) sums up the finding: pulling knowledge out boosts learning far more than pushing it in again. A flashcard is simply the smallest container for that act. The card's front and back split the exchange into a question and a hidden answer, so every review is a retrieval attempt with an immediate check.",
+      "items": [
+        {
+          "title": "Recall first, check second",
+          "body": "Say or write the answer, then flip. Guessing wrong is still useful: the correction lands on an answer you just produced."
+        },
+        {
+          "title": "A flashcard is a retrieval prompt",
+          "body": "If the front can be answered without effort, it isn't testing you. If it can't be answered at all, it's two notes, not a card."
+        }
+      ]
+    },
+    {
+      "id": "evidence",
+      "title": "What the research shows",
+      "body": "Retrieval practice is one of the longest-studied effects in cognitive science, with laboratory and classroom results across subjects and ages, from primary school to medical training ([Agarwal's summary of the research](https://www.retrievalpractice.org/strategies/2019/11/18/flashcards)). Survey research summarised by Agarwal finds more than 50% of college students and more than 20% of K-12 students report using flashcards — yet many use them in ways that cancel the benefit. Kent State researchers observed students flipping cards too early and dropping cards out of their flashcard deck too soon, so they never completed the retrieval that makes the method work.",
+      "items": [
+        {
+          "title": "Flipping early erases the benefit",
+          "body": "In experiments by Karpicke, students who decided for themselves when to drop cards showed no exam benefit. Retrieval you skip is retrieval you didn't do."
+        },
+        {
+          "title": "Written or spoken answers win",
+          "body": "A study on overt retrieval found learners who wrote or said the answer before checking learned more after two days than those who only thought it."
+        },
+        {
+          "title": "Keep cards until three correct retrievals",
+          "body": "One right answer isn't knowing. Agarwal's research-based rule: keep a card in the deck until you've retrieved it correctly three times, which also spaces it out over time."
+        }
+      ]
+    },
+    {
+      "id": "how-to-use",
+      "title": "How to build a deck that uses it",
+      "body": "The free Flashcard Maker tool turns your notes into a deck you can review, print and export. Paste your notes, one card per line, or split each card's front and back with a separator — every line becomes one card you can edit, flip and study on your device, with no sign-up. Here is the sequence that works.",
+      "steps": [
+        {
+          "title": "Write the prompt, not the note",
+          "body": "Turn \"Mitochondria produce ATP\" into \"What do mitochondria produce?\" A front that starts with who, what, why or how forces a retrieval instead of a nod."
+        },
+        {
+          "title": "Keep one fact per card",
+          "body": "Split dense lines into several cards. Two small retrievals beat one big one where you only remember half the answer."
+        },
+        {
+          "title": "Make it specific",
+          "body": "\"What are the three causes of X?\" asks for a list you must reconstruct, not recognise. Vague fronts feel easier and test less."
+        },
+        {
+          "title": "Add prompts for images when you have them",
+          "body": "Flashcards with images help for labelled diagrams: put the image on the front, name the part, check on the back. Study it the same way — answer first, then flip."
+        },
+        {
+          "title": "Review with the three rules",
+          "body": "Retrieve out loud or on paper before flipping. Shuffle the deck every pass instead of repeating the same order. Retire a card only after three correct retrievals, and let the gaps between passes grow — that spacing is what researchers call spaced repetition."
+        },
+        {
+          "title": "Print or export when you're done",
+          "body": "Printable flashcards work the same rules on paper, and the Anki-compatible export carries your deck into spaced-repetition software that schedules reviews for you."
+        }
+      ]
+    },
+    {
+      "id": "faq",
+      "title": "Questions",
+      "body": "What readers ask after the research and the method."
+    },
+    {
+      "id": "closing",
+      "title": "Try it on your own notes",
+      "body": "The research only pays off when it runs on your own material. Open the tool, paste a page of notes, and flip through the deck it makes."
+    }
+  ],
+  "faq": [
+    {
+      "question": "Does active recall work for languages and maths?",
+      "answer": "Yes, with different card shapes. For vocabulary, front and back are word and translation. For maths, the front holds a problem and the back holds the worked solution, so you attempt the full answer before checking. Research reviews find retrieval benefits across subject areas, from history to CPR skills."
+    },
+    {
+      "question": "How long should I study with flashcards per session?",
+      "answer": "Short and regular beats long and rare. Twenty minutes of genuine retrieval a day, with the deck shuffled each pass, outperforms a two-hour cram, because the benefit comes from repeated retrieval with time between passes, not from total time spent."
+    },
+    {
+      "question": "Do I need an account to make the deck?",
+      "answer": "No. The Flashcard Maker tool runs free on your device with no sign-up: paste notes, get a deck, flip through it, print it or export it. Only optional cloud drafting of a deck from your notes is part of the paid plan."
+    },
+    {
+      "question": "Is flipping a card over and over active recall?",
+      "answer": "Only if you answer first. If your eyes jump to the back, or you drop a card after one correct answer, you're re-reading in card form. Answer out loud or on paper, then check, and keep the card until you've answered it correctly three times."
+    }
+  ],
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Article",
+        "headline": "Active recall: the study method behind flashcards",
+        "author": {
+          "@type": "Organization",
+          "name": "Flashcard Maker",
+          "url": "https://flashcardsmaker.app/"
+        },
+        "publisher": {
+          "@type": "Organization",
+          "name": "Flashcard Maker",
+          "url": "https://flashcardsmaker.app/"
+        },
+        "mainEntityOfPage": "https://flashcardsmaker.app/active-recall/"
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "Does active recall work for languages and maths?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Yes, with different card shapes. For vocabulary, front and back are word and translation. For maths, the front holds a problem and the back holds the worked solution, so you attempt the full answer before checking. Research reviews find retrieval benefits across subject areas, from history to CPR skills."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How long should I study with flashcards per session?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Short and regular beats long and rare. Twenty minutes of genuine retrieval a day, with the deck shuffled each pass, outperforms a two-hour cram, because the benefit comes from repeated retrieval with time between passes, not from total time spent."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Do I need an account to make the deck?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "No. The Flashcard Maker tool runs free on your device with no sign-up: paste notes, get a deck, flip through it, print it or export it. Only optional cloud drafting of a deck from your notes is part of the paid plan."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Is flipping a card over and over active recall?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Only if you answer first. If your eyes jump to the back, or you drop a card after one correct answer, you're re-reading in card form. Answer out loud or on paper, then check, and keep the card until you've answered it correctly three times."
+            }
+          }
+        ]
+      }
+    ]
+  }
+}

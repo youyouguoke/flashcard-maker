@@ -1,17 +1,16 @@
 {
-  "title": "Flashcard Maker – Free, No Sign-Up",
-  "description": "Turn your notes into study flashcards in your browser: one card per line, flip to review, print or export to Anki. No sign-up. AI drafting on Plus.",
-  "h1": "Flashcard Maker – Free, No Sign-Up",
-  "heroText": "",
-  "hint": "Paste one line of notes per card, split fronts and backs with a separator, then print a two-column sheet or export TSV — free, right in your browser.",
+  "title": "Flashcard Maker – Free Online Flashcards, No Sign-Up",
+  "description": "Turn pasted notes into study flashcards in your browser. Flip, print and export decks ready for Anki — free, no sign-up. AI drafting on Pro from $3 a month.",
+  "h1": "Flashcard Maker",
+  "heroText": "Paste your notes and this flashcard maker turns them into a deck of study flashcards you can flip through, print, or export to Anki in seconds. Everything runs in your browser on your own device: no sign-up, no install, and your notes never leave it. Flipping a card is active recall — the [guide to the method](/active-recall/) explains why it beats re-reading.",
   "ctas": [
     {
-      "label": "Make my flashcards",
-      "href": "/",
+      "label": "Make a deck now",
+      "href": "/#tool",
       "primary": true
     },
     {
-      "label": "See what Plus adds",
+      "label": "See plans",
       "href": "/pricing/",
       "primary": false
     }
@@ -19,139 +18,77 @@
   "sections": [
     {
       "id": "tool",
-      "title": "Your flashcards, straight from your notes",
-      "body": "Paste your notes into the tool above and it turns them into an editable deck in seconds. One line becomes one card, or split a card's front and back with a separator you choose (a blank line, a tab, `::` or `-`). Everything runs on your own device: your notes never leave your browser, and every line you pasted appears as its own card."
-    },
-    {
-      "id": "worked-example",
-      "title": "Worked example: eight capital lines to a printable sheet",
-      "body": "Eight pasted lines — one world capital per line — become eight editable cards. On the left is what you type, on the right the printable sheet the tool lays out for you: two columns with dashed cut lines, ready to fold and snip. Edit any line below and the sheet updates as you go, then [open the tool](#tool) with your own notes."
-    },
-    {
-      "id": "how-to-print",
-      "title": "How to print: paper size, two columns, cut lines",
-      "body": "The print sheet is built for a home printer and a pair of scissors. A few settings before you press Print keep it clean.",
-      "steps": [
-        {
-          "title": "Pick A4 or Letter",
-          "body": "The sheet fits both. In the print dialog choose your printer's paper size; margins stay inside the printable area either way."
-        },
-        {
-          "title": "Turn backgrounds on",
-          "body": "The two-column grid and cut lines are drawn in the page, so tick \"Background graphics\" in the print dialog and they print instead of disappearing."
-        },
-        {
-          "title": "Cut along the dashed lines",
-          "body": "Each column is a stack of cards separated by dashed cut lines. Cut down the middle once, then snip each half into cards — eight cards per side, sixteen per sheet when printing double-sided."
-        },
-        {
-          "title": "Keep the deck name",
-          "body": "The sheet carries the deck name you set in the tool, so a pile of cut cards always says which deck it belongs to."
-        }
-      ]
-    },
-    {
-      "id": "double-sided",
-      "title": "Double-sided and fold-pair printing tips",
-      "body": "Printing both sides of a sheet turns 16 cards into a self-checking pile: front on one side, back on the other.",
+      "title": "What this flashcard creator does",
+      "body": "A plain flashcard creator with one job: turn the notes you already have into cards you can study from.",
       "items": [
         {
-          "title": "Flip on the long edge",
-          "body": "Choose \"Print on both sides — flip on the long edge\" so the backs land behind their fronts, not upside down."
+          "title": "Paste your notes",
+          "body": "Definitions, vocab lists, lecture summaries — any text works. Each line becomes one card, or split fronts and backs with a separator, and every input line stays its own card in the same order."
         },
         {
-          "title": "Print a test page first",
-          "body": "Every printer feeds differently. Run one sheet, hold it to the light, and check that each back sits behind its front before printing the whole deck."
+          "title": "Flip to review",
+          "body": "Read the front, answer out loud, flip to check. That question-first habit is what makes the cards work."
         },
         {
-          "title": "Fold pairs for mini cards",
-          "body": "Leave a wider gap between a front and its back and cut them as connected pairs: fold once and you have a card that hides its own answer."
+          "title": "Print a paper deck",
+          "body": "Print the finished deck for revision away from a screen."
+        },
+        {
+          "title": "Export Anki-ready files",
+          "body": "Download the deck as Anki-compatible TSV or CSV and keep studying in the app you already use."
         }
       ]
-    },
-    {
-      "id": "paper-vs-app",
-      "title": "Paper cards vs app cards: when to print, when to export",
-      "body": "The same deck serves both study modes. Which one to reach for depends on the session, not the tool — print for one, export for the other.",
-      "items": [
-        {
-          "title": "Print when",
-          "body": "You want a screen-free session, a cram pile for the bus, cards you can shuffle by hand, or a cheat sheet you annotate with a pen."
-        },
-        {
-          "title": "Export when",
-          "body": "You study in [Anki](https://apps.ankiweb.net/) or another spaced-repetition app: the TSV/CSV download drops straight into your deck, no retyping needed."
-        },
-        {
-          "title": "Do both",
-          "body": "Many students print the tricky half of a deck for the commute and export the whole deck for evening review. The deck stays editable either way."
-        }
-      ]
-    },
-    {
-      "id": "print-faq",
-      "title": "FAQ: does printing need an account or payment?",
-      "body": "No. You paste your notes, press Make my flashcards, and the deck is yours: [print a two-column review sheet](#tool) straight from your browser's print dialog, or export the deck as TSV or CSV. Nothing here asks for a sign-up or a payment — the whole free tool runs on your own device, and your notes never leave the browser. [Plus](/pricing/), the paid AI drafting plan, stays optional and is never needed to generate, print or export."
     },
     {
       "id": "how-it-works",
-      "title": "How it works",
-      "body": "Three steps, no setup. Each line you paste stays its own card, so your deck keeps the structure you already wrote.",
+      "title": "From notes to deck in four steps",
+      "body": "The whole job takes about a minute for a page of notes.",
       "steps": [
         {
-          "title": "Paste your notes",
-          "body": "Drop in definitions, vocabulary, formulas or lecture lines. One line becomes one card. Use a separator like a dash or tab to write the front and back of a card on the same line."
+          "title": "Paste your text",
+          "body": "Copy your notes from a document, slide deck or chat with yourself and paste them into the box."
         },
         {
-          "title": "Edit the deck",
-          "body": "Every card is editable before you study it. Fix a wording, merge two lines, delete what you don't need — the deck you see is the deck you get."
+          "title": "Check the cards",
+          "body": "Each input line appears as one editable card, front and back, so you can fix wording before you study."
         },
         {
-          "title": "Review by flipping",
-          "body": "Study your deck with flip cards, the simplest form of active recall: read the front, say the answer out loud, flip to check. Cards you keep getting wrong stay in the loop."
+          "title": "Flip through the deck",
+          "body": "Review on screen: read the prompt, answer from memory, flip to check yourself."
         },
         {
           "title": "Print or export",
-          "body": "Print a clean two-column sheet for paper review, or download the deck as Anki-compatible TSV or CSV to keep studying in the app you already use."
+          "body": "Print the deck, or export it as TSV or CSV and import it straight into Anki."
         }
       ]
     },
     {
       "id": "free-and-no-signup",
-      "title": "Free, and no account needed",
-      "body": "Creating decks, reviewing, printing and exporting are free with no sign up — the whole free tool runs in your browser and nothing you paste leaves your device. There is no daily cap on the in-browser card drafting. Flashcard Maker also sells Plus, an AI flashcard generator that reads a whole set of notes and drafts cards for you in the cloud.",
-      "items": [
-        {
-          "title": "What stays free",
-          "body": "In-browser drafting with no cap, flip review, printing and Anki-compatible export, no watermark and no account."
-        },
-        {
-          "title": "What Plus adds",
-          "body": "Cloud AI that reads your full notes and drafts better-structured cards, plus a larger local deck library."
-        }
-      ]
+      "title": "Free to use, no sign up",
+      "body": "Making, flipping, printing and exporting cards is free and needs no account: it all happens on your own device, and nothing you paste is uploaded. If you would rather not write the cards yourself, Pro adds an AI flashcard generator that drafts a whole deck from your notes in the cloud, from $3 a month — the details live on the [pricing page](/pricing/). If a card or a result ever looks wrong, tell us through the [contact form](/contact/)."
+    },
+    {
+      "id": "start",
+      "title": "Make your first deck",
+      "body": "Paste a page of notes above and watch the cards appear. Nothing to set up first."
     }
   ],
   "faq": [
     {
-      "question": "Does printing need an account or payment?",
-      "answer": "No. Paste your notes, generate the cards, and print the two-column review sheet directly in the browser or export TSV/CSV — no sign-up or payment anywhere. The free tool runs entirely on your device; [Plus](/pricing/) AI drafting is optional."
+      "question": "How do I make flashcards from my notes?",
+      "answer": "Paste the notes into the box. Each line you paste becomes one card; if your notes already have a question and answer on one line, a separator splits them into front and back. Check the editable deck, then print it or export it as Anki-ready TSV or CSV."
     },
     {
-      "question": "Where are my decks stored?",
-      "answer": "In your browser, on your own device. The free tool sends nothing to a server, so your notes and decks stay with you — see the [privacy policy](/privacy/) for exactly what is processed. Keep a copy by exporting the deck as TSV or CSV before you close the tab."
+      "question": "Do I need an account to use it?",
+      "answer": "No. The maker runs in your browser, so there is nothing to sign up for and nothing to install. Your notes are processed on your own device and are not uploaded. An account only comes into play if you buy a paid plan, and checkout handles that."
     },
     {
-      "question": "Can I make flashcards with images?",
-      "answer": "Not in this version. The tool works with text you paste or type. If your notes contain a diagram, describe it in words on the card's back, or export the deck and add images in Anki."
+      "question": "Should I export TSV or CSV?",
+      "answer": "Both import into Anki; TSV is usually the safer pick because card text often contains commas. CSV suits spreadsheets or plain front/back lists without commas. Either way each row of the file is one card, in the order you wrote them."
     },
     {
-      "question": "How many cards can I make?",
-      "answer": "The free in-browser drafting has no cap. The deck library on your device holds up to 20 decks of 200 cards on the free plan; Plus raises that to 100 decks of 1,000 cards."
-    },
-    {
-      "question": "Is Flashcard Maker affiliated with Anki or Quizlet?",
-      "answer": "No. Flashcard Maker is an independent site run by its owner, not affiliated with Anki, Quizlet or any other study tool — the [terms of use](/terms/) say this in full. TSV export follows Anki's import format so your deck works there, and that is the whole connection. Questions about it go through [the contact page](/contact/)."
+      "question": "Why use flashcards instead of re-reading notes?",
+      "answer": "Re-reading feels productive but tests little. Retrieving an answer from memory — what flipping a card makes you do — is the testing effect, and research on it finds longer-lasting retention than passive restudy ([Testing effect, Wikipedia](https://en.wikipedia.org/wiki/Active_recall))."
     }
   ],
   "schema": {
@@ -161,8 +98,9 @@
         "@type": "SoftwareApplication",
         "name": "Flashcard Maker",
         "applicationCategory": "EducationalApplication",
-        "operatingSystem": "Any (runs in the browser)",
-        "description": "Turn pasted notes into an editable flashcard deck in your browser. Flip-card review, printing and Anki-compatible TSV/CSV export, no sign-up.",
+        "operatingSystem": "Web",
+        "url": "https://flashcardsmaker.app/",
+        "description": "Free browser flashcard maker: paste notes, flip through the deck, print or export Anki-compatible TSV and CSV. No sign-up.",
         "offers": [
           {
             "@type": "Offer",
@@ -172,17 +110,47 @@
           },
           {
             "@type": "Offer",
-            "name": "Plus",
-            "price": "4",
+            "name": "Pro",
+            "price": "3",
             "priceCurrency": "USD",
-            "description": "150 cloud AI generations a month, billed monthly"
+            "description": "100 cloud flashcard generations a month"
+          }
+        ]
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "How do I make flashcards from my notes?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Paste the notes into the box. Each line becomes one card; a separator splits fronts and backs. Check the editable deck, then print it or export it as Anki-ready TSV or CSV."
+            }
           },
           {
-            "@type": "Offer",
-            "name": "Plus (yearly)",
-            "price": "40",
-            "priceCurrency": "USD",
-            "description": "150 cloud AI generations a month, billed yearly"
+            "@type": "Question",
+            "name": "Do I need an account to use it?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "No. The maker runs in your browser and your notes are not uploaded. An account only comes into play if you buy a paid plan."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Should I export TSV or CSV?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Both import into Anki; TSV is the safer pick when card text contains commas. Each row of the file is one card, in the order you wrote them."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Why use flashcards instead of re-reading notes?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Retrieving an answer from memory is the testing effect; research finds longer-lasting retention than passive restudy."
+            }
           }
         ]
       }

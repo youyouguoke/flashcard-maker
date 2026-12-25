@@ -2,13 +2,10 @@
   "available": [
     "/images/flashcards-desk.png",
     "/images/vision-manifest.json",
-    "/images/entities/trust-payments.svg",
-    "/images/entities/cmp-ai.svg",
-    "/images/entities/cmp-library.svg",
-    "/images/entities/cmp-core.svg",
-    "/images/entities/cmp-fair.svg",
-    "/images/entities/plus-monthly.svg",
-    "/images/entities/plus-yearly.svg"
+    "/images/entities/plan-price.svg",
+    "/images/entities/plan-generations.svg",
+    "/images/entities/plan-tool.svg",
+    "/images/entities/plan-account.svg"
   ],
   "missing": []
 }

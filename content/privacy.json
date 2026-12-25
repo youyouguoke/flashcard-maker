@@ -1,39 +1,30 @@
 {
   "title": "Privacy Policy – Flashcard Maker",
-  "description": "How Flashcard Maker handles what you paste and what you pay: free tools run in your browser and upload nothing; paid AI generations send your input to the server for that one request.",
+  "description": "What Flashcard Maker handles: tool input processed on your device or sent to our server only for a paid generation, and the email you use at checkout.",
   "h1": "Privacy policy",
   "heroText": "",
   "ctas": [],
   "sections": [
     {
-      "id": "free-lane",
-      "title": "What the free tool processes",
-      "body": "The free flashcard maker runs entirely in your browser. The text you paste never leaves your device: no upload, no server copy, no analytics on your notes. Decks you keep are stored in your own browser and stay there until you export or delete them."
+      "id": "tool-input",
+      "title": "What you give the tool",
+      "body": "Notes you paste into the free maker are processed in your own browser and never uploaded. If you use a paid cloud generation, the notes for that request are sent to our server and are not kept after the request unless you save the result."
     },
     {
-      "id": "paid-lane",
-      "title": "What Plus processes",
-      "body": "A Plus AI generation sends the notes for that one request to this site's server, which forwards them to a cloud AI model to draft cards, then returns the result. The request is processed only for that generation."
+      "id": "account",
+      "title": "Your email and payments",
+      "body": "If you buy a plan, we keep the email you sign in with and the payment record our provider holds, to run your subscription and answer billing questions. Payments are handled by our payment provider; we do not see or store your card details."
     },
     {
-      "id": "accounts-payments",
-      "title": "Accounts and payments",
-      "body": "Sign-in exists only through a purchase, and the account holds your email address and your billing state with the remaining generation count. Payments are handled by Stripe; we see the payment record, never your card details."
-    },
-    {
-      "id": "contact-deletion",
-      "title": "Questions and deletion",
-      "body": "Write through [the contact page](/contact/) to ask what is stored under your email or to have it deleted; we act on deletion requests within a reasonable time and confirm once done."
-    },
-    {
-      "id": "your-files",
-      "title": "Your Files",
-      "body": "Files processed in the cloud are uploaded to the operator's own storage. The switch beside the upload control is on by default: while it is on, a file is kept for at most 7 days, used only to test and improve this tool's quality, shared with no one else, and then deleted automatically with the deletion checked; with it off, the file is deleted as soon as the job finishes. Processing that runs on your device uploads no file. The site records only an anonymous summary of each job (such as its length, format and whether it succeeded), never a file's content or name."
+      "id": "no-tracking",
+      "title": "No tracking",
+      "body": "We run no advertising and no tracking cookies. There is no profile of you to sell, and no third-party analytics profile follows you around."
     }
   ],
   "schema": {
     "@context": "https://schema.org",
     "@type": "WebPage",
-    "name": "Privacy Policy – Flashcard Maker"
+    "name": "Privacy Policy",
+    "url": "https://flashcardsmaker.app/privacy/"
   }
 }

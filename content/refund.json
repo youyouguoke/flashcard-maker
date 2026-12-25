@@ -1,105 +1,48 @@
 {
-  "title": "Flashcard Maker Refunds & Cancellation",
-  "description": "How to cancel the Flashcard Maker Plus plan, what happens after you cancel, and how to request a refund through the contact form.",
-  "h1": "Refunds and cancellations",
-  "heroText": "",
+  "title": "Refunds & Cancellation – Flashcard Maker",
+  "description": "How to cancel a Flashcard Maker plan and when a refund applies: cancellations take effect at the end of the paid period, and refund requests go through the contact form.",
+  "h1": "Refunds and cancellation",
+  "heroText": "How cancelling works, and what happens to a payment you want back. Every request is read and answered by the site's owner through the contact form.",
   "ctas": [
     {
-      "label": "Request a refund",
+      "label": "Contact us about a refund",
       "href": "/contact/",
       "primary": true
-    },
-    {
-      "label": "See plans and prices",
-      "href": "/pricing/",
-      "primary": false
     }
   ],
   "sections": [
     {
-      "id": "what-this-covers",
-      "title": "What this page covers",
-      "body": "This page explains how to cancel the paid Plus plan and how to request a refund. The free side of Flashcard Maker takes no payment, so there is nothing to cancel or refund there: everything on your device stays free."
-    },
-    {
-      "id": "plan-prices",
-      "title": "What the paid plan costs",
-      "body": "Flashcard Maker Plus runs the cloud generation, the part the free path does not do. It comes in two billing periods:",
-      "table": {
-        "caption": "Plus plan billing periods",
-        "columns": [
-          "Plan",
-          "Price",
-          "What it includes"
-        ],
-        "rows": [
-          {
-            "cells": [
-              "Plus, monthly",
-              "$4 a month",
-              "150 cloud generations a month"
-            ],
-            "status": "working",
-            "recordKey": "plus-monthly",
-            "observedAt": "2026-12-24"
-          },
-          {
-            "cells": [
-              "Plus, yearly",
-              "$40 a year",
-              "150 cloud generations a month"
-            ],
-            "status": "working",
-            "recordKey": "plus-yearly",
-            "observedAt": "2026-12-24"
-          }
-        ]
-      }
-    },
-    {
       "id": "cancel",
-      "title": "Cancelling your plan",
-      "body": "You can cancel at any time. Cancelling stops the next charge; your remaining generations for the month stay usable until the end of the period you already paid for, and nothing renews after that. Your device-side tools keep working as before — you can still make flashcards online for free, build any flashcard deck with a front and a back, and print it as printable flashcards from your browser, with no account."
-    },
-    {
-      "id": "request-refund",
-      "title": "Requesting a refund",
-      "body": "Refunds are handled by the site's owner, case by case. Send a message through the form on the contact page and include: the email address you paid with, the date of the charge, and one line on what went wrong — for example, a generation that failed or an accidental double charge. A clear report gets answered faster. Refunds go back to the card or account you paid from; the time a provider takes to return the money is outside this site's control."
-    },
-    {
-      "id": "what-free-path-is",
-      "title": "What stays free either way",
-      "body": "A refund or a cancelled plan does not take away the free tools. Pasting your notes, flipping cards as you review them for spaced repetition, adding images to cards where it helps you remember, and exporting to Anki or CSV are all on your device. Only cloud generation was ever paid, and after a cancellation that simply stops renewing.",
-      "steps": [
+      "title": "Cancelling a plan",
+      "body": "Pro is $3 a month (or $30 a year) for 100 cloud generations a month, and the Cram Pass is $2 once for 30 cloud generations over 7 days. Cancel a Pro subscription any time from the checkout provider's receipt or by writing through the contact form; cancelling stops the next charge and your plan stays active to the end of the period you paid for. The Cram Pass needs no cancelling: it is a one-time purchase that simply expires after its 7 days.",
+      "items": [
         {
-          "title": "Cancelled and need one more review set?",
-          "body": "Open the tool on the home page and paste your notes again. The deck is built on your device and needs no payment."
+          "title": "What you keep after cancelling",
+          "body": "Your cloud generation allowance runs to the end of the paid period. Nothing on your device is affected: the free tool never depended on a plan."
         }
       ]
-    }
-  ],
-  "faq": [
-    {
-      "question": "Does cancelling delete my cards?",
-      "answer": "No. Decks you built on your device stay on your device. Cancelling only stops the monthly cloud generations and the next charge."
     },
     {
-      "question": "Can I get a refund after using some of my generations?",
-      "answer": "Yes, requests are judged case by case. Say in your message how many generations you used and why the plan did not work for you; the owner reads each message and replies through the contact form."
+      "id": "when-refunds",
+      "title": "When a refund applies",
+      "body": "If a charge didn't work as described — a generation failed, a purchase was made by mistake, or you were charged after cancelling — write through the contact form with the email on the receipt and what happened, and the owner will review it and refund cases that qualify. The free tool and every deck you made on your own device are unaffected by any of this: they need no plan and no refund.",
+      "items": [
+        {
+          "title": "What to include in a refund request",
+          "body": "The email the purchase was made with, the date and amount, and one line on what went wrong. That is enough to act on it the same day it arrives."
+        }
+      ]
     },
     {
-      "question": "How do I stop the renewal without a refund?",
-      "answer": "Send a cancellation message through the form on the contact page before the next billing date, using the email address you paid with. The current period keeps its generations until it ends, and no further charge is made."
+      "id": "questions",
+      "title": "Other billing questions",
+      "body": "Questions about plans, limits or exports can go through the same contact form. The [pricing page](/pricing/) lists what each plan includes and the [privacy policy](/privacy/) covers how purchase emails are handled."
     }
   ],
   "schema": {
     "@context": "https://schema.org",
     "@type": "WebPage",
-    "name": "Flashcard Maker refunds and cancellations",
-    "description": "How to cancel the Flashcard Maker Plus plan and how to request a refund.",
-    "publisher": {
-      "@type": "Organization",
-      "name": "Flashcard Maker"
-    }
+    "name": "Refunds & Cancellation – Flashcard Maker",
+    "url": "https://flashcardsmaker.app/refund/"
   }
 }

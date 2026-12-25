@@ -1,195 +1,187 @@
 {
-  "title": "Flashcard Maker Pricing – Free Core, Plus for AI",
-  "description": "The flashcard maker's core is free with no sign-up. Plus adds cloud AI drafting: $4 a month or $40 a year, 150 generations monthly, cancel anytime.",
+  "title": "Pricing – Flashcard Maker",
+  "description": "Flashcard Maker pricing: the browser tool is free. Pro is $3 a month for 100 cloud generations, Pro yearly is $30 a year, and the Cram Pass is $2 for 7 days.",
   "h1": "Flashcard Maker pricing",
-  "heroText": "",
+  "heroText": "These plans are for students who want more than hand-written cards: pay only if you want whole decks drafted for you from your notes. Making, flipping, printing and exporting cards stays free for everyone, with no account. Refunds and cancellation are on the [refund page](/refund/).",
   "ctas": [
     {
-      "label": "Start free in the browser",
+      "label": "Use it free",
       "href": "/",
       "primary": false
     },
     {
-      "label": "Get Plus monthly",
+      "label": "Get Pro — $3/month",
       "href": "/pricing/",
-      "primary": true
+      "primary": true,
+      "action": "checkout",
+      "product": "pro",
+      "provider": "stripe"
     },
     {
-      "label": "Get Plus yearly",
+      "label": "Get Pro yearly — $30/year",
       "href": "/pricing/",
-      "primary": false
+      "primary": false,
+      "action": "checkout",
+      "product": "pro-annual",
+      "provider": "stripe"
+    },
+    {
+      "label": "Buy the Cram Pass — $2",
+      "href": "/pricing/",
+      "primary": false,
+      "action": "checkout",
+      "product": "cram-pass",
+      "provider": "stripe"
     }
   ],
   "sections": [
     {
       "id": "plans",
       "title": "Plans",
-      "body": "For students who want cards from their notes in minutes. The free plan does the whole core job in your browser; Plus is for exam season, when you'd rather hand the drafting to AI. Billing defaults to monthly; yearly saves 17%.",
+      "body": "Every plan includes the full free tool. Paid plans add cloud drafting: a stronger cloud model turns your pasted notes into a draft deck when you do not want to write the cards yourself.",
       "items": [
         {
           "title": "Free — $0",
-          "body": "For anyone with notes to turn into cards. Paste-to-deck, flip review, printing and Anki-compatible TSV/CSV export, no sign-up, in-browser drafting with no cap. Local library of 20 decks, 200 cards each. No cloud AI."
+          "body": "The complete browser flashcard maker: paste notes, edit cards, flip, print, export TSV or CSV. No sign-up, no counters. Drafting decks with AI is not part of this plan."
         },
         {
-          "title": "Plus — $4 a month",
-          "body": "Best for exam season. AI reads your whole notes and drafts cleaner, better-structured cards: 150 generations a month, up to 1,000 cards per generation. Library grows to 100 decks, 1,000 cards per deck. Everything in Free, cancel anytime."
+          "title": "Pro — $3 a month",
+          "body": "Skip the typing: 100 cloud generations a month, each drafting a deck from the notes you paste. Renews monthly, cancel anytime."
         },
         {
-          "title": "Plus yearly — $3.33 a month",
-          "body": "Same AI lane for a full school year. Billed $40 yearly — save 17% against monthly. The same monthly generation allowance and library limits as monthly Plus. Cancel anytime."
+          "title": "Pro yearly — $30 a year",
+          "body": "The same 100 cloud generations a month, at $2.50 a month. Save 17% against monthly; billed $30 once a year."
+        },
+        {
+          "title": "Cram Pass — $2 once",
+          "body": "A 7-day pass with 30 cloud generations, for one exam week. No renewal: it ends after 7 days."
         }
-      ],
-      "table": {
-        "caption": "Verified payment methods",
-        "columns": [
-          "Payments"
-        ],
-        "rows": [
-          {
-            "cells": [
-              "Card, Apple Pay, Google Pay and Link, processed by Stripe"
-            ],
-            "status": "working",
-            "recordKey": "trust-payments",
-            "observedAt": "2026-12-24",
-            "sourceUrl": "https://stripe.com/"
-          }
-        ],
-        "lastCheckedAt": "2026-12-24"
-      }
+      ]
     },
     {
       "id": "comparison",
-      "title": "What separates the plans",
-      "body": "One row per difference, nothing else.",
+      "title": "What differs between the plans",
+      "body": "One sentence each: these are the only differences.",
       "table": {
-        "caption": "Free vs Plus",
+        "caption": "Flashcard Maker plans compared",
         "columns": [
           "Free",
-          "Plus (both billing periods)"
+          "Pro monthly",
+          "Pro yearly",
+          "Cram Pass"
         ],
         "rows": [
           {
             "cells": [
-              "Cloud AI generations a month",
-              "0"
+              "Price",
+              "$0",
+              "$3 / month",
+              "$30 / year"
             ],
             "status": "working",
-            "recordKey": "cmp-ai",
-            "observedAt": "2026-12-24",
-            "sourceUrl": "https://site.example/pricing/"
+            "recordKey": "plan-price",
+            "observedAt": "2026-12-25",
+            "sourceUrl": "https://flashcardsmaker.app/pricing/"
           },
           {
             "cells": [
-              "Local deck library",
-              "20 decks, 200 cards each"
+              "Cloud AI generations",
+              "None",
+              "100 / month",
+              "100 / month"
             ],
             "status": "working",
-            "recordKey": "cmp-library",
-            "observedAt": "2026-12-24",
-            "sourceUrl": "https://site.example/pricing/"
+            "recordKey": "plan-generations",
+            "observedAt": "2026-12-25",
+            "sourceUrl": "https://flashcardsmaker.app/pricing/"
           },
           {
             "cells": [
-              "Draft cards, review, print, export TSV/CSV",
-              "Yes, no sign-up"
+              "Browser maker, print, export",
+              "Included",
+              "Included",
+              "Included"
             ],
             "status": "working",
-            "recordKey": "cmp-core",
-            "observedAt": "2026-12-24",
-            "sourceUrl": "https://site.example/pricing/"
+            "recordKey": "plan-tool",
+            "observedAt": "2026-12-25",
+            "sourceUrl": "https://flashcardsmaker.app/pricing/"
           },
           {
             "cells": [
-              "Watermarks or waiting on results",
-              "None"
+              "Account needed",
+              "No",
+              "At checkout",
+              "At checkout"
             ],
             "status": "working",
-            "recordKey": "cmp-fair",
-            "observedAt": "2026-12-24",
-            "sourceUrl": "https://site.example/pricing/"
+            "recordKey": "plan-account",
+            "observedAt": "2026-12-25",
+            "sourceUrl": "https://flashcardsmaker.app/pricing/"
           }
-        ]
+        ],
+        "lastCheckedAt": "2026-12-25"
       }
-    },
-    {
-      "id": "faq",
-      "title": "Billing questions",
-      "body": "Answers to the billing questions buyers ask before and after checkout."
     }
   ],
   "faq": [
     {
-      "question": "When am I charged, and how often?",
-      "answer": "Monthly Plus charges $4 today and renews at $4 on the same date each month. Yearly Plus is billed once, for the year you chose on the plan above, and renews at that same amount once a year. The checkout page shows these terms before you pay."
+      "question": "How does a cloud generation work?",
+      "answer": "One generation takes the notes you paste and returns a draft deck made on our server, so your input is sent to us for that request and not kept afterwards. The free maker never sends anything anywhere. You can edit the draft deck just like a hand-made one."
     },
     {
-      "question": "How do I cancel Plus?",
-      "answer": "Anytime, no reason needed. Cancelling stops the next renewal; you keep Plus until the end of the period you already paid for, then the account returns to Free. Your locally stored decks and export keep working on Free."
+      "question": "Do unused generations roll over?",
+      "answer": "No. Pro's 100 generations per month and the Cram Pass's 30 generations over its 7 days do not roll over. The free maker has no allowance at all, so it is always available either way."
     },
     {
-      "question": "Can I get a refund?",
-      "answer": "Refunds follow the refund policy: if a billing mistake or a technical fault on our side left you without the paid feature you bought, write to us and we make it right. The details are on the [refund policy](/refund/) page."
+      "question": "Can I cancel Pro?",
+      "answer": "Yes, any time. Cancelling stops the next charge and keeps your plan active until the end of the period you already paid for. Full details are on the refund and cancellation page."
     },
     {
-      "question": "What happens to my free decks if I never pay?",
-      "answer": "Nothing changes. The free plan keeps full creating, reviewing, printing and export with no sign-up, and paying is only ever required for the cloud AI drafting itself."
+      "question": "What happens after a payment problem?",
+      "answer": "Write to us through the contact form with the email you paid with and what happened, and we will sort it with the payment provider. Refund terms are on the refund page."
+    },
+    {
+      "question": "Is there a free trial of AI drafting?",
+      "answer": "No. Cloud drafting is paid only, on Pro or the Cram Pass. The free plan is genuinely free for making cards yourself — there is no trial generation and no credit to spend."
     }
   ],
   "schema": {
     "@context": "https://schema.org",
     "@graph": [
       {
-        "@type": "BreadcrumbList",
-        "itemListElement": [
+        "@type": "SoftwareApplication",
+        "name": "Flashcard Maker",
+        "applicationCategory": "EducationalApplication",
+        "operatingSystem": "Web",
+        "url": "https://flashcardsmaker.app/pricing/",
+        "offers": [
           {
-            "@type": "ListItem",
-            "position": 1,
-            "name": "Flashcard Maker",
-            "item": "https://site.example/"
+            "@type": "Offer",
+            "name": "Free",
+            "price": "0",
+            "priceCurrency": "USD"
           },
           {
-            "@type": "ListItem",
-            "position": 2,
-            "name": "Pricing",
-            "item": "https://site.example/pricing/"
-          }
-        ]
-      },
-      {
-        "@type": "FAQPage",
-        "mainEntity": [
-          {
-            "@type": "Question",
-            "name": "When am I charged, and how often?",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "Monthly Plus charges $4 today and renews at $4 on the same date each month. Yearly Plus is billed once, for the year you chose on the plan above, and renews at that same amount once a year. The checkout page shows these terms before you pay."
-            }
+            "@type": "Offer",
+            "name": "Pro",
+            "price": "3",
+            "priceCurrency": "USD",
+            "description": "100 cloud flashcard generations a month"
           },
           {
-            "@type": "Question",
-            "name": "How do I cancel Plus?",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "Anytime, no reason needed. Cancelling stops the next renewal; you keep Plus until the end of the period you already paid for, then the account returns to Free. Your locally stored decks and export keep working on Free."
-            }
+            "@type": "Offer",
+            "name": "Pro yearly",
+            "price": "30",
+            "priceCurrency": "USD",
+            "description": "100 cloud flashcard generations a month, billed yearly"
           },
           {
-            "@type": "Question",
-            "name": "Can I get a refund?",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "Refunds follow the refund policy: if a billing mistake or a technical fault on our side left you without the paid feature you bought, write to us and we make it right."
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "What happens to my free decks if I never pay?",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "Nothing changes. The free plan keeps full creating, reviewing, printing and export with no sign-up, and paying is only ever required for the cloud AI drafting itself."
-            }
+            "@type": "Offer",
+            "name": "Cram Pass",
+            "price": "2",
+            "priceCurrency": "USD",
+            "description": "30 cloud flashcard generations over 7 days"
           }
         ]
       }

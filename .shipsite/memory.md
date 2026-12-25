@@ -17,7 +17,7 @@ _(none yet)_
 _(none yet)_
 
 ## Open issues
-_(none yet)_
+- 2026-12-25 · 设计阶段 render_draft 在本站不可用（站主暂停了 Cloudflare 浏览器费用），首页首屏只能以 self_check 过的 HTML 草稿交付，未实渲染。 — why: 2026-12-24 设计轮：render_draft 返回 owner_browser_unavailable:cloud_browser_held，按平台指示以 check_design 收尾。 (from run_f2cfd383-297-design)
 
 ## Lessons
 - 2026-12-24 · check_design 的 components finding：组件规格（primary/secondary/not-ready 按钮、upload area、text input、select、slider）必须写在 prose 正文里（英文原词点名），写进 design_system.components 或顶层 components 都不被认。 — why: 本站 Flashcard Maker 设计阶段为此消耗了多轮 check；prose 一次通过。 (from run_a866461a-586-design)

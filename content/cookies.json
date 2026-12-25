@@ -1,25 +1,25 @@
 {
-  "title": "Cookie Policy — Flashcard Maker",
-  "description": "Cookie Policy for Flashcard Maker: data practices, commitments, and how to reach the operator.",
-  "h1": "Cookie Policy",
-  "heroText": "This page states the cookie policy for Flashcard Maker. Practices change only after this page is updated.",
+  "title": "Cookies – Flashcard Maker",
+  "description": "Flashcard Maker uses no advertising or tracking cookies; only what keeps the site working.",
+  "h1": "Cookies",
+  "heroText": "",
   "ctas": [],
   "sections": [
     {
-      "id": "cookies",
-      "title": "Cookies",
-      "body": "This site uses no non-essential cookies, so no consent banner is required. If analytics or advertising cookies are ever introduced, this policy will be updated first and consent collected as described. To learn which pages help visitors, the live site counts page views and clicks in aggregate. These counts use no cookies, no visitor or session identifier and no storage on your device; individual counts are not linked to each other or to you, and browsers that send Do Not Track or Global Privacy Control are not counted."
+      "id": "cookies-used",
+      "title": "Cookies we use",
+      "body": "This site uses no advertising or tracking cookies. The only storage involved is what the tool needs to work in your browser, such as keeping a deck while you edit it."
     },
     {
-      "id": "non-affiliation",
-      "title": "Non-Affiliation",
-      "body": "This site is an independent, unofficial reference and is not affiliated with, sponsored by, or endorsed by any product or trademark holder it describes. All trademarks belong to their respective owners."
+      "id": "consent",
+      "title": "Consent and control",
+      "body": "Because there are no non-essential cookies, we do not show a cookie banner or ask for consent before you use the tool. You can clear your browser's storage at any time to remove anything the site has kept on your device."
     }
   ],
   "schema": {
     "@context": "https://schema.org",
     "@type": "WebPage",
-    "name": "Cookie Policy",
-    "dateModified": "2026-12-24"
+    "name": "Cookies",
+    "url": "https://flashcardsmaker.app/cookies/"
   }
 }

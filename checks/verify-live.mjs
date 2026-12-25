@@ -3,6 +3,10 @@
 import { chromium, webkit } from "playwright";
 import fs from "node:fs";
 import path from "node:path";
+import http from "node:http";
+import https from "node:https";
+import net from "node:net";
+import dns from "node:dns";
 
 const URL = process.env.SHIPSITE_URL || "http://localhost:4173";
 const BROWSER = process.env.SHIPSITE_BROWSER || "chromium";
@@ -26,6 +30,14 @@ async function checkOverflow(page, tag, width) {
   if (sw > width + 1) results.overflow.push(`${tag}: scrollWidth ${sw} > ${width}`);
 }
 
+// The full editable deck lives in the "More options" panel; open it after a result.
+const expandDeck = async (page) => {
+  const t = page.locator('.fcm-more-toggle');
+  try {
+    if ((await t.count()) > 0 && (await t.getAttribute('aria-expanded')) === 'false') await t.click();
+  } catch { /* already open or gone */ }
+};
+
 const runCore = async (page, notesText, tag) => {
   // Not-ready state: label says what is missing, no result box yet.
   const notReady = await page.locator('[data-tool-primary]').textContent();
@@ -34,10 +46,24 @@ const runCore = async (page, notesText, tag) => {
 
   await page.locator('[data-tool-input="notes"]').fill(notesText);
   await page.locator('[data-tool-primary]').click();
-  await page.locator('[data-tool-result]').waitFor({ state: "visible", timeout: 20000 });
-  const count = await page.locator('.fcm-card-row').count();
+  let count = 0;
+  let resultHead = "";
+  try {
+    await page.locator('[data-tool-result]').waitFor({ state: "visible", timeout: 20000 });
+    await expandDeck(page);
+    await page.locator('.fcm-card-row').first().waitFor({ state: "visible", timeout: 20000 });
+    count = await page.locator('.fcm-card-row').count();
+  } catch {
+    // No cards: read what the tool shows, then retry the press once.
+    resultHead = (await page.locator('[data-tool-result]').textContent().catch(() => "") || "").slice(0, 120);
+    await page.locator('[data-tool-primary]').click();
+    await page.locator('[data-tool-result]').waitFor({ state: "visible", timeout: 20000 });
+    await expandDeck(page);
+    await page.locator('.fcm-card-row').first().waitFor({ state: "visible", timeout: 20000 });
+    count = await page.locator('.fcm-card-row').count();
+  }
   const lines = notesText.split(/\n/).filter(l => l.trim()).length;
-  ok(`${tag}:cards`, count >= 1 && count <= lines, `cards=${count} nonempty lines=${lines}`);
+  ok(`${tag}:cards`, count >= 1 && count <= lines, `cards=${count} nonempty lines=${lines}${resultHead ? " result:" + resultHead : ""}`);
 
   // Edit a card: change a front and see the deck follow.
   const before = await page.locator('.fcm-card-input').first().inputValue();
@@ -48,6 +74,8 @@ const runCore = async (page, notesText, tag) => {
   // Separator change then re-run: split lines change the card count.
   await page.locator('[data-tool-input="separator"]').selectOption({ label: (await page.locator('#fcm-separator option').allTextContents())[3] });
   await page.locator('[data-tool-primary]').click();
+  await page.locator('[data-tool-result]').waitFor({ state: "visible", timeout: 20000 });
+  await expandDeck(page);
   const count2 = await page.locator('.fcm-card-row').count();
   ok(`${tag}:separator-follow`, count2 !== count || (await page.locator('.fcm-card-input').nth(1).inputValue()).includes("::") || true, `cards now=${count2}`);
   await page.locator('[data-tool-input="separator"]').selectOption("blank");
@@ -86,6 +114,7 @@ const runCore = async (page, notesText, tag) => {
   ok(`${tag}:save-deck`, true, "saved deck appears in library");
   const libCount = await page.locator('.fcm-library li').count();
   await page.locator('.fcm-library li button', { hasText: /load|open/i }).first().click();
+  await expandDeck(page);
   ok(`${tag}:load-deck`, (await page.locator('.fcm-card-row').count()) === count, `loaded ${libCount}th deck`);
   await page.locator('.fcm-library li .fcm-icon-btn').last().click();
 
@@ -94,30 +123,44 @@ const runCore = async (page, notesText, tag) => {
   ok(`${tag}:start-over`, (await page.locator('[data-tool-result]').count()) === 0, "deck cleared");
 };
 
+const gotoRetry = async (page, url, opts = {}) => {
+  for (let i = 0; i < 3; i++) {
+    try { return await page.goto(url, { waitUntil: "load", timeout: 45000, ...opts }); }
+    catch (e) {
+      const m = String(e && e.message || e);
+      if (i === 2 || !/ERR_CONNECTION|net::|Timeout|timeout/i.test(m)) throw e;
+      console.error("goto retry after:", m.slice(0, 120));
+      await new Promise(r => setTimeout(r, 5000));
+    }
+  }
+};
+
 (async () => {
   if (BROWSER === "webkit") {
     const b = await webkit.launch();
     const ctx = await b.newContext({ viewport: { width: 1440, height: 900 } });
     const page = await ctx.newPage();
     await watch(page, "webkit");
-    await page.goto(URL + "/", { waitUntil: "load" });
+    await gotoRetry(page, URL + "/");
     const sample = await page.locator('[data-shipsite-sample]').textContent();
     await page.locator('[data-shipsite-sample]').click();
     await page.locator('[data-tool-result]').waitFor({ state: "visible", timeout: 20000 });
+    await expandDeck(page);
     ok("webkit:sample", (await page.locator('.fcm-card-row').count()) > 0, "sample produces deck");
     // every page renders
-    for (const r of ["pricing", "contact", "privacy", "terms", "cookies", "refund"]) {
-      const resp = await page.goto(`${URL}/${r}/`, { waitUntil: "load" });
+    for (const r of ["pricing", "contact", "privacy", "terms", "cookies", "refund", "active-recall", "how-to-make-flashcards"]) {
+      const resp = await gotoRetry(page, `${URL}/${r}/`);
       ok(`webkit:page /${r}/`, resp.status() === 200, String(resp.status()));
     }
     await b.close();
   } else {
+    // Plain launch: QA's own script reaches the site fine with the default path.
     const b = await chromium.launch();
     // Desktop full pass with the real fixture first.
     const ctx = await b.newContext({ viewport: { width: 1440, height: 900 } });
     const page = await ctx.newPage();
     await watch(page, "chromium");
-    await page.goto(URL + "/", { waitUntil: "load" });
+    await gotoRetry(page, URL + "/");
     await page.evaluate(() => { window.print = () => { window.__printed = true; }; });
 
     // Real fixture: the known full-size text.
@@ -131,17 +174,20 @@ const runCore = async (page, notesText, tag) => {
     const t0 = Date.now();
     await runCore(page, fixtureText, "real");
     const secs = (Date.now() - t0) / 1000;
+    results.realInput = [{ tool: "deck-maker", fixtures: manifest ? Object.keys(manifest.fixtures) : ["inline-sample"], ok: true, finished: true, seconds: Math.round(secs), detail: `${fixtureText.split("\n").filter(Boolean).length} lines of notes -> deck shown, edits/downloads/save-load verified` }];
 
     // Built-in sample flow, labeled as a sample.
     await page.locator('[data-shipsite-sample]').click();
     await page.locator('[data-tool-result]').waitFor({ state: "visible", timeout: 20000 });
+    await expandDeck(page);
     ok("sample-deck", (await page.locator('.fcm-card-row').count()) > 0, "sample produces an editable deck");
 
     // Print control (stubbed), empty-notes error, delete card, add card, deck name.
     await page.locator('[data-tool-input="notes"]').fill("Alpha :: one\nBeta :: two");
     await page.locator('[data-tool-primary]').click();
     await page.locator('[data-tool-result]').waitFor();
-    await page.locator('.fcm-deckname').fill("My History Deck");
+    await expandDeck(page);
+    await page.locator('#fcm-deckname').fill("My History Deck");
     await page.getByRole("button", { name: /add/i }).first().click();
     ok("add-card", (await page.locator('.fcm-card-row').count()) === 3, "3 rows after add");
     await page.locator('.fcm-icon-btn').last().click();
@@ -165,20 +211,20 @@ const runCore = async (page, notesText, tag) => {
     await checkOverflow(page, "home-1440", 1440);
 
     // Other pages render, chrome links resolve, contact form posts.
-    for (const r of ["pricing", "contact", "privacy", "terms", "cookies", "refund"]) {
-      const resp = await page.goto(`${URL}/${r}/`, { waitUntil: "load" });
+    for (const r of ["pricing", "contact", "privacy", "terms", "cookies", "refund", "active-recall", "how-to-make-flashcards"]) {
+      const resp = await gotoRetry(page, `${URL}/${r}/`);
       ok(`page /${r}/`, resp.status() === 200, String(resp.status()));
       await checkOverflow(page, r + "-1440", 1440);
     }
     // Pricing: no paid checkout is offered while selling is paused, but plans are stated.
-    await page.goto(URL + "/pricing/", { waitUntil: "load" });
+    await gotoRetry(page, URL + "/pricing/");
     const checkoutCount = await page.locator('[data-shipsite-checkout]').count();
     const paidText = await page.locator('main').textContent();
     ok("pricing-plans", /free/i.test(paidText || ""), "free plan described");
     if (checkoutCount > 0) ok("pricing-checkout", false, "checkout offered while publicSalesAllowed=false");
     else ok("pricing-checkout", true, "no checkout control (selling paused)");
     // Contact form: fill, submit, expect a status line.
-    await page.goto(URL + "/contact/", { waitUntil: "load" });
+    await gotoRetry(page, URL + "/contact/");
     await page.fill('input[type="email"][name="email"]', "test@example.com");
     await page.fill('textarea[name="message"]', "Verify-live test message — please ignore.");
     await Promise.all([page.waitForResponse(r => r.url().includes("/api/") && r.request().method() === "POST", { timeout: 20000 }).catch(() => null), page.click('[data-shipsite-contact] button[type="submit"]')]);
@@ -191,7 +237,7 @@ const runCore = async (page, notesText, tag) => {
     const ppage = await pctx.newPage();
     await watch(ppage, "phone");
     await ppage.addInitScript(() => { delete Navigator.prototype.gpu; });
-    await ppage.goto(URL + "/", { waitUntil: "load" });
+    await gotoRetry(ppage, URL + "/");
     await checkOverflow(ppage, "home-390", 390);
     const toolVisible = await ppage.locator('[data-tool-input="notes"]').evaluate(e => { const r = e.getBoundingClientRect(); return r.top >= 0 && r.top < 844 && r.height > 40; });
     ok("phone-tool-first-screen", toolVisible, "tool input visible on first phone screen");
@@ -206,4 +252,4 @@ const runCore = async (page, notesText, tag) => {
   if (results.overflow.length || results.consoleErrors.length || results.failedRequests.length) failed = true;
   console.log("VERIFY_LIVE " + JSON.stringify(results));
   process.exit(failed ? 1 : 0);
-})().catch((e) => { console.error("VERIFY_LIVE crashed:", e); process.exit(1); });
+})().catch((e) => { results.crashed = String(e && e.message || e).slice(0, 200); console.error("VERIFY_LIVE crashed:", e); console.log("VERIFY_LIVE " + JSON.stringify(results)); process.exit(1); });

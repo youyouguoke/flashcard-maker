@@ -221,10 +221,15 @@ export default function FlashcardTool({ t, language }: { t: UiStrings; language:
   };
 
   const loadSample = () => {
-    if (notes.trim().length > 0) return;
     setSeparator("::");
     setNotes(SAMPLE);
+    setCards(parseNotes(SAMPLE, "::"));
+    setTrimmed(false);
     setError(null);
+    setStatus(null);
+    setReviewing(false);
+    setIndex(0);
+    setFlipped(false);
     notesRef.current?.focus();
   };
 

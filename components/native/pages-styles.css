@@ -1,7 +1,7 @@
 /* Inner pages (pricing, contact, legal, refund). Same system as the home:
-   index-card surfaces on the warm paper ground, crimson primary, ink-blue
-   secondary, Zilla Slab headings. Prose pages are quiet; the pricing cards
-   carry the accent. */
+   dark green-black ground, cream index-card surfaces, highlighter-yellow
+   accent, pale-blue secondary, Sen headings / Hanken Grotesk body. Prose
+   pages are quiet; the pricing cards carry the accent. */
 
 .fcm-page-head {
   max-width: 780px;
@@ -14,7 +14,7 @@
   margin: 0 0 10px;
 }
 .fcm-page-head .fcm-lede {
-  color: #43505e;
+  color: var(--text);
   margin: 0;
   max-width: 62ch;
 }
@@ -35,10 +35,10 @@
   text-decoration: none;
 }
 .fcm-page-head a.fcm-btn-primary:hover {
-  background: #9a1e30;
+  background: var(--accent-deep);
 }
 .fcm-page-head a.fcm-btn-primary:active {
-  background: #7d1727;
+  background: #c99a03;
 }
 .fcm-page-head a.fcm-btn-secondary {
   display: inline-flex;
@@ -71,7 +71,7 @@
   max-width: 70ch;
 }
 .fcm-checked {
-  color: #5a6674;
+  color: var(--text-quiet);
   font-size: 0.92rem;
   margin: 8px 0 0;
 }
@@ -111,7 +111,7 @@
   gap: 16px;
 }
 .fcm-faq dt {
-  font-family: "Zilla Slab", Georgia, serif;
+  font-family: "Sen", "Hanken Grotesk", sans-serif;
   font-weight: 600;
   font-size: 1.08rem;
 }
@@ -141,7 +141,7 @@
   vertical-align: top;
 }
 .fcm-table thead th {
-  background: #eae7df;
+  background: var(--surface-alt);
 }
 
 /* Pricing cards */
@@ -164,23 +164,23 @@
   outline-offset: -2px;
 }
 .fcm-plan .fcm-plan-name {
-  font-family: "Zilla Slab", Georgia, serif;
+  font-family: "Sen", "Hanken Grotesk", sans-serif;
   font-weight: 600;
   font-size: 1.2rem;
   margin: 0;
 }
 .fcm-plan .fcm-plan-price {
-  font-family: "Zilla Slab", Georgia, serif;
+  font-family: "Sen", "Hanken Grotesk", sans-serif;
   font-weight: 600;
   font-size: 2.1rem;
   line-height: 1.1;
   margin: 0;
 }
 .fcm-plan .fcm-plan-price small {
-  font-family: "Public Sans", system-ui, sans-serif;
+  font-family: "Hanken Grotesk", system-ui, sans-serif;
   font-weight: 400;
   font-size: 0.98rem;
-  color: #43505e;
+  color: var(--text);
 }
 .fcm-plan p {
   margin: 0;
@@ -212,10 +212,10 @@
 .fcm-contact-status {
   margin: 0;
   min-height: 1.4em;
-  color: #43505e;
+  color: var(--text);
 }
 .fcm-contact-status[data-ok="true"] {
-  color: #1e5c3a;
+  color: #8fd6a8;
 }
 .fcm-contact-status[data-ok="false"] {
   color: var(--accent);

@@ -11,6 +11,24 @@
    radius utilities after the site's CSS variables (bg-accent → var(--accent),
    rounded-control → var(--radius-control), …); a variable the site does not
    define paints nothing. Rename, extend or delete it as the design needs. */
+/* Flashcard Maker tokens the recipe doesn't carry but the pages use.
+   Lamplight palette: dark green-black ground, cream index-card surfaces,
+   highlighter-yellow accent, pale-blue secondary. */
+:root {
+  --text-muted: #9fb0aa;
+  --secondary: #a9c7d4;
+  --secondary-ink: #101a16;
+  --on-accent: #22302a;
+  --accent-soft: #3a321a;
+  --accent-line: #f2b705;
+  --ok: #8fd6a8;
+  --ok-ink: #0e2417;
+  --warn: #f2b705;
+  --bad: #ffb4a2;
+  --bad-ink: #2a0d08;
+  --radius-card: 14px;
+}
+
 @theme inline {
   --color-background: var(--background);
   --color-surface: var(--surface);

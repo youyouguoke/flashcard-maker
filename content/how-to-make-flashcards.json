@@ -1,0 +1,96 @@
+{
+  "title": "How to Make Flashcards (That You'll Actually Remember) – Flashcard",
+  "description": "How to make flashcards that work: write one fact per card, phrase the front as a question, use your own words, and review actively. Free maker included, no sign-up.",
+  "h1": "How to make flashcards that actually stick",
+  "heroText": "Good flashcards are small, question-shaped and written in your own words. This guide shows the rules, with before-and-after examples you can make yourself in the free maker below.",
+  "ctas": [
+    {
+      "label": "Make my flashcards",
+      "href": "/#tool",
+      "primary": true
+    }
+  ],
+  "sections": [
+    {
+      "id": "answer",
+      "title": "The short answer",
+      "body": "To make flashcards that work: split your notes into single facts, put one fact on each card, write the front as a question, and write the back as a short answer in your own words. Then review by trying to recall the answer before you flip — reading a card is not studying, pulling the answer out is. Paste your notes into the [free Flashcard Maker](/#tool) and it splits them into cards automatically; you edit any card before you study. Most bad decks fail on two points only: cards that carry several facts at once, and fronts that ask nothing. Fix those two and the same notes become a deck you can actually remember. Everything else on this page is detail on those two rules plus a review habit."
+    },
+    {
+      "id": "good-card-principles",
+      "title": "What a good card looks like",
+      "body": "Five rules cover almost every card worth making. Each one below has a weak version and a strong version, both of which you can build in the maker in a few seconds — the weak cards are the ones most decks are full of, and they are the reason people conclude that flashcards \"don't work\".",
+      "items": [
+        {
+          "title": "One card, one fact",
+          "body": "A card testing three things at once tells you nothing when you miss it: which of the three did you not know? Weak: \"Photosynthesis uses light, water and CO₂ to make glucose and oxygen.\" Strong: two cards — \"What three inputs does photosynthesis use?\" and \"What does photosynthesis produce?\" Paste a paragraph and the maker's splitter already separates sentences into cards; merge only when two facts are meaningless apart."
+        },
+        {
+          "title": "Write the front as a question",
+          "body": "A question forces recall; a topic label invites recognition. Weak front: \"Photosynthesis\". Strong front: \"What does photosynthesis produce?\" With a bare label your eye glides over the answer and feels familiar — familiarity is not memory. If your notes already read as topic headings, the maker turns each heading plus its first sentence into a question-shaped card you can tighten."
+        },
+        {
+          "title": "Your own words beat textbook words",
+          "body": "Copying a textbook sentence makes the phrasing do the remembering for you. Weak: \"Mitochondria are the organelles responsible for cellular respiration.\" Strong: \"What cell part runs respiration? — the mitochondria.\" Rewriting in the words you would use in an exam is itself a first round of studying, and the answer sticks longer. Edit the cards the maker drafts until each one sounds like you."
+        },
+        {
+          "title": "Add a personal hook",
+          "body": "A cue that connects the fact to something you already remember turns a fragile card into a durable one. Weak back: \"1945 — atomic bombs dropped.\" Strong back: \"1945 — Hiroshima & Nagasaki; think: '45, war ends.\" A mnemonic, an image or a joke counts: anything that makes the bare fact less bare. Put the hook on the back so the front stays a clean question."
+        },
+        {
+          "title": "Keep front and back clearly separate",
+          "body": "The front is the question only; the back is the answer only. If the front already contains the answer, or the back re-asks the question, the card tests nothing. Check each card by covering one side with your hand: with the front covered you should be able to answer, and with the back covered you should still understand the question. The maker's flip review does exactly this — one side at a time."
+        }
+      ]
+    },
+    {
+      "id": "paper-vs-digital",
+      "title": "Paper cards or digital cards",
+      "body": "Both work; they suit different moments. Paper cards are best when you are studying away from a screen, working in a group, or drawing diagrams — a hand-drawn sketch on a card is a memory hook no text matches, and the act of writing a card by hand is itself a round of review. Digital decks are best for volume and scheduling: a deck of 200 cards sorts itself, shuffles, tracks which cards you keep missing, and prints cleanly when you want a paper set for the exam week. The practical split most students land on: draft on paper in the lecture or while reading, then paste your notes into a maker like [Flashcard Maker](/) to produce the structured deck, review on screen day to day, and print a paper set of the hardest cards for the last days before the exam. Whichever you choose, the card-writing rules above are the same — paper does not fix a card that asks nothing."
+    },
+    {
+      "id": "common-mistakes",
+      "title": "Common mistakes",
+      "body": "Three mistakes cause most of the decks that get abandoned. First, over-stuffing: cramming a whole paragraph onto one card because splitting feels like extra work — then review takes forever and every card is a blur. Split it; ten small cards review faster than three big ones. Second, deleting \"easy\" cards too early: a card feels easy the day you made it because the source is still fresh; keep it until it has survived several days of review. Third, re-reading instead of recalling: scrolling through the deck reading both sides is the single most common failure, and it feels productive the whole way through. Flip review — answer first, check second — is the entire point of the format. If you catch yourself reading, close your eyes, say the answer, then flip."
+    },
+    {
+      "id": "closing",
+      "title": "Make your first deck now",
+      "body": "Take the notes from your last class or chapter, paste them into the [free maker](/#tool), and check the drafted cards against the five rules above — merge what belongs together, sharpen any front that is not a question, and add a hook to the facts you keep missing. Making the deck takes minutes; review it tomorrow, and the recall starts working the way it is supposed to."
+    }
+  ],
+  "faq": [
+    {
+      "question": "How many flashcards should a deck have?",
+      "answer": "As many as your notes contain facts — typically 10–20 cards per lecture or chapter section. One fact per card means the deck grows quickly, and that is correct: fifty small cards beat fifteen overloaded ones, because each review pass checks one thing at a time."
+    },
+    {
+      "question": "Should I make flashcards for everything?",
+      "answer": "No. Cards work for facts, definitions, formulas, dates and short lists — things with a definite answer to pull out. Long arguments, essays and worked problems belong in notes and practice papers; make cards for their building blocks (key terms, the steps of the method) instead of trying to card the whole essay."
+    },
+    {
+      "question": "How often should I review my flashcards?",
+      "answer": "Short and frequent beats long and rare: ten minutes a day beats an hour on Sunday. Space the sessions — same deck the next day, then every few days — and spend the most time on the cards you keep flipping without knowing. Reviewing a card you know cold is pleasant and nearly worthless."
+    },
+    {
+      "question": "Do I need to write cards by hand for them to work?",
+      "answer": "No. Handwriting helps some people remember while writing, but the memory work happens at review time, not card-making time. Typing or pasting your notes into a maker and editing the drafts counts — the editing is where you engage with the material."
+    },
+    {
+      "question": "Can I turn existing notes into flashcards automatically?",
+      "answer": "Yes. Paste your notes into the free Flashcard Maker and it drafts a deck by splitting your text into question-shaped cards, which you edit before studying. The drafting is a first pass — the five rules above are what turn a drafted deck into a good one."
+    }
+  ],
+  "schema": {
+    "@context": "https://schema.org",
+    "@type": "Article",
+    "headline": "How to make flashcards that actually stick",
+    "description": "How to make flashcards that work: one fact per card, question-shaped fronts, your own words, and active review. With before-and-after examples.",
+    "author": {
+      "@type": "Organization",
+      "name": "Flashcard Maker"
+    },
+    "dateModified": "2026-12-25",
+    "datePublished": "2026-12-25"
+  }
+}

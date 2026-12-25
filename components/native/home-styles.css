@@ -1,6 +1,6 @@
 /* Flashcard Maker — the site's own look, written on the recipe's tokens
-   (--background #f3f2ee, --surface #fffefb, --accent #b3263a,
-   --secondary #2e5f8a, --line #d8d4ca, Zilla Slab headings / Public Sans body).
+   (--background #101a16, --surface #1b2421, --card #f7f1e3, --accent #f2b705,
+   --secondary #a9c7d4, --line #2a3530, Sen headings / Hanken Grotesk body).
    Chrome stays quiet; the index-card surface is the one signature. */
 
 .ss-container {
@@ -28,7 +28,7 @@
   min-width: 0;
   color: var(--text);
   text-decoration: none;
-  font-family: "Zilla Slab", Georgia, serif;
+  font-family: "Sen", "Hanken Grotesk", sans-serif;
   font-size: 20px;
   font-weight: 600;
 }
@@ -76,7 +76,7 @@
   color: var(--text);
   cursor: pointer;
 }
-.fcm-menu-btn:hover { background: #e6e2d8; }
+.fcm-menu-btn:hover { background: var(--surface-alt); }
 .fcm-mobile-menu {
   background: var(--surface);
   padding: 8px 20px 16px;
@@ -126,7 +126,7 @@
   min-height: 24px;
   cursor: pointer;
 }
-.fcm-sample-link:hover { color: #1d4468; }
+.fcm-sample-link:hover { color: var(--accent); }
 .fcm-sample-credit { display: block; font-size: 13px; color: var(--text-muted, #5b6673); text-decoration: none; margin-top: 2px; }
 
 .fcm-primary {
@@ -143,14 +143,15 @@
   cursor: pointer;
   transition: background 0.15s ease;
 }
-.fcm-primary:hover { background: #9a1e30; }
-.fcm-primary:active { background: #7d1727; }
+.fcm-primary:hover { background: var(--accent-deep); }
+.fcm-primary:active { background: #c99a03; }
 .fcm-primary { cursor: pointer; }
 .fcm-primary-notready {
   background: var(--accent);
+  opacity: 0.55;
   cursor: pointer;
 }
-.fcm-primary-notready:hover { background: var(--accent); }
+.fcm-primary-notready:hover { background: var(--accent); opacity: 0.7; }
 .fcm-primary-notready:active { background: var(--accent); }
 
 .fcm-error {
@@ -169,7 +170,7 @@
   color: var(--text);
   cursor: pointer;
 }
-.fcm-ghost:hover { background: #e6e2d8; color: var(--secondary); }
+.fcm-ghost:hover { background: var(--surface-alt); color: var(--secondary); }
 
 /* ---------- result ---------- */
 .fcm-result {
@@ -183,7 +184,7 @@
   flex-wrap: wrap;
   margin-bottom: 16px;
 }
-.fcm-count { margin: 0; font-weight: 700; font-family: "Zilla Slab", Georgia, serif; font-size: 20px; }
+.fcm-count { margin: 0; font-weight: 700; font-family: "Sen", "Hanken Grotesk", sans-serif; font-size: 20px; }
 .fcm-deckname {
   min-height: 40px;
   flex: 1 1 220px;
@@ -219,7 +220,7 @@
   color: var(--text);
   cursor: pointer;
 }
-.fcm-secondary:hover { color: var(--secondary); background: #e6e2d8; }
+.fcm-secondary:hover { color: var(--secondary); background: var(--surface-alt); }
 .fcm-secondary:active { background: var(--background); }
 .fcm-secondary:disabled { color: var(--text-muted, #5b6673); cursor: not-allowed; }
 .fcm-secondary-sm { min-height: 36px; padding: 4px 12px; }
@@ -274,11 +275,12 @@
   text-align: center;
   min-height: 200px;
   padding: 28px;
-  background: var(--surface);
+  background: var(--card);
+  color: var(--ink);
   border: none;
   border-top: 4px solid var(--accent);
   border-radius: var(--radius-card);
-  font-family: "Zilla Slab", Georgia, serif;
+  font-family: "Sen", "Hanken Grotesk", sans-serif;
   font-size: 22px;
   cursor: pointer;
   transition: transform 0.15s ease;
@@ -287,9 +289,10 @@
 .fcm-flip-hint {
   position: absolute;
   bottom: 10px;
-  font-family: "Public Sans", sans-serif;
+  font-family: "Hanken Grotesk", system-ui, sans-serif;
   font-size: 13px;
-  color: var(--text-muted, #5b6673);
+  color: var(--ink);
+  opacity: 0.55;
 }
 .fcm-review-nav {
   display: flex;
@@ -422,7 +425,7 @@ main { padding-bottom: 72px; }
   display: inline-flex;
   align-items: center;
   gap: 10px;
-  font-family: "Zilla Slab", Georgia, serif;
+  font-family: "Sen", "Hanken Grotesk", sans-serif;
   font-size: 19px;
   font-weight: 600;
 }

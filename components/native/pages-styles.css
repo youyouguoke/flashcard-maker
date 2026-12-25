@@ -143,6 +143,9 @@
 .fcm-table thead th {
   background: var(--surface-alt);
 }
+.fcm-table th:first-child {
+  min-width: 7.5rem;
+}
 
 /* Pricing cards */
 .fcm-plans {

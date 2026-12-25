@@ -52,7 +52,8 @@
               "Price",
               "$0",
               "$3 / month",
-              "$30 / year"
+              "$30 / year",
+              "$2 once"
             ],
             "status": "working",
             "recordKey": "plan-price",
@@ -64,7 +65,8 @@
               "Cloud AI generations",
               "None",
               "100 / month",
-              "100 / month"
+              "100 / month",
+              "30 in 7 days"
             ],
             "status": "working",
             "recordKey": "plan-generations",
@@ -74,6 +76,7 @@
           {
             "cells": [
               "Browser maker, print, export",
+              "Included",
               "Included",
               "Included",
               "Included"
@@ -87,6 +90,7 @@
             "cells": [
               "Account needed",
               "No",
+              "At checkout",
               "At checkout",
               "At checkout"
             ],

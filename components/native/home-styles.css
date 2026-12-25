@@ -426,6 +426,13 @@ main { padding-bottom: 72px; }
   display: inline-flex;
   align-items: center;
   gap: 10px;
+  position: relative;
+}
+.fcm-footer-brand svg {
+  position: absolute;
+  left: -32px;
+  top: 50%;
+  transform: translateY(-50%);
   font-family: "Sen", "Hanken Grotesk", sans-serif;
   font-size: 19px;
   font-weight: 600;

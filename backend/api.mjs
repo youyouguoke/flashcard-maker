@@ -362,6 +362,27 @@ async function handleContact(request, env) {
   return json({ ok: true, message: "Thanks — your message is stored and we will reply by email." });
 }
 
+// ── First-party events ──────────────────────────────────────────────────────
+
+async function handleEvents(request, env) {
+  if (request.method !== "POST") return json({ error: "method_not_allowed" }, 405);
+  if (!env.DB) return json({ ok: false, error: "storage_unavailable" }, 503);
+  let body;
+  try { body = await request.json(); } catch { return json({ ok: false, error: "invalid_json" }, 400); }
+  const name = typeof body.name === "string" && /^[a-z][a-z0-9_]{1,39}$/.test(body.name) ? body.name : null;
+  if (!name) return json({ ok: false, error: "invalid_name" }, 400);
+  const path = typeof body.path === "string" ? body.path.slice(0, 200) : null;
+  const sid = typeof body.sid === "string" ? body.sid.slice(0, 64) : null;
+  let props = null;
+  if (body.props && typeof body.props === "object" && !Array.isArray(body.props)) {
+    try { props = JSON.stringify(body.props).slice(0, 4000); } catch { props = null; }
+  }
+  const id = "evt_" + Array.from(crypto.getRandomValues(new Uint8Array(8)), (b) => b.toString(16).padStart(2, "0")).join("");
+  await env.DB.prepare(`INSERT INTO shipsite_events (id, name, path, sid, props) VALUES (?, ?, ?, ?, ?)`)
+    .bind(id, name, path, sid, props).run();
+  return json({ ok: true });
+}
+
 // ── Router ──────────────────────────────────────────────────────────────────
 
 export async function handleApi(request, env, ctx) {
@@ -392,8 +413,9 @@ export async function handleApi(request, env, ctx) {
       return await handleContact(request, env);
     }
     if (path === "/api/_site/events") {
-      // Aggregate task events; no identifiers kept.
-      return json({ ok: true });
+      // The site's own first-party event record (page_view, task_start,
+      // task_complete, export): stored in D1, no identifiers kept.
+      return await handleEvents(request, env);
     }
     return json({ error: "not_found" }, 404);
   } catch (error) {

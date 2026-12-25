@@ -66,7 +66,7 @@
     {
       "id": "free-and-no-signup",
       "title": "Free to use, no sign up",
-      "body": "Making, flipping, printing and exporting cards is free and needs no account: it all happens on your own device, and nothing you paste is uploaded. If you would rather not write the cards yourself, Pro adds an AI flashcard generator that drafts a whole deck from your notes in the cloud, from $3 a month — the details live on the [pricing page](/pricing/). If a card or a result ever looks wrong, tell us through the [contact form](/contact/)."
+      "body": "Making, flipping, printing and exporting cards is free and needs no account: it all happens on your own device, and nothing you paste is uploaded. This flashcard maker is built as a study tool first, so the deck you get follows the order of your own notes rather than a template. If you would rather not write the cards yourself, Pro adds an AI flashcard generator that drafts a whole deck from your notes in the cloud, from $3 a month — the details live on the [pricing page](/pricing/). If a card or a result ever looks wrong, tell us through the [contact form](/contact/)."
     },
     {
       "id": "start",
@@ -89,7 +89,7 @@
     },
     {
       "question": "Why use flashcards instead of re-reading notes?",
-      "answer": "Re-reading feels productive but tests little. Retrieving an answer from memory — what flipping a card makes you do — is the testing effect, and research on it finds longer-lasting retention than passive restudy ([Testing effect, Wikipedia](https://en.wikipedia.org/wiki/Active_recall))."
+      "answer": "Re-reading feels productive but tests little. Retrieving an answer from memory — what flipping a card makes you do — is the testing effect, and research on it finds longer-lasting retention than passive restudy ([Testing effect, Wikipedia](https://en.wikipedia.org/wiki/Active_recall)). The teachers behind [Retrieval Practice](https://www.retrievalpractice.org/), a research-based classroom resource, make the same case for quizzing yourself instead of restudying."
     }
   ],
   "schema": {

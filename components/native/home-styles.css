@@ -338,6 +338,20 @@
 .home-section {
   margin: 56px 0 0;
 }
+.home-updated {
+  font-size: 0.85rem;
+  color: var(--text-muted, #5b6673);
+  margin: 0 0 12px;
+}
+
+.home-media {
+  display: block;
+  width: 100%;
+  height: auto;
+  border-radius: var(--radius-card, 12px);
+  margin: 0 0 var(--space-4, 16px);
+}
+
 .home-body {
   max-width: 70ch;
   margin: 12px 0 0;
@@ -348,7 +362,7 @@
   padding: 0;
   list-style: none;
   display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+  grid-template-columns: repeat(auto-fit, minmax(min(420px, 100%), 1fr));
   gap: 20px;
   counter-reset: step;
 }
@@ -377,7 +391,7 @@
 .home-items {
   margin: 20px 0 0;
   display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+  grid-template-columns: repeat(auto-fit, minmax(min(420px, 100%), 1fr));
   gap: 20px;
 }
 .home-item {

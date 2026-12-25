@@ -5,6 +5,9 @@ import FlashcardTool from "./FlashcardTool";
 import WorkedExample from "./WorkedExample";
 import "./home-styles.css";
 
+/** Static export: evaluated once at build time — the day this version was built. */
+const LAST_UPDATED = new Date().toISOString().slice(0, 10);
+
 /** Inline copy carries [label](href) links; render them as real anchors. */
 function LinkedText({ text }: { text: string }) {
   const parts = text.split(/(\[[^\]]+\]\([^)]+\))/g);
@@ -41,6 +44,9 @@ export default function HomePage({
         <div className="ss-container">
           <h1 className="home-h1">{content.h1}</h1>
           {content.hint ? <p className="home-hint">{content.hint}</p> : null}
+          <p className="home-updated">
+            Last updated: <time dateTime={LAST_UPDATED}>{LAST_UPDATED}</time>
+          </p>
           <section id="tool" aria-label={toolSection?.title}>
             <FlashcardTool t={t} language={config.language} />
           </section>
@@ -53,6 +59,14 @@ export default function HomePage({
                   <p className="home-body">
                     <LinkedText text={s.body} />
                   </p>
+                  <img
+                    className="home-media"
+                    src="/images/flashcards-desk.png"
+                    alt="A printed deck of study flashcards spread out on a desk beside open revision notes"
+                    width={1440}
+                    height={960}
+                    loading="lazy"
+                  />
                   <WorkedExample />
                 </>
               ) : "steps" in s && s.steps ? (

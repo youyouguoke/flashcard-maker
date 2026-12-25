@@ -38,6 +38,22 @@
   --radius-card: 14px;
 }
 
+/* Skip link (keyboard users): hidden until focused, then visible first in tab order. */
+.fcm-skip-link {
+  position: absolute;
+  left: -9999px;
+  top: 0;
+  z-index: 100;
+  background: var(--surface);
+  color: var(--text);
+  padding: 0.5rem 1rem;
+  border-radius: var(--radius-control);
+}
+.fcm-skip-link:focus {
+  left: 1rem;
+  top: 1rem;
+}
+
 @theme inline {
   --color-background: var(--background);
   --color-surface: var(--surface);

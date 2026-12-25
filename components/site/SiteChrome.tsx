@@ -49,6 +49,7 @@ export function SiteHeader({
 
   return (
     <header className="fcm-header" data-fcm-header="">
+      <a className="fcm-skip-link" href="#main">Skip to main content</a>
       <SiteEvents />
       <div className="fcm-header-inner">
         <Link href="/" className="fcm-brand" aria-label={config.brandName}>

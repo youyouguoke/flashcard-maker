@@ -1,0 +1,132 @@
+{
+  "title": "Active Recall Study Method: How to Use Flashcards",
+  "description": "What active recall is, how it beats rereading, and how to study actively with flashcards. Turn your notes into a testable deck in the free Flashcard Maker.",
+  "h1": "Active Recall Study Method: How to Use Flashcards to Study Actively",
+  "heroText": "Active recall means answering a question from memory before you look at the material. It is the single study habit most supported by memory research, and flashcards are the simplest way to practice it. Below: what it is, why it beats rereading, a step-by-step method, and a weekly rhythm you can copy.",
+  "ctas": [
+    {
+      "label": "Turn your notes into flashcards",
+      "href": "/",
+      "primary": true
+    }
+  ],
+  "sections": [
+    {
+      "id": "what-is-active-recall",
+      "title": "What active recall is",
+      "body": "Active recall is retrieving an answer from memory without the material in front of you. You see a question — \"What does the enzyme amylase break down?\" — you try to answer it in your head, and only then do you check. That effortful pull is the whole point: memory research calls it retrieval practice, and it strengthens a memory far more than seeing the information again does. Each successful retrieval makes the next one easier and more reliable, which is exactly what you want on exam day."
+    },
+    {
+      "id": "recall-vs-rereading",
+      "title": "Why it beats rereading and highlighting",
+      "body": "Rereading and highlighting feel productive because the material looks familiar. Familiarity is not memory. When you reread a page, the recognition happens on the page — nothing forces your brain to produce the answer on its own, so nothing signals that the knowledge is missing. Testing yourself does, and the gap it exposes is where learning happens. Psychologists call this advantage the testing effect, and it is one of the most replicated findings in memory research. Roediger and Karpicke (2006) found that students who practiced retrieval retained substantially more a week later than students who spent the same time rereading, even though the rereaders predicted they would do better. Karpicke and Blunt (2011) showed the same pattern against concept mapping: retrieval practice produced stronger, more organized learning. The lesson is uncomfortable but simple — if your study session never makes you answer without looking, it is not doing the work you think it is."
+    },
+    {
+      "id": "how-to",
+      "title": "How to do active recall with flashcards, step by step",
+      "body": "Flashcards are active recall with the guessing removed: each card is one retrieval cue, and the answer is one flip away. Here is the method, done honestly so it actually works.",
+      "items": [
+        {
+          "title": "1. Write questions, not statements",
+          "body": "A card should demand an answer. \"Mitochondria — power plant of the cell\" tests nothing; \"What organelle produces most of a cell's ATP?\" forces a retrieval. Turn every note line into a question with a specific, short answer."
+        },
+        {
+          "title": "2. Cover the answer before you start",
+          "body": "When you review, read only the question side. If the answer is visible, your eyes will grab it and the retrieval never happens. In the flip view the answer stays hidden until you flip — use that."
+        },
+        {
+          "title": "3. Answer out loud or in writing before you flip",
+          "body": "Say or write your full answer first. A vague feeling of \"oh, I know this\" is not an answer — say the actual words, then flip and check."
+        },
+        {
+          "title": "4. Self-test honestly",
+          "body": "If you got it wrong or hesitated, the card needs to come back soon. If you got it right without peeking, set it aside. Marking your own answers honestly is what makes the next review round useful."
+        },
+        {
+          "title": "5. Repeat until the deck goes clean",
+          "body": "Go through the deck again, but this time only the cards you missed. Repeat until a full pass has no misses. That clean pass is your signal the deck is ready to sit in a spaced schedule — covered in the next section."
+        }
+      ]
+    },
+    {
+      "id": "worked-example",
+      "title": "A worked example: from notes to tested deck",
+      "body": "Take a few lines of lecture notes and watch them become a deck you can test yourself with. The browser tool on the homepage converts pasted text one line per card, split at the first separator — so structure your lines as question, separator, answer.",
+      "items": [
+        {
+          "title": "The notes you paste",
+          "body": "What does the enzyme amylase break down? | Starch into maltose\nWhere does the electron transport chain occur? | Inner mitochondrial membrane\nDefine osmosis | Movement of water across a membrane from low to high solute concentration"
+        },
+        {
+          "title": "The deck you get",
+          "body": "Three cards, one per line, each with the question on the front and the answer after the separator hidden on the back. Paste ten lines, get ten cards; paste a hundred, get a hundred. Your own line structure is preserved — nothing is merged or reflowed."
+        },
+        {
+          "title": "The test round",
+          "body": "You read \"Define osmosis\", you say \"water moves across a membrane toward higher solute concentration\", you flip — close enough to mark correct. You fumbled the electron transport chain one, so that card stays in the deck for the next pass. That is a complete active recall cycle, from raw notes to honest self-testing, in a couple of minutes."
+        }
+      ]
+    },
+    {
+      "id": "weekly-rhythm",
+      "title": "Combine active recall with spaced repetition: a weekly rhythm",
+      "body": "Recall works best when each retrieval happens just as the memory starts to fade — spaced repetition. You do not need an algorithm to start; you need a fixed weekly rhythm you actually keep. Here is a renewal-style schedule as a non-billing example: think of it as appointments that renew each week, not a subscription.",
+      "items": [
+        {
+          "title": "Monday — build",
+          "body": "After the week's lectures, paste your notes into new decks while the material is fresh. The pasting takes minutes; the reviewing is where the week goes."
+        },
+        {
+          "title": "Tuesday and Thursday — first passes",
+          "body": "Full self-tests of Monday's decks. Expect to miss a lot on Tuesday; by Thursday the deck should be close to clean."
+        },
+        {
+          "title": "Saturday — spaced round",
+          "body": "Re-test only the cards you missed during the week, plus a fast pass over the ones you found hardest. Cards that survived every round this week can rest until next week."
+        },
+        {
+          "title": "Sunday — renew and retire",
+          "body": "The schedule renews: last week's clean cards move to a lighter once-a-week slot, problem cards stay on the twice-a-week slot, and new material from the coming week gets its own decks. Older decks rotate through Saturday slots so nothing silently expires before the exam."
+        }
+      ]
+    },
+    {
+      "id": "common-mistakes",
+      "title": "Common mistakes that quietly kill active recall",
+      "body": "Most failed flashcard sessions fail for one of three reasons. Each has a quick fix.",
+      "items": [
+        {
+          "title": "Peeking at the book too early",
+          "body": "Checking your notes the moment a card feels hard turns recall back into recognition — the rereading problem in disguise. Struggle first, for at least a few seconds, before you flip or open the book. The effort is the learning."
+        },
+        {
+          "title": "Cards that are too long",
+          "body": "If a card's answer is a paragraph, you are memorizing an essay, not retrieving a fact. Split it: one card per fact, one answer per card. When you notice a card taking thirty seconds to check, it is really two or three cards."
+        },
+        {
+          "title": "Rereading cards instead of testing yourself",
+          "body": "Flipping through a deck reading both sides is reviewing the deck, not testing yourself. Cover the answer, produce the answer out loud, then flip to check. If you catch yourself just reading, stop and restart the pass properly."
+        }
+      ]
+    },
+    {
+      "id": "try-it",
+      "title": "Try it with your own notes",
+      "body": "The fastest way to understand active recall is to run one honest cycle on real material. Open the Flashcard Maker on the homepage, paste your notes — one line per card, question, separator, answer — and you have a deck to flip through and self-test immediately, no sign-up, straight in the browser. Start with tonight's lecture; by the time the deck goes clean, you will have retrieved every fact in it several times, which is more than a night of rereading would have done."
+    }
+  ],
+  "faq": [
+    {
+      "question": "Does active recall work for subjects that aren't fact-based, like math or languages?",
+      "answer": "Yes, if you shape the cards around retrieval. In math, ask for the next step of a problem type or the condition that triggers a method, and work the full problem on paper before checking. In languages, translate in both directions — native word to target word and back — and produce the word out loud before flipping."
+    },
+    {
+      "question": "How long should I spend on each card before flipping?",
+      "answer": "Give a genuine attempt — a few seconds of real effort is enough. If nothing is coming, say so, flip, and count the card as missed. Struggling briefly and failing is part of the method; instantly peeking is not."
+    },
+    {
+      "question": "Is the Flashcard Maker free to use for this?",
+      "answer": "The core — pasting your notes into a deck, flipping through it, printing and exporting — is free in the browser with no sign-up. The paid tier only adds cloud AI drafting of cards from your notes; you never need it to run the method on this page."
+    }
+  ]
+}

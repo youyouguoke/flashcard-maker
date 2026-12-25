@@ -207,6 +207,17 @@
       "copyContractRef": "copy:7eb9b58cadc0d481e7f8f4320189a676e5167f5f91e495b5469291496a126537",
       "verdict": "not_applicable",
       "lastModified": "2026-12-24"
+    },
+    {
+      "path": "/active-recall/",
+      "contentKey": "active-recall",
+      "role": "guide",
+      "title": "Active Recall Study Method: How to Use Flashcards",
+      "description": "What active recall is, how it beats rereading, and how to study actively with flashcards. Turn your notes into a testable deck in the free Flashcard Maker.",
+      "index": true,
+      "navLabel": "Active Recall",
+      "lastModified": "2026-12-25",
+      "canonical": "/active-recall/"
     }
   ],
   "nav": [
@@ -217,6 +228,10 @@
     {
       "label": "Pricing",
       "href": "/pricing/"
+    },
+    {
+      "label": "Active Recall",
+      "href": "/active-recall/"
     }
   ],
   "navGroups": [],

@@ -250,6 +250,34 @@
       "index": true,
       "canonical": "/how-to-make-flashcards/",
       "navLabel": "How to Make Flashcards"
+    },
+    {
+      "path": "/flashcard-deck-maker/",
+      "contentKey": "flashcard-deck-maker",
+      "title": "Flashcard Deck Maker – Make a Whole Deck Free, No Sign-Up",
+      "description": "Make a flashcard deck online from pasted notes: the whole deck is generated instantly, each card is editable, and you can flip-review, print or export TSV/CSV for Anki — free, no sign-up.",
+      "index": true,
+      "canonical": "/flashcard-deck-maker/",
+      "navLabel": "Flashcard Deck Maker",
+      "role": "tool_variant",
+      "routeArchetype": "article_guide",
+      "indexPolicy": "index",
+      "publicExposure": true,
+      "routeCompositionRequired": true,
+      "compositionIdOrTemplateFamily": "route:/flashcard-deck-maker/",
+      "coverageMode": "inherited_template",
+      "representativeScreenId": null,
+      "designIrHash": null,
+      "requiredStates": [
+        "ready"
+      ],
+      "requiredActions": [
+        "navigate_context",
+        "follow_contextual_cta"
+      ],
+      "copyContractRef": null,
+      "verdict": "not_applicable",
+      "lastModified": "2026-12-26"
     }
   ],
   "nav": [
@@ -837,6 +865,10 @@
         {
           "label": "How to Make Flashcards",
           "href": "/how-to-make-flashcards/"
+        },
+        {
+          "label": "Flashcard Deck Maker",
+          "href": "/flashcard-deck-maker/"
         }
       ]
     },

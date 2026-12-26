@@ -1,0 +1,96 @@
+{
+  "title": "Flashcard Deck Maker – Make a Whole Deck Free, No Sign-Up",
+  "description": "Make a flashcard deck online from pasted notes: the whole deck is generated instantly, each card is editable, and you can flip-review, print or export TSV/CSV for Anki — free, no sign-up.",
+  "h1": "Flashcard Deck Maker: Make a Whole Deck Online, Free",
+  "hint": "Paste your list below — every line becomes a card in the deck, ready to edit, flip, print or export.",
+  "heroText": "This flashcard deck maker turns any list you already have — vocabulary, definitions, dates, formulas — into a complete deck of flashcards in one paste. Quizlet and Knowt park the good features behind an account, and Anki asks for an install; this flashcard deck creator does the whole job in your browser: no sign-up, nothing uploaded, your deck stays on your own device. Flip through it here, print it as study cards, or export it as Anki-ready TSV or CSV. Why the cards work the way they do is covered in the [active recall guide](/active-recall/).",
+  "ctas": [
+    {
+      "label": "Make a deck now",
+      "href": "#tool",
+      "primary": true
+    },
+    {
+      "label": "How to make flashcards",
+      "href": "/how-to-make-flashcards/",
+      "primary": false
+    }
+  ],
+  "sections": [
+    {
+      "id": "tool",
+      "title": "Paste a list — the whole deck is generated instantly",
+      "body": "Paste your notes into the box below and the full deck appears at once: one line, one card, in your order. Split a front from its back with a separator, name the deck, then edit any card in place before you study."
+    },
+    {
+      "id": "four-steps",
+      "title": "Four steps to build a deck",
+      "body": "Making a deck of flashcards online takes less time than finding a notebook. The whole flow, start to finish:",
+      "steps": [
+        {
+          "title": "Paste the list",
+          "body": "Copy your vocabulary, definitions or facts — one fact per line is enough. Nothing leaves your device."
+        },
+        {
+          "title": "Pick a separator",
+          "body": "Choose a blank line, tab, :: or - to mark where each front ends and its back begins."
+        },
+        {
+          "title": "Check the cards",
+          "body": "The deck builds instantly; edit any front or back in place, merge what belongs together, rename the deck."
+        },
+        {
+          "title": "Study, print or export",
+          "body": "Flip through the deck here, print it as study cards, or export TSV/CSV to import into Anki."
+        }
+      ]
+    },
+    {
+      "id": "worked-example",
+      "title": "Worked example: a vocabulary list to a full deck",
+      "body": "Here is a real list run through the flashcard set maker. Edit either side of any card and watch the deck keep up — the example is live, not a picture."
+    },
+    {
+      "id": "check-and-tweak",
+      "title": "Check and tweak each card",
+      "body": "A generated deck is a first draft, and this deck maker lets you fix it before you study. Every card's front and back are editable fields in the deck view, so a front that reads as a note can become a question, two half-facts can be merged, and the deck's name can be set before anything is saved. The rules for a card worth keeping — one fact, a question on the front, your own words — are in [how to make flashcards](/how-to-make-flashcards/), and applying them takes a minute or two per twenty cards."
+    },
+    {
+      "id": "flip-review",
+      "title": "Flip-review the whole deck",
+      "body": "Once the deck reads right, review it here. Each card shows its front first; answer out loud or in your head, then flip to compare — retrieval before the reveal is what makes the memory stick. The deck tracks which cards you marked, so a second pass can start with the ones you missed instead of the whole set."
+    },
+    {
+      "id": "print-deck",
+      "title": "Print the whole deck as study cards",
+      "body": "The print button lays the entire deck out as cut-apart study cards — fronts on one side, backs beside them — through a print stylesheet built for exactly that. Paper decks still earn their keep: a stack in your pocket reviews on the bus with no battery, and printing keeps a backup of the deck independent of any browser."
+    },
+    {
+      "id": "export",
+      "title": "Export TSV/CSV to import into Anki",
+      "body": "If you already study in Anki, export the deck as TSV or CSV and import it — the file carries every front and back, one card per line, in the order you built. Anki stays the long-term scheduler; this flashcard deck creator is the fast way to draft the deck it will schedule, with no install needed for the drafting."
+    }
+  ],
+  "faq": [
+    {
+      "question": "Is this flashcard deck maker really free, with no sign-up?",
+      "answer": "Yes. Making a deck, editing every card, flip review, printing and TSV/CSV export all run free in your browser — no account, no email, no install. Quizlet and Knowt gate deck features behind sign-up; this page asks for nothing but your notes."
+    },
+    {
+      "question": "How do I make a flashcard deck from a list I already have?",
+      "answer": "Paste the list into the tool above, one fact per line. Use a separator like :: between a front and its back, or let blank lines or tabs mark the split. The whole deck is generated instantly and every card is editable."
+    },
+    {
+      "question": "Where is my deck stored?",
+      "answer": "On your own device. A saved deck lives in your browser's local storage and nothing is uploaded anywhere, so your notes never leave the machine you typed them on."
+    },
+    {
+      "question": "Can I import the deck into Anki?",
+      "answer": "Yes — export it as TSV or CSV, then use Anki's File > Import. Each exported line is one card with its front and back, so the deck arrives exactly as you built it here."
+    },
+    {
+      "question": "How big can a deck be?",
+      "answer": "Up to 200 cards per deck on the free browser maker, which covers most chapter lists and vocabulary sets. Split a longer course into decks per chapter — they review better that way anyway."
+    }
+  ]
+}

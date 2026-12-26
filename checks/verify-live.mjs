@@ -148,7 +148,7 @@ const gotoRetry = async (page, url, opts = {}) => {
     await expandDeck(page);
     ok("webkit:sample", (await page.locator('.fcm-card-row').count()) > 0, "sample produces deck");
     // every page renders
-    for (const r of ["pricing", "contact", "privacy", "terms", "cookies", "refund", "active-recall", "how-to-make-flashcards"]) {
+    for (const r of ["pricing", "contact", "privacy", "terms", "cookies", "refund", "active-recall", "how-to-make-flashcards", "flashcard-deck-maker"]) {
       const resp = await gotoRetry(page, `${URL}/${r}/`);
       ok(`webkit:page /${r}/`, resp.status() === 200, String(resp.status()));
     }
@@ -211,7 +211,7 @@ const gotoRetry = async (page, url, opts = {}) => {
     await checkOverflow(page, "home-1440", 1440);
 
     // Other pages render, chrome links resolve, contact form posts.
-    for (const r of ["pricing", "contact", "privacy", "terms", "cookies", "refund", "active-recall", "how-to-make-flashcards"]) {
+    for (const r of ["pricing", "contact", "privacy", "terms", "cookies", "refund", "active-recall", "how-to-make-flashcards", "flashcard-deck-maker"]) {
       const resp = await gotoRetry(page, `${URL}/${r}/`);
       ok(`page /${r}/`, resp.status() === 200, String(resp.status()));
       await checkOverflow(page, r + "-1440", 1440);

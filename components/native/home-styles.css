@@ -489,6 +489,7 @@ main { padding-bottom: 72px; }
   grid-template-columns: 1fr 1fr;
   gap: var(--space-4, 24px);
   margin-top: var(--space-4, 24px);
+  color: var(--ink, #26231e);
 }
 @media (max-width: 760px) {
   .fcmx-example { grid-template-columns: 1fr; }

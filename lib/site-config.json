@@ -250,6 +250,17 @@
       "index": true,
       "canonical": "/how-to-make-flashcards/",
       "navLabel": "How to Make Flashcards"
+    },
+    {
+      "path": "/flashcards-from-pdf/",
+      "contentKey": "flashcards-from-pdf",
+      "role": "tool_variant",
+      "title": "Flashcard Creator from PDF – Make Cards from PDF Text",
+      "description": "Turn PDF study material into flashcards by copying the text into the browser-based creator. Edit each card, then print the deck or export TSV for Anki. No sign-up.",
+      "index": true,
+      "navLabel": "From PDF",
+      "lastModified": "2026-12-27",
+      "canonical": "/flashcards-from-pdf/"
     }
   ],
   "nav": [
@@ -264,6 +275,10 @@
     {
       "label": "Active Recall",
       "href": "/active-recall/"
+    },
+    {
+      "label": "From PDF",
+      "href": "/flashcards-from-pdf/"
     }
   ],
   "navGroups": [],

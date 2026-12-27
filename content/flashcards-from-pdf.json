@@ -1,0 +1,97 @@
+{
+  "title": "Flashcard Creator from PDF – Make Cards from PDF Text",
+  "description": "Turn PDF study material into flashcards by copying the text into the browser-based creator. Edit each card, then print the deck or export TSV for Anki. No sign-up.",
+  "h1": "Flashcard Creator from PDF",
+  "heroText": "You already have the study material in a PDF — a textbook chapter, lecture slides, your own notes. This page's creator turns that text into flashcards without you typing every card by hand: copy the text out of your PDF, paste it in, and every line becomes a card you can edit, print or export for Anki. It all happens in your browser, with no upload and no sign-up.",
+  "ctas": [
+    {
+      "label": "Make flashcards from your PDF text",
+      "href": "/flashcards-from-pdf/#tool",
+      "primary": true
+    },
+    {
+      "label": "Learn how to make good flashcards",
+      "href": "/how-to-make-flashcards/"
+    }
+  ],
+  "sections": [
+    {
+      "id": "who-its-for",
+      "title": "Who this is for",
+      "body": "This route is for students who already have their materials as PDFs and don't want to retype them into a flashcard app by hand. If your revision lives in a downloaded textbook chapter, a slide deck saved as PDF, or scanned-in lecture notes with a text layer, the work of moving that text onto cards is what this creator automates — the studying is still yours."
+    },
+    {
+      "id": "how-it-works",
+      "title": "From PDF to deck in a few steps",
+      "body": "The creator works on text, so the workflow is honest and simple: you copy the text out of your PDF and paste it in. Nothing is uploaded — the paste happens in your own browser. Here is the whole sequence.",
+      "items": [
+        {
+          "title": "Copy the text from your PDF",
+          "body": "Open the PDF in your reader, select the chapter or slide text you want, and copy it."
+        },
+        {
+          "title": "Paste it into the input box",
+          "body": "Paste into the tool below. One line becomes one card. If you separate a line's front from its back with a separator, each card gets a front and a back, and every line keeps its own place in the deck."
+        },
+        {
+          "title": "Check the generated deck",
+          "body": "The deck appears straight away on this page. Read through it before you study — the next section covers fixing the cards that need it."
+        }
+      ]
+    },
+    {
+      "id": "editing",
+      "title": "Edit the auto-generated drafts",
+      "body": "Paste conversion is fast but not perfect: headings, slide titles and page numbers can end up as card fronts or get glued to the wrong text. Every card's front and back is editable before you start studying, so you can delete the junk lines, merge a split card, or reword a front into a proper question. A minute of tidying usually turns a pasted chapter into a deck worth revising."
+    },
+    {
+      "id": "outputs",
+      "title": "Print or export the finished deck",
+      "body": "When the deck looks right, you have two outputs. Print it as paper cards for offline revision, or export it as TSV in a format Anki imports directly, if you'd rather review inside your existing Anki collection."
+    },
+    {
+      "id": "pdf-tips",
+      "title": "Getting the text out of your PDF",
+      "body": "A few habits make the copy-paste step much smoother.",
+      "items": [
+        {
+          "title": "Select text in the reader",
+          "body": "Use your PDF reader's text selection (not a screenshot). If you can highlight a word, the text layer exists and will copy cleanly."
+        },
+        {
+          "title": "Scanned pages won't copy",
+          "body": "If a page is an image — a scan or photographed notes — selection does nothing. Use your reader's OCR or text-recognition feature if it offers one, or retype those pages by hand."
+        },
+        {
+          "title": "Split long chapters by page",
+          "body": "Copying a whole chapter at once makes a hard-to-check deck. Copy a few pages at a time, build and check a deck per chunk, and repeat."
+        }
+      ]
+    },
+    {
+      "id": "why-this-route",
+      "title": "Why this beats retyping",
+      "body": "Retyping a chapter into cards is hours of work before any studying starts. Here, the pasting does the typing for you: everything runs in your own browser, nothing leaves your device, and a page of notes becomes a ready deck in about a minute. When you're done, print it or send it to Anki — and if you want to write better fronts and backs next, the guide on [how to make flashcards](/how-to-make-flashcards/) picks up where this page stops.",
+      "items": [
+        {
+          "title": "Make your deck now",
+          "body": "Scroll to the creator below, paste the text from your PDF, and flip through the deck it makes."
+        }
+      ]
+    }
+  ],
+  "faq": [
+    {
+      "question": "Does the tool upload my PDF?",
+      "answer": "No. You paste text, not the file — the conversion happens in your browser, so nothing is uploaded and nothing leaves your device."
+    },
+    {
+      "question": "What about scanned PDFs?",
+      "answer": "Scanned pages are images, so copying their text won't work. Use your PDF reader's OCR or text-recognition feature if it has one, or retype those pages."
+    },
+    {
+      "question": "Can I import the deck straight into Anki?",
+      "answer": "Yes. Export the deck as TSV and import that file in Anki — the format is compatible out of the box."
+    }
+  ]
+}

@@ -13,6 +13,8 @@ export default function GuidePage({
   closingTitle,
   closingBody,
   workedExample,
+  toolSlot,
+  related,
 }: {
   content: PageContent;
   config: SiteConfig;
@@ -21,6 +23,11 @@ export default function GuidePage({
   /** An interactive worked example rendered straight under the guide's
    *  worked-example section, if the content declares one. */
   workedExample?: React.ReactNode;
+  /** A tool rendered in its own #tool section between the page head and the
+   *  guide's prose (used by the tool-variant pages). */
+  toolSlot?: React.ReactNode;
+  /** Related-pages links rendered after the closing section. */
+  related?: React.ReactNode;
 }) {
   const guideSections = content.sections.filter(
     (s) => s.id !== "closing" && s.id !== "faq",
@@ -50,6 +57,7 @@ export default function GuidePage({
                 ))}
               </div>
             </header>
+            {toolSlot ? <section id="tool">{toolSlot}</section> : null}
             <div className="fcm-prose">
               {guideSections.map((s) => (
                 <Fragment key={s.id}>
@@ -66,6 +74,7 @@ export default function GuidePage({
                   <LinkedText text={closingBody} />
                 </p>
               </section>
+              {related}
             </div>
           </article>
         </div>

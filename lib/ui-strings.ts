@@ -19,11 +19,11 @@ const primary = {
   // Tool: inputs
   notesLabel: "Your notes",
   notesHint: "One card per line, or front::back on one line",
-  separatorLabel: "Front / back separator",
-  sepNone: "One card per line",
-  sepTab: "Tab",
-  sepColon: "Double colon (::)",
-  sepDash: "Dash ( — or - )",
+
+  separatorLabel: "Split mode",
+  modeAuto: "Auto split ( | , tab, :: )",
+  modeWhole: "One line = whole card",
+  
   // Primary action
   makeDeck: "Make my flashcards",
   pasteFirst: "Paste your notes first",
@@ -59,7 +59,7 @@ const primary = {
   libraryFull: "Your library is full (20 decks). Remove one to save this deck.",
   deckLimit: "A deck holds up to 200 cards — lines past that were left out.",
   // Errors and states
-  emptyError: "Paste your notes first — one card per line, or front::back on one line.",
+  emptyError: "Add your notes first — one card per line, or front::back on one line.",
   sampleButton: "Try a sample deck",
   sampleCredit: "Sample notes: world capitals, split on ::",
   startOver: "Start over",

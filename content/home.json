@@ -64,6 +64,11 @@
       ]
     },
     {
+      "id": "worked-example",
+      "title": "What a deck looks like",
+      "body": "On the left, the kind of notes you paste — one line per card. On the right, the same deck as the maker renders it: front and back side by side, ready to flip on screen, print, or export."
+    },
+    {
       "id": "free-and-no-signup",
       "title": "Free to use, no sign up",
       "body": "Making, flipping, printing and exporting cards is free and needs no account: it all happens on your own device, and nothing you paste is uploaded. This flashcard maker is built as a study tool first, so the deck you get follows the order of your own notes rather than a template. If you would rather not write the cards yourself, Pro adds an AI flashcard generator that drafts a whole deck from your notes in the cloud, from $3 a month — the details live on the [pricing page](/pricing/). If a card or a result ever looks wrong, tell us through the [contact form](/contact/)."
@@ -77,7 +82,7 @@
   "faq": [
     {
       "question": "How do I make flashcards from my notes?",
-      "answer": "Paste the notes into the box. Each line you paste becomes one card; if your notes already have a question and answer on one line, a separator splits them into front and back. Check the editable deck, then print it or export it as Anki-ready TSV or CSV."
+      "answer": "Paste the notes into the box. Each line you paste becomes one card; if your notes already have a question and answer on one line, a separator splits them into front and back."
     },
     {
       "question": "Do I need an account to use it?",
@@ -126,7 +131,7 @@
             "name": "How do I make flashcards from my notes?",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "Paste the notes into the box. Each line becomes one card; a separator splits fronts and backs. Check the editable deck, then print it or export it as Anki-ready TSV or CSV."
+              "text": "Paste the notes into the box. Each line becomes one card; a separator splits fronts and backs."
             }
           },
           {

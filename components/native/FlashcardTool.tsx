@@ -8,7 +8,7 @@ import { useCallback, useEffect, useMemo, useRef, useState } from "react";
 import { formatMessage, type UiStrings } from "@/lib/ui-strings";
 
 export type Card = { front: string; back: string };
-export type Separator = "blank" | "tab" | "::" | "-";
+export type SplitMode = "auto" | "whole";
 
 const FREE_LIBRARY_LIMIT = 20;
 const FREE_CARD_LIMIT = 200;
@@ -22,45 +22,42 @@ Photosynthesis::plants convert light, water and CO₂ into glucose and oxygen
 Treaty of Versailles::the 1919 treaty that ended World War I and reshaped Europe
 Hypotenuse::the longest side of a right triangle, opposite the right angle`;
 
-/** Split note text into cards by the chosen separator. */
-export function parseNotes(text: string, separator: Separator): Card[] {
+/** Split note text into cards by the chosen mode. */
+export function parseNotes(text: string, mode: SplitMode): Card[] {
   const lines = text
     .split(/\r?\n/)
     .map((l) => l.trim())
     .filter((l) => l.length > 0);
-  // When the visitor left the separator on "one card per line" but every
-  // line is written front::back, split on "::" instead of keeping the
-  // whole line as the front.
-  const autoColon =
-    separator === "blank" && lines.length > 0 && lines.every((l) => l.includes("::"));
   const cards: Card[] = [];
-  for (const line of lines) {
-    let front = line;
-    let back = "";
-    if (autoColon) {
-      const i = line.indexOf("::");
-      front = line.slice(0, i).trim();
-      back = line.slice(i + 2).trim();
-    } else if (separator === "tab") {
-      const i = line.indexOf("\t");
-      if (i >= 0) {
-        front = line.slice(0, i).trim();
-        back = line.slice(i + 1).trim();
-      }
-    } else if (separator === "::") {
-      const i = line.indexOf("::");
-      if (i >= 0) {
-        front = line.slice(0, i).trim();
-        back = line.slice(i + 2).trim();
-      }
-    } else if (separator === "-") {
-      const m = line.match(/^(.+?)\s+[-–—]\s+(.+)$/);
-      if (m) {
-        front = m[1].trim();
-        back = m[2].trim();
-      }
+  if (lines.length === 0) return cards;
+  // Auto: when every line carries the same front/back mark, split on the
+  // first one (tab, then ::, then |); otherwise each line is one card's front.
+  let splitter: ((line: string) => { front: string; back: string }) | null = null;
+  if (mode === "auto") {
+    if (lines.every((l) => l.includes("\t"))) {
+      splitter = (line) => {
+        const i = line.indexOf("\t");
+        return { front: line.slice(0, i).trim(), back: line.slice(i + 1).trim() };
+      };
+    } else if (lines.every((l) => l.includes("::"))) {
+      splitter = (line) => {
+        const i = line.indexOf("::");
+        return { front: line.slice(0, i).trim(), back: line.slice(i + 2).trim() };
+      };
+    } else if (lines.every((l) => l.includes("|"))) {
+      splitter = (line) => {
+        const i = line.indexOf("|");
+        return { front: line.slice(0, i).trim(), back: line.slice(i + 1).trim() };
+      };
     }
-    if (front.length > 0) cards.push({ front, back });
+  }
+  for (const line of lines) {
+    if (splitter) {
+      const { front, back } = splitter(line);
+      if (front.length > 0) cards.push({ front, back });
+    } else {
+      cards.push({ front: line, back: "" });
+    }
   }
   return cards;
 }
@@ -87,9 +84,9 @@ function download(name: string, mime: string, body: string) {
   URL.revokeObjectURL(url);
 }
 
-export default function FlashcardTool({ t, language, capability = "notes-to-deck" }: { t: UiStrings; language: string; capability?: string }) {
+export default function FlashcardTool({ t, language, capability = "deck-maker" }: { t: UiStrings; language: string; capability?: string }) {
   const [notes, setNotes] = useState("");
-  const [separator, setSeparator] = useState<Separator>("blank");
+  const [separator, setSeparator] = useState<SplitMode>("auto");
   const [cards, setCards] = useState<Card[] | null>(null);
   const [deckName, setDeckName] = useState("");
   const [trimmed, setTrimmed] = useState(false);
@@ -123,7 +120,7 @@ export default function FlashcardTool({ t, language, capability = "notes-to-deck
   useEffect(() => {
     const el = sepRef.current;
     if (!el) return;
-    const sync = () => setSeparator(el.value as Separator);
+    const sync = () => setSeparator(el.value as SplitMode);
     el.addEventListener("change", sync);
     return () => el.removeEventListener("change", sync);
   }, []);
@@ -174,7 +171,7 @@ export default function FlashcardTool({ t, language, capability = "notes-to-deck
       const first = parsed[0].front;
       setDeckName(first.length > 40 ? `${first.slice(0, 40)}…` : first);
     }
-  }, [ready, notes, separator, deckName, t.emptyError]);
+  }, [ready, notes, separator, deckName]);
 
   const updateCard = (i: number, side: "front" | "back", value: string) => {
     setCards((cs) => (cs ? cs.map((c, j) => (j === i ? { ...c, [side]: value } : c)) : cs));
@@ -230,9 +227,9 @@ export default function FlashcardTool({ t, language, capability = "notes-to-deck
   };
 
   const loadSample = () => {
-    setSeparator("::");
+    setSeparator("auto");
     setNotes(SAMPLE);
-    setCards(parseNotes(SAMPLE, "::"));
+    setCards(parseNotes(SAMPLE, "auto"));
     setTrimmed(false);
     setError(null);
     setStatus(null);
@@ -250,7 +247,7 @@ export default function FlashcardTool({ t, language, capability = "notes-to-deck
     setError(null);
     setStatus(null);
     setReviewing(false);
-    setSeparator("blank");
+    setSeparator("auto");
     notesRef.current?.focus();
   };
 
@@ -271,7 +268,7 @@ export default function FlashcardTool({ t, language, capability = "notes-to-deck
     <section
       className="fcm-tool ss-tool"
       data-capability={capability}
-      data-operation="notes-to-deck"
+      data-operation="deck-maker"
       data-state={state}
       data-error={state === "error" ? "notes-empty" : undefined}
     >
@@ -298,13 +295,11 @@ export default function FlashcardTool({ t, language, capability = "notes-to-deck
             id="fcm-separator"
             ref={sepRef}
             value={separator}
-            onChange={(e) => setSeparator(e.target.value as Separator)}
-            data-tool-input="separator"
+            onChange={(e) => setSeparator(e.target.value as SplitMode)}
+            data-tool-input="mode"
           >
-            <option value="blank">{t.sepNone}</option>
-            <option value="tab">{t.sepTab}</option>
-            <option value="::">{t.sepColon}</option>
-            <option value="-">{t.sepDash}</option>
+            <option value="auto">{t.modeAuto}</option>
+            <option value="whole">{t.modeWhole}</option>
           </select>
           <button type="button" className="fcm-sample-link" data-shipsite-sample="" data-shipsite-example="" onClick={loadSample}>
             {t.sampleButton}

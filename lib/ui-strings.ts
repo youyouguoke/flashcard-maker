@@ -59,7 +59,7 @@ const primary = {
   libraryFull: "Your library is full (20 decks). Remove one to save this deck.",
   deckLimit: "A deck holds up to 200 cards — lines past that were left out.",
   // Errors and states
-  emptyError: "Paste your notes first — one card per line, or front::back on one line.",
+  emptyError: "Add your notes — one card per line, or front::back on one line.",
   sampleButton: "Try a sample deck",
   sampleCredit: "Sample notes: world capitals, split on ::",
   startOver: "Start over",

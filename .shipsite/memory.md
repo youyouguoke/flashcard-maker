@@ -17,6 +17,7 @@ _(none yet)_
 _(none yet)_
 
 ## Open issues
+- 2026-12-28 · QA keeps finding: real-use-run:deck-maker: no tool surface [data-capability="deck-maker"] on /, in Chromium — why: it blocked 2 QA rounds; fix its cause, and check an earlier fix did not bring it back [seen 2×] (from run_0a74e80b-dc3-infra-qa)
 - 2026-12-25 · 设计阶段 render_draft 在本站不可用（站主暂停了 Cloudflare 浏览器费用），首页首屏只能以 self_check 过的 HTML 草稿交付，未实渲染。 — why: 2026-12-24 设计轮：render_draft 返回 owner_browser_unavailable:cloud_browser_held，按平台指示以 check_design 收尾。 (from run_f2cfd383-297-design)
 
 ## Lessons

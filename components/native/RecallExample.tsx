@@ -19,7 +19,7 @@ export default function RecallExample({ toolHref = "/#tool" }: { toolHref?: stri
     "Consolidates short-term memories into long-term storage; damage stops new memories forming.";
 
   return (
-    <div className="rcx-example">
+    <figure className="rcx-example" aria-label="A note run through answer-first retrieval">
       <div className="rcx-pane">
         <p className="fcmx-pane-label">1 · Your note</p>
         <textarea
@@ -79,6 +79,6 @@ export default function RecallExample({ toolHref = "/#tool" }: { toolHref?: stri
           <a href={toolHref}>Make your own deck with the flashcard maker</a>
         </p>
       </div>
-    </div>
+    </figure>
   );
 }

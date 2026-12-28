@@ -87,6 +87,11 @@ function download(name: string, mime: string, body: string) {
   URL.revokeObjectURL(url);
 }
 
+// Idle-time example output: what the sample notes parse into, shown before
+// any deck exists so the sample control always has a visible output to verify.
+const EXAMPLE_CARDS = parseNotes(SAMPLE, "::").slice(0, 3);
+const EXAMPLE_TOTAL = 5;
+
 export default function FlashcardTool({ t, language, capability = "notes-to-deck" }: { t: UiStrings; language: string; capability?: string }) {
   const [notes, setNotes] = useState("");
   const [separator, setSeparator] = useState<Separator>("blank");
@@ -331,6 +336,24 @@ export default function FlashcardTool({ t, language, capability = "notes-to-deck
           </button>
         ) : null}
       </div>
+
+      {state === "idle" ? (
+        <div className="fcm-example-output" data-example-output="" aria-label="Example output">
+          <p className="fcm-count">Example: the sample notes make 5 cards. Here are the first three.</p>
+          <ul className="fcm-example-cards">
+            {EXAMPLE_CARDS.map((c) => (
+              <li key={c.front}>
+                <span className="fcm-example-front">{c.front}</span>
+                <span className="fcm-example-back">{c.back}</span>
+              </li>
+            ))}
+          </ul>
+          <p className="fcm-note">
+            This is what the sample produces. Load the sample above to get all 5 cards, or paste
+            your own notes to make a deck of your own.
+          </p>
+        </div>
+      ) : null}
 
       {cards && cards.length > 0 ? (
         <div className="fcm-result" ref={resultRef} data-tool-result="" data-tool-output="">

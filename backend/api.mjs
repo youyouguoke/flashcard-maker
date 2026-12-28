@@ -343,7 +343,7 @@ async function handleContact(request, env) {
   if (request.method !== "POST") return json({ error: "method_not_allowed" }, 405);
   if (!env.DB) return json({ ok: false, error: "storage_unavailable" }, 503);
   const ip = request.headers.get("CF-Connecting-IP") ?? "unknown";
-  if (!burstOk(`contact:${ip}`, 3)) return json({ ok: false, error: "too_many", message: "A few messages in a short time — please wait a minute." }, 429);
+  if (!burstOk(`contact:${ip}`, 8)) return json({ ok: false, error: "too_many", stored: false, message: "A few messages in a short time — please wait a minute." }, 429);
   let body;
   try { body = await request.json(); } catch { return json({ ok: false, error: "invalid_json" }, 400); }
   const email = typeof body.email === "string" ? body.email.trim() : "";
@@ -359,7 +359,7 @@ async function handleContact(request, env) {
   const id = "msg_" + Array.from(crypto.getRandomValues(new Uint8Array(8)), (b) => b.toString(16).padStart(2, "0")).join("");
   await env.DB.prepare(`INSERT INTO shipsite_contact_messages (id, path, payload, created_at) VALUES (?, ?, ?, ?)`)
     .bind(id, page ?? "/contact/", JSON.stringify({ name, email, message }), new Date().toISOString()).run();
-  return json({ ok: true, message: "Thanks — your message is stored and we will reply by email." });
+  return json({ ok: true, stored: true, id, message: "Thanks — your message is stored and we will reply by email." });
 }
 
 // ── First-party events ──────────────────────────────────────────────────────

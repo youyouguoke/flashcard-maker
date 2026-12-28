@@ -594,3 +594,150 @@ main { padding-bottom: 72px; }
   font-size: 0.9rem;
   color: var(--ink, #26231e);
 }
+
+/* Idle-time example output: what the sample notes produce, before any deck */
+.fcm-example-output {
+  margin-top: var(--space-4, 24px);
+  padding: var(--space-4, 24px);
+  border: 1px solid var(--line, #d8d2c4);
+  border-radius: 10px;
+  background: var(--surface-soft, #f7f4ec);
+}
+.fcm-example-cards {
+  list-style: none;
+  margin: var(--space-3, 16px) 0 0;
+  padding: 0;
+  display: grid;
+  gap: var(--space-2, 12px);
+}
+.fcm-example-cards li {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: var(--space-2, 12px);
+  padding: var(--space-2, 12px);
+  border: 1px solid var(--line, #d8d2c4);
+  border-radius: 8px;
+  background: var(--surface, #fff);
+}
+.fcm-example-front { font-weight: 600; }
+.fcm-example-back { color: var(--ink-soft, #5c5648); }
+
+/* Home how-it-works flow figure: one note line → one card */
+.home-flow {
+  margin: var(--space-4, 24px) 0 0;
+  padding: 0;
+}
+.home-flow figcaption {
+  font-size: 0.9rem;
+  color: var(--ink-soft, #5c5648);
+  margin-bottom: var(--space-2, 12px);
+}
+.home-flow-row {
+  display: flex;
+  align-items: center;
+  gap: var(--space-3, 16px);
+  flex-wrap: wrap;
+}
+.home-flow-note {
+  font-family: var(--font-mono, ui-monospace, monospace);
+  font-size: 0.9rem;
+  padding: var(--space-2, 12px);
+  border: 1px solid var(--line, #d8d2c4);
+  border-radius: 8px;
+  background: var(--surface-soft, #f7f4ec);
+}
+.home-flow-arrow { font-size: 1.2rem; }
+.home-flow-card {
+  display: grid;
+  grid-template-rows: auto auto;
+  border: 1px solid var(--line, #d8d2c4);
+  border-radius: 8px;
+  overflow: hidden;
+  min-width: 220px;
+}
+.home-flow-front {
+  padding: var(--space-2, 12px);
+  font-weight: 600;
+  background: var(--surface, #fff);
+}
+.home-flow-back {
+  padding: var(--space-2, 12px);
+  color: var(--ink-soft, #5c5648);
+  border-top: 1px solid var(--line, #d8d2c4);
+  background: var(--surface-soft, #f7f4ec);
+}
+
+/* Idle example output: what the sample notes parse into (B: sample control
+   needs a visible output before any deck exists). */
+.fcm-example-output {
+  border: 1px solid var(--line, #ddd8d0);
+  border-radius: var(--radius, 12px);
+  padding: var(--space-3, 16px);
+  background: var(--surface-2, #faf8f5);
+}
+.fcm-example-cards {
+  list-style: none;
+  margin: var(--space-3, 16px) 0;
+  padding: 0;
+  display: grid;
+  gap: var(--space-2, 8px);
+}
+.fcm-example-cards li {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: var(--space-2, 8px);
+}
+.fcm-example-front,
+.fcm-example-back {
+  border: 1px solid var(--line, #ddd8d0);
+  border-radius: 8px;
+  padding: 8px 12px;
+  background: #fff;
+  font-size: 0.95rem;
+  overflow-wrap: anywhere;
+}
+
+/* Home how-it-works: notes → card flow diagram (code-drawn figure). */
+.home-flow {
+  margin: var(--space-4, 24px) 0 0;
+}
+.home-flow figcaption {
+  font-size: 0.9rem;
+  color: var(--ink-soft, #6b655c);
+  margin-bottom: var(--space-2, 8px);
+}
+.home-flow-row {
+  display: flex;
+  align-items: center;
+  gap: var(--space-3, 16px);
+  flex-wrap: wrap;
+}
+.home-flow-note {
+  border: 1px solid var(--line, #ddd8d0);
+  border-radius: 8px;
+  padding: 8px 12px;
+  background: var(--surface-2, #faf8f5);
+  font-size: 0.95rem;
+  overflow-wrap: anywhere;
+}
+.home-flow-arrow {
+  font-size: 1.2rem;
+}
+.home-flow-card {
+  display: grid;
+  grid-template-rows: 1fr 1fr;
+  border: 1px solid var(--line, #ddd8d0);
+  border-radius: 8px;
+  overflow: hidden;
+  min-width: 180px;
+  background: #fff;
+}
+.home-flow-front,
+.home-flow-back {
+  padding: 8px 12px;
+  font-size: 0.95rem;
+}
+.home-flow-back {
+  border-top: 1px dashed var(--line, #ddd8d0);
+  background: var(--surface-2, #faf8f5);
+}

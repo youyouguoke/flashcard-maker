@@ -48,7 +48,7 @@ export default function HomePage({
             Last updated: <time dateTime={LAST_UPDATED}>{LAST_UPDATED}</time>
           </p>
           <section id="tool" aria-label={toolSection?.title}>
-            <FlashcardTool t={t} language={config.language} />
+            <FlashcardTool t={t} language={config.language} capability="deck-maker" />
           </section>
 
           {after.map((s) => (
@@ -82,6 +82,19 @@ export default function HomePage({
                       </li>
                     ))}
                   </ol>
+                  {s.id === "how-it-works" ? (
+                    <figure className="home-flow">
+                      <figcaption>One note line becomes one card you can flip</figcaption>
+                      <div className="home-flow-row">
+                        <code className="home-flow-note">Tokyo::capital of Japan</code>
+                        <span className="home-flow-arrow" aria-hidden="true">→</span>
+                        <div className="home-flow-card">
+                          <span className="home-flow-front">Tokyo</span>
+                          <span className="home-flow-back">capital of Japan</span>
+                        </div>
+                      </div>
+                    </figure>
+                  ) : null}
                 </>
               ) : "items" in s && s.items ? (
                 <>

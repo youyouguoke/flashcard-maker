@@ -48,7 +48,16 @@
           "title": "Keep cards until three correct retrievals",
           "body": "One right answer isn't knowing. Agarwal's research-based rule: keep a card in the deck until you've retrieved it correctly three times, which also spaces it out over time."
         }
-      ]
+      ],
+      "table": {
+        "caption": "Common habits against the evidence on each",
+        "columns": ["Habit", "What the research found", "What to do instead"],
+        "rows": [
+          { "cells": ["Flipping the card early", "Retrieval you skip is retrieval you didn't do", "Answer out loud or in writing before checking"] },
+          { "cells": ["Thinking the answer silently", "Overt retrieval (written or spoken) beat silent recall after two days", "Say or write the answer, then flip"] },
+          { "cells": ["Dropping a card after one right answer", "Students who dropped cards early showed no exam benefit", "Keep it until three correct retrievals"] }
+        ]
+      }
     },
     {
       "id": "how-to-use",

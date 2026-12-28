@@ -516,6 +516,7 @@ main { padding-bottom: 72px; }
 
 .fcmx-sheet {
   background: #fffefb;
+  color: var(--ink, #26231e);
   border: 1px solid var(--border, #c9c4b8);
   border-radius: 8px;
   padding: 14px;

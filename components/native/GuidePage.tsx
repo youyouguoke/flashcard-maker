@@ -13,6 +13,7 @@ export default function GuidePage({
   closingTitle,
   closingBody,
   workedExample,
+  relatedLinks,
 }: {
   content: PageContent;
   config: SiteConfig;
@@ -21,6 +22,8 @@ export default function GuidePage({
   /** An interactive worked example rendered straight under the guide's
    *  worked-example section, if the content declares one. */
   workedExample?: React.ReactNode;
+  /** A related-pages line rendered after the closing section. */
+  relatedLinks?: React.ReactNode;
 }) {
   const guideSections = content.sections.filter(
     (s) => s.id !== "closing" && s.id !== "faq",
@@ -66,6 +69,9 @@ export default function GuidePage({
                   <LinkedText text={closingBody} />
                 </p>
               </section>
+              {relatedLinks ? (
+                <p className="fcm-prose-body">{relatedLinks}</p>
+              ) : null}
             </div>
           </article>
         </div>

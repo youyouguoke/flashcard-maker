@@ -250,6 +250,17 @@
       "index": true,
       "canonical": "/how-to-make-flashcards/",
       "navLabel": "How to Make Flashcards"
+    },
+    {
+      "path": "/flashcard-deck-maker/",
+      "contentKey": "flashcard-deck-maker",
+      "role": "tool_variant",
+      "title": "Flashcard Deck Maker – Turn a Note List Into a Deck",
+      "description": "Paste a whole note list and get an editable, printable, exportable flashcard deck in your browser — free, no sign-up. Edit any card before you study.",
+      "index": true,
+      "navLabel": "Deck maker",
+      "lastModified": "2026-12-28",
+      "canonical": "/flashcard-deck-maker/"
     }
   ],
   "nav": [
@@ -264,6 +275,10 @@
     {
       "label": "Active Recall",
       "href": "/active-recall/"
+    },
+    {
+      "label": "Deck maker",
+      "href": "/flashcard-deck-maker/"
     }
   ],
   "navGroups": [],

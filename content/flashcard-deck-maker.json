@@ -1,0 +1,76 @@
+{
+  "title": "Flashcard Deck Maker – Turn a Note List Into a Deck",
+  "description": "Paste a whole note list and get an editable, printable, exportable flashcard deck in your browser — free, no sign-up. Edit any card before you study.",
+  "h1": "Flashcard Deck Maker",
+  "heroText": "Paste a note list into the deck maker below and get an editable, flip-through deck you can print or export — free, in your browser, no sign-up. Every line you paste becomes its own card, and you can fix any card before you study it.",
+  "ctas": [],
+  "sections": [
+    {
+      "id": "paste-a-list",
+      "title": "Paste a list, get a deck",
+      "body": "The input below ships with a real, editable example note list already in it, so you can see the deck maker work before touching your own notes. Paste your list over the example — or just keep the example — and each line turns into one flashcard, in the same order you typed them. Nothing is merged, renumbered or dropped: every input line is preserved as its own card."
+    },
+    {
+      "id": "worked-deck",
+      "title": "One worked deck you can edit",
+      "body": "Here is the shipped example as the concrete deck the tool makes from it. Lines that already contain a separator (the tool splits on a hyphen surrounded by spaces, like \" — \") become two-sided cards; plain lines become one-sided cards you can fill in.",
+      "items": [
+        {
+          "title": "Card 1: split front and back",
+          "body": "The line \"Hippocampus — consolidates short-term memories into long-term storage\" becomes a card with \"Hippocampus\" on the front and \"consolidates short-term memories into long-term storage\" on the back."
+        },
+        {
+          "title": "Card 2: another split",
+          "body": "\"Amygdala — processes fear and emotional memory\" becomes \"Amygdala\" on the front, \"processes fear and emotional memory\" on the back."
+        },
+        {
+          "title": "Card 3: a plain line",
+          "body": "A line with no separator, like \"Broca's area\", becomes a single card with the whole line on the front and an empty back — edit the back to add your answer before you study."
+        }
+      ]
+    },
+    {
+      "id": "fix-a-card",
+      "title": "Fix a card before you study",
+      "body": "A pasted list is a first draft, and the deck maker treats it that way. Click any card to edit its wording on the front or the back. If a line arrived without a separator, add one to split it into front and back. If a line doesn't belong in the deck — a heading, a page number, a stray thought — remove that card entirely."
+    },
+    {
+      "id": "print-or-export",
+      "title": "Print the sheet or export",
+      "body": "When the deck reads right, take it with you two ways. Print it as a paper study sheet from the tool, or export the deck as TSV or CSV — both are Anki-compatible, so you can carry the deck into Anki if you study there."
+    },
+    {
+      "id": "when-to-split",
+      "title": "When a line should split",
+      "body": "One line can make either one card or two sides, and the choice depends on what the line is. Definitions and vocabulary pairs split naturally: term — definition, word — translation. A summary line — a sentence of notes that isn't a question — usually works better as one card with an empty back that you fill in as a prompt, or split into several smaller cards. For the writing side of that decision — what makes a front worth flipping — the card-writing principles on [/how-to-make-flashcards/](/how-to-make-flashcards/) apply directly to decks made here."
+    },
+    {
+      "id": "review",
+      "title": "Study the deck",
+      "body": "Once the deck is right, flip through it answer-first: say or write the answer before you turn the card. That review habit is the active recall method, and [/active-recall/](/active-recall/) covers how to get the most out of every pass — including when to retire a card."
+    },
+    {
+      "id": "closing",
+      "title": "Make your deck now",
+      "body": "Scroll back to the deck maker above, paste your note list over the example, and make your deck — then edit, print or export it."
+    }
+  ],
+  "faq": [
+    {
+      "question": "How do my lines become cards?",
+      "answer": "One line equals one card, in the order you pasted. If a line contains a separator, the tool splits it into a front and a back; without one, the whole line sits on the front with an empty back you can fill in."
+    },
+    {
+      "question": "Does editing change the example deck?",
+      "answer": "The example is only a starting point that ships inside the input. Once you type or paste over it, you're editing your own deck — the example has no life of its own after that."
+    },
+    {
+      "question": "What does the export contain?",
+      "answer": "The export is your deck as TSV or CSV, one row per card with the front and back columns, in a format Anki can import directly."
+    },
+    {
+      "question": "Where does my list go?",
+      "answer": "Nowhere but your browser. The deck maker runs on your device, nothing is uploaded, and there is no sign-up to use it."
+    }
+  ]
+}

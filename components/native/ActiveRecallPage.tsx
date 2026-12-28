@@ -17,6 +17,12 @@ export default function ActiveRecallPage({
       closingTitle="Try it on your own notes"
       closingBody="The research only pays off when it runs on your own material. Open the tool, paste a page of notes, and flip through the deck it makes."
       workedExample={<RecallExample toolHref="/#tool" />}
+      relatedLinks={
+        <>
+          Related: <a href="/flashcard-deck-maker/">Flashcard deck maker</a> —
+          turn a whole list of notes into one editable, printable deck.
+        </>
+      }
     />
   );
 }

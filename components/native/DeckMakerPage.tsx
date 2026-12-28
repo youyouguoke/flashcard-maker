@@ -1,15 +1,13 @@
 import { Fragment } from "react";
 import { SiteHeader, SiteFooter } from "@/components/site/SiteChrome";
-import { uiStringsFor } from "@/lib/ui-strings";
 import type { PageContent, SiteConfig } from "@/lib/content";
-import FlashcardTool from "./FlashcardTool";
 import { ProseSection, ProseFaq } from "./prose";
 import "./pages-styles.css";
 
 /** /flashcard-deck-maker/ — tool_variant landing: the same header, footer,
- *  type, palette and prose components as the site's guide pages, with the
- *  home page's own deck maker rendered first under the h1. Words come from
- *  content/flashcard-deck-maker.json as approved — nothing is rewritten. */
+ *  guide pages, with a hand-off call to action that sends the reader to the
+ *  tool's own page (the tool renders in one place only, on the home page).
+ *  Words come from content/flashcard-deck-maker.json as approved. */
 export default function DeckMakerPage({
   content,
   config,
@@ -17,7 +15,6 @@ export default function DeckMakerPage({
   content: PageContent;
   config: SiteConfig;
 }) {
-  const t = uiStringsFor(config.language);
   const closing = content.sections.find((s) => s.id === "closing");
   const guideSections = content.sections.filter((s) => s.id !== "closing");
   return (
@@ -32,10 +29,19 @@ export default function DeckMakerPage({
                 <p className="fcm-lede">{renderCopy(content.heroText)}</p>
               ) : null}
             </header>
-            <section id="tool" aria-label="Flashcard deck maker">
-              <FlashcardTool t={t} language={config.language} capability="deck-maker" />
-            </section>
             <div className="fcm-prose">
+              <section id="tool" aria-label="Flashcard deck maker" className="fcm-prose-section">
+                <p className="fcm-prose-body">
+                  Ready to try it? The deck maker lives on the flashcard maker's own page, with a worked
+                  example note list already loaded — open it, paste your list over the example, and your
+                  deck is ready to edit, print or export.
+                </p>
+                <div className="fcm-head-ctas">
+                  <a className="fcm-btn-primary" href="/#tool">
+                    Open the flashcard deck maker
+                  </a>
+                </div>
+              </section>
               {guideSections.map((s) => (
                 <Fragment key={s.id}>
                   <ProseSection s={s} />

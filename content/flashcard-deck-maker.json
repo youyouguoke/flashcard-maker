@@ -2,13 +2,13 @@
   "title": "Flashcard Deck Maker – Turn a Note List Into a Deck",
   "description": "Paste a whole note list and get an editable, printable, exportable flashcard deck in your browser — free, no sign-up. Edit any card before you study.",
   "h1": "Flashcard Deck Maker",
-  "heroText": "Paste a note list into the deck maker below and get an editable, flip-through deck you can print or export — free, in your browser, no sign-up. Every line you paste becomes its own card, and you can fix any card before you study it.",
+  "heroText": "Paste a note list into the [flashcard deck maker](/#tool) and get an editable, flip-through deck you can print or export — free, in your browser, no sign-up. Every line you paste becomes its own card, and you can fix any card before you study it.",
   "ctas": [],
   "sections": [
     {
       "id": "paste-a-list",
       "title": "Paste a list, get a deck",
-      "body": "The input below ships with a real, editable example note list already in it, so you can see the deck maker work before touching your own notes. Paste your list over the example — or just keep the example — and each line turns into one flashcard, in the same order you typed them. Nothing is merged, renumbered or dropped: every input line is preserved as its own card."
+      "body": "The deck maker's input ships with a real, editable example note list already in it, so you can see the deck maker work before touching your own notes. Paste your list over the example — or just keep the example — and each line turns into one flashcard, in the same order you typed them. Nothing is merged, renumbered or dropped: every input line is preserved as its own card."
     },
     {
       "id": "worked-deck",
@@ -52,7 +52,7 @@
     {
       "id": "closing",
       "title": "Make your deck now",
-      "body": "Scroll back to the deck maker above, paste your note list over the example, and make your deck — then edit, print or export it."
+      "body": "[Open the flashcard deck maker](/#tool), paste your note list over the example, and make your deck — then edit, print or export it."
     }
   ],
   "faq": [

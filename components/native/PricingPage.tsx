@@ -22,6 +22,23 @@ function PlanCard({ title, body, featured }: { title: string; body: string; feat
   );
 }
 
+function formatDay(iso: string) {
+  const d = new Date(iso + "T00:00:00Z");
+  return Number.isNaN(d.getTime())
+    ? iso
+    : d.toLocaleDateString("en-GB", { day: "numeric", month: "long", year: "numeric", timeZone: "UTC" });
+}
+
+function UpdatedMarker({ table }: { table?: { lastCheckedAt?: string } }) {
+  if (!table?.lastCheckedAt) return null;
+  return (
+    <p className="fcm-checked">
+      Prices last checked{" "}
+      <time dateTime={table.lastCheckedAt}>{formatDay(table.lastCheckedAt)}</time>.
+    </p>
+  );
+}
+
 function ComparisonTable({ s }: { s: PageSection }) {
   if (!s.table) return null;
   return (
@@ -97,6 +114,7 @@ export default function PricingPage({
                 ))}
               </div>
               {plans.table ? <ComparisonTable s={plans} /> : null}
+              <UpdatedMarker table={plans.table ?? undefined} />
             </section>
           ) : null}
 
@@ -107,6 +125,7 @@ export default function PricingPage({
                 <LinkedText text={comparison.body} />
               </p>
               <ComparisonTable s={comparison} />
+              <UpdatedMarker table={comparison.table ?? undefined} />
             </section>
           ) : null}
 

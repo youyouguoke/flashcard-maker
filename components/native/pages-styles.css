@@ -18,13 +18,15 @@
   margin: 0;
   max-width: 62ch;
 }
-.fcm-page-head .fcm-head-ctas {
+.fcm-page-head .fcm-head-ctas,
+.fcm-prose .fcm-head-ctas {
   display: flex;
   gap: 12px;
   flex-wrap: wrap;
   margin-top: 18px;
 }
-.fcm-page-head a.fcm-btn-primary {
+.fcm-page-head a.fcm-btn-primary,
+.fcm-prose a.fcm-btn-primary {
   display: inline-block;
   background: var(--accent);
   color: var(--on-accent);
@@ -40,7 +42,8 @@
 .fcm-page-head a.fcm-btn-primary:active {
   background: #c99a03;
 }
-.fcm-page-head a.fcm-btn-secondary {
+.fcm-page-head a.fcm-btn-secondary,
+.fcm-prose a.fcm-btn-secondary {
   display: inline-flex;
   align-items: center;
   color: var(--secondary);

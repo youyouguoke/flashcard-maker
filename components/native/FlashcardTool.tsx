@@ -78,7 +78,7 @@ function download(name: string, mime: string, body: string) {
   URL.revokeObjectURL(url);
 }
 
-export default function FlashcardTool({ t, language }: { t: UiStrings; language: string }) {
+export default function FlashcardTool({ t, language, capability = "notes-to-deck" }: { t: UiStrings; language: string; capability?: string }) {
   const [notes, setNotes] = useState("");
   const [separator, setSeparator] = useState<Separator>("blank");
   const [cards, setCards] = useState<Card[] | null>(null);
@@ -261,7 +261,7 @@ export default function FlashcardTool({ t, language }: { t: UiStrings; language:
   return (
     <section
       className="fcm-tool ss-tool"
-      data-capability="notes-to-deck"
+      data-capability={capability}
       data-operation="notes-to-deck"
       data-state={state}
       data-error={state === "error" ? "notes-empty" : undefined}

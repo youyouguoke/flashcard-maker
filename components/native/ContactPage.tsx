@@ -30,12 +30,14 @@ export default function ContactPage({
         method: "POST",
         headers: { "Content-Type": "application/json" },
         body: JSON.stringify({
+          name: String(data.get("name") ?? ""),
           email: String(data.get("email") ?? ""),
           message: String(data.get("message") ?? ""),
+          page: window.location.pathname,
         }),
       });
-      const body = (await res.json().catch(() => ({}))) as { stored?: boolean; error?: string };
-      if (res.ok && body.stored) {
+      const body = (await res.json().catch(() => ({}))) as { ok?: boolean; error?: string };
+      if (res.ok && body.ok) {
         setOk(true);
         setStatus("Your message was stored. The owner reads every message and replies by email.");
         form.reset();

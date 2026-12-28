@@ -33,7 +33,7 @@ export default function DeckMakerPage({
               ) : null}
             </header>
             <section id="tool" aria-label="Flashcard deck maker">
-              <FlashcardTool t={t} language={config.language} />
+              <FlashcardTool t={t} language={config.language} capability="deck-maker" />
             </section>
             <div className="fcm-prose">
               {guideSections.map((s) => (

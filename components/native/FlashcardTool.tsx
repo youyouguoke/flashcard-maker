@@ -28,11 +28,20 @@ export function parseNotes(text: string, separator: Separator): Card[] {
     .split(/\r?\n/)
     .map((l) => l.trim())
     .filter((l) => l.length > 0);
+  // When the visitor left the separator on "one card per line" but every
+  // line is written front::back, split on "::" instead of keeping the
+  // whole line as the front.
+  const autoColon =
+    separator === "blank" && lines.length > 0 && lines.every((l) => l.includes("::"));
   const cards: Card[] = [];
   for (const line of lines) {
     let front = line;
     let back = "";
-    if (separator === "tab") {
+    if (autoColon) {
+      const i = line.indexOf("::");
+      front = line.slice(0, i).trim();
+      back = line.slice(i + 2).trim();
+    } else if (separator === "tab") {
       const i = line.indexOf("\t");
       if (i >= 0) {
         front = line.slice(0, i).trim();
@@ -312,7 +321,7 @@ export default function FlashcardTool({ t, language, capability = "notes-to-deck
           {ready ? t.makeDeck : t.pasteFirst}
         </button>
         {error ? (
-          <p className="fcm-error" role="status" data-error="notes-empty" data-tool-error="">
+          <p className="fcm-error" role="status" data-error="notes-empty" data-tool-error="" data-tool-output="">
             {error}
           </p>
         ) : null}
@@ -335,7 +344,7 @@ export default function FlashcardTool({ t, language, capability = "notes-to-deck
               <button
                 type="button"
                 className="fcm-secondary"
-                onClick={() => download(`${name}.txt`, "text/tab-separated-values;charset=utf-8", toTsv(cards))}
+                onClick={() => download(`${name}.tsv`, "text/tab-separated-values", toTsv(cards))}
               >
                 {t.downloadTsv}
               </button>
@@ -349,32 +358,32 @@ export default function FlashcardTool({ t, language, capability = "notes-to-deck
             </div>
           </div>
 
-          {!reviewing ? (
-            <ul className="fcm-preview" data-tool-preview="">
-              {cards.slice(0, 4).map((card, i) => (
-                <li key={i} className="fcm-preview-row">
-                  <span className="fcm-preview-front">{card.front}</span>
-                  <span className="fcm-preview-back">{card.back || "—"}</span>
-                </li>
-              ))}
-              {count > 4 ? <li className="fcm-preview-more">…</li> : null}
-            </ul>
-          ) : null}
-
-          {reviewing ? (
-            <div className="fcm-review">
+          <div className={reviewing ? "fcm-review fcm-reviewing" : "fcm-review"}>
               <button
                 type="button"
                 className="fcm-flashcard"
+                data-card=""
                 onClick={() => setFlipped((f) => !f)}
                 aria-label={t.flipCard}
                 aria-pressed={flipped}
               >
                 <span className={flipped ? "fcm-card-back" : "fcm-card-front"}>
-                  {flipped ? cards[index].back || "—" : cards[index].front}
+                  {flipped ? (reviewing ? cards[index].back : cards[0].back) || "—" : reviewing ? cards[index].front : cards[0].front}
                 </span>
                 <span className="fcm-flip-hint">{t.flipCard}</span>
               </button>
+              {!reviewing ? (
+                <ul className="fcm-preview" data-tool-preview="">
+                  {cards.slice(0, 4).map((card, i) => (
+                    <li key={i} className="fcm-preview-row">
+                      <span className="fcm-preview-front">{card.front}</span>
+                      <span className="fcm-preview-back">{card.back || "—"}</span>
+                    </li>
+                  ))}
+                  {count > 4 ? <li className="fcm-preview-more">…</li> : null}
+                </ul>
+              ) : null}
+              {reviewing ? (
               <div className="fcm-review-nav">
                 <button
                   type="button"
@@ -396,8 +405,9 @@ export default function FlashcardTool({ t, language, capability = "notes-to-deck
                   {t.nextCard} →
                 </button>
               </div>
+              ) : null}
             </div>
-          ) : (
+          {reviewing ? (
             <div className="fcm-more">
               <button
                 type="button"
@@ -464,8 +474,8 @@ export default function FlashcardTool({ t, language, capability = "notes-to-deck
               </div>
               </div>
               ) : null}
-            </div>
-          )}
+              </div>
+              ) : null}
           {status ? <p className="fcm-note" role="status" aria-live="polite">{status}</p> : null}
         </div>
       ) : null}

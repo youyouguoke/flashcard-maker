@@ -149,10 +149,9 @@
 .fcm-primary { cursor: pointer; }
 .fcm-primary-notready {
   background: var(--accent);
-  opacity: 0.55;
   cursor: pointer;
 }
-.fcm-primary-notready:hover { background: var(--accent); opacity: 0.7; }
+.fcm-primary-notready:hover { background: var(--accent-deep); }
 .fcm-primary-notready:active { background: var(--accent); }
 
 .fcm-error {
@@ -641,6 +640,7 @@ main { padding-bottom: 72px; }
 .home-flow-note {
   font-family: var(--font-mono, ui-monospace, monospace);
   font-size: 0.9rem;
+  color: var(--ink, #22302a);
   padding: var(--space-2, 12px);
   border: 1px solid var(--line, #d8d2c4);
   border-radius: 8px;
@@ -670,6 +670,9 @@ main { padding-bottom: 72px; }
 /* Idle example output: what the sample notes parse into (B: sample control
    needs a visible output before any deck exists). */
 .fcm-example-output {
+  /* A light card inside the tool section: set its own dark ink so every
+     child (count line, code, front/back faces) inherits readable text. */
+  color: var(--ink, #22302a);
   border: 1px solid var(--line, #ddd8d0);
   border-radius: var(--radius, 12px);
   padding: var(--space-3, 16px);
@@ -687,6 +690,10 @@ main { padding-bottom: 72px; }
   grid-template-columns: 1fr 1fr;
   gap: var(--space-2, 8px);
 }
+.fcm-example-output code,
+.fcm-example-output .fcm-note {
+  color: var(--ink-soft, #5c5648);
+}
 .fcm-example-front,
 .fcm-example-back {
   border: 1px solid var(--line, #ddd8d0);
@@ -697,47 +704,3 @@ main { padding-bottom: 72px; }
   overflow-wrap: anywhere;
 }
 
-/* Home how-it-works: notes → card flow diagram (code-drawn figure). */
-.home-flow {
-  margin: var(--space-4, 24px) 0 0;
-}
-.home-flow figcaption {
-  font-size: 0.9rem;
-  color: var(--ink-soft, #6b655c);
-  margin-bottom: var(--space-2, 8px);
-}
-.home-flow-row {
-  display: flex;
-  align-items: center;
-  gap: var(--space-3, 16px);
-  flex-wrap: wrap;
-}
-.home-flow-note {
-  border: 1px solid var(--line, #ddd8d0);
-  border-radius: 8px;
-  padding: 8px 12px;
-  background: var(--surface-2, #faf8f5);
-  font-size: 0.95rem;
-  overflow-wrap: anywhere;
-}
-.home-flow-arrow {
-  font-size: 1.2rem;
-}
-.home-flow-card {
-  display: grid;
-  grid-template-rows: 1fr 1fr;
-  border: 1px solid var(--line, #ddd8d0);
-  border-radius: 8px;
-  overflow: hidden;
-  min-width: 180px;
-  background: #fff;
-}
-.home-flow-front,
-.home-flow-back {
-  padding: 8px 12px;
-  font-size: 0.95rem;
-}
-.home-flow-back {
-  border-top: 1px dashed var(--line, #ddd8d0);
-  background: var(--surface-2, #faf8f5);
-}

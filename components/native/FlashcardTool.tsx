@@ -338,7 +338,7 @@ export default function FlashcardTool({ t, language, capability = "notes-to-deck
       </div>
 
       {state === "idle" ? (
-        <div className="fcm-example-output" data-example-output="" aria-label="Example output">
+        <div role="group" className="fcm-example-output" data-example-output="" aria-label="Example output">
           <p className="fcm-count">Example: the sample notes make 5 cards. Here are the first three.</p>
           <ul className="fcm-example-cards">
             {EXAMPLE_CARDS.map((c) => (

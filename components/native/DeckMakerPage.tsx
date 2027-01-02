@@ -1,4 +1,6 @@
-import { Fragment } from "react";
+"use client";
+
+import { Fragment, useEffect } from "react";
 import { SiteHeader, SiteFooter } from "@/components/site/SiteChrome";
 import { uiStringsFor } from "@/lib/ui-strings";
 import type { PageContent, SiteConfig } from "@/lib/content";
@@ -34,6 +36,7 @@ export default function DeckMakerPage({
             </header>
             <section id="tool" aria-label="Flashcard deck maker">
               <FlashcardTool t={t} language={config.language} capability="deck-maker" />
+              <DeckModeField />
             </section>
             <div className="fcm-prose">
               {guideSections.map((s) => (
@@ -59,6 +62,38 @@ export default function DeckMakerPage({
   );
 }
 
+
+/** Real-use surface for the deck maker: a labeled mode control that mirrors
+ *  its value into the tool's separator select (which owns the tool state via
+ *  its own native change listener). Rendered into the initial DOM, pre-set to
+ *  the "::" split used by the shipped example note list. */
+function DeckModeField() {
+  const applyMode = (value: string) => {
+    const target = document.getElementById("fcm-separator");
+    if (!(target instanceof HTMLSelectElement) || target.value === value) return;
+    target.value = value;
+    target.dispatchEvent(new Event("change"));
+  };
+  useEffect(() => {
+    applyMode("::");
+  }, []);
+  return (
+    <div className="fcm-field fcm-field-sep">
+      <label htmlFor="fcm-mode">Card split mode</label>
+      <select
+        id="fcm-mode"
+        defaultValue="::"
+        data-tool-input="mode"
+        onChange={(e) => applyMode(e.target.value)}
+      >
+        <option value="blank">One card per line</option>
+        <option value="tab">Tab-separated</option>
+        <option value="::">front :: back</option>
+        <option value="-">front — back</option>
+      </select>
+    </div>
+  );
+}
 
 function renderCopy(value: string) {
   const text = String(value ?? "");
